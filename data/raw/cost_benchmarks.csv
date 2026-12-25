@@ -1,0 +1,30 @@
+item,value,low,high,unit,basis_and_date,use_in_model,source_ids,label
+Last-mile delivery cost per order,44.0,,,Rs/order,"Blinkit, Oct-Dec 2023 (3QFY24)",Delivery cost input,B1,Analyst estimate (JM Financial)
+Rider gross earnings per order,,44.0,58.0,Rs/order,"Mumbai full-time riders, Feb 2024 (bicycle to motorbike)",Cross-check for delivery cost,B1,Analyst survey (JM Financial)
+Rider pay structure,,15.0,20.0,Rs/km + Rs 10 per delivery,"Blinkit rider interview, Feb 2026",Cross-check for delivery cost,B3,News report (ThePrint)
+Dark store operations cost per order,22.0,,,Rs/order,"Illustrative store doing 1,400 orders/day",Staff + rent + utilities per order,B1,Analyst estimate (JM Financial)
+Mid-mile and warehousing cost per order,19.0,,,Rs/order,"Blinkit, 3QFY24",Supply-chain cost input,B1,Analyst estimate (JM Financial)
+"Packaging, wastage, support, payment gateway",13.0,,,Rs/order,"Blinkit, 3QFY24 (2.1% of AOV)",Other variable cost,B1,Analyst estimate (JM Financial)
+"Contribution per order (Blinkit, 2023)",15.0,,,Rs/order,"Blinkit, 3QFY24 (2.4% of AOV Rs 635)",Sanity check for a profitable store,B1,Analyst estimate (JM Financial)
+"Take rate incl. fees and ads (Blinkit, 2023)",18.2,,,% of GOV,"Blinkit, 3QFY24",Revenue per order input,B1,Analyst estimate (JM Financial)
+Take rate (Instamart),14.1,,,% of GOV,"Q2FY27: revenue 1,306 / GOV 9,230",Revenue per order input,S1;S6,Derived from company + news figures
+Staff per store,25.0,,,people (3 shifts),"Illustrative 3,500 sq ft store",Fixed staff cost,B1,Analyst estimate (JM Financial)
+Staff per store (field check),25.0,,,people,"4 Instamart stores in Vaishali, 'over 100' staff combined, Feb 2026",Cross-check,B4,News report (Business Today)
+Average staff salary,17500.0,,,Rs/month,2024 estimate,Fixed staff cost,B1,Analyst estimate (JM Financial)
+Dark store rent,95.0,,,Rs/sq ft/month,"Illustrative, 2024",Fixed rent cost,B1,Analyst estimate (JM Financial)
+"Dark store rent, Bengaluru (Domlur)",,50.0,75.0,"Rs/sq ft (period not stated, likely monthly)",Rise reported Feb 2026; some deals 40% above market,Bengaluru rent input,B3,News report (ThePrint)
+Utilities and other store costs,40.0,,,Rs/sq ft/month,"Illustrative, 2024",Fixed utilities cost,B1,Analyst estimate (JM Financial)
+Instamart average store size,4202.0,,,sq ft,"Q2FY27: 5.21 mn sq ft / 1,240 stores",Store size input,S1,Derived from company figures
+Industry average store size,3460.0,,,sq ft,"~27 mn sq ft across ~7,800 stores, Oct 2026",Cross-check,B2,Derived from CBRE report figures
+Typical store size range,,2500.0,4000.0,sq ft,2024,Cross-check,B1,Analyst estimate (JM Financial)
+Upfront capex per store (excl. inventory),,6000000.0,7000000.0,Rs,"Racks, scanners, cold chain; 2024",Payback calc,B1,Analyst estimate (JM Financial)
+Rental deposit per store,,1000000.0,1500000.0,Rs,2024,Payback calc,B1,Analyst estimate (JM Financial)
+Inventory per store,,3000000.0,3500000.0,Rs,2024,Working capital,B1,Analyst estimate (JM Financial)
+Wastage / shrinkage (Blinkit),1.8,,,% of NOV,"Q1FY27; expired, damaged, lost, theft; mostly fruit & veg",Wastage input,E8,"Company letter Q&A, via Entrackr"
+Instamart store utilisation,40.0,,,% of capacity,Q4FY26-Q1FY27,Capacity headroom; can serve >2x current GOV,S3;S2,Company statement
+Instamart contribution target,30.0,,,Rs/order,5-6% CM; needed with ~2.3x scale for adj. EBITDA break-even,Target for 'profitable' store,S1;S2,Company statement
+Instamart top-decile store CM,,3.0,5.0,% of GOV,Q4FY26; >45% of stores CM-positive in Q1FY27,Mature store benchmark,S3;S2,Company statement
+New-store drag period (Instamart),,1.0,2.0,quarters,Under-utilisation cost of new stores,Ramp-up assumption,S1,Company statement
+Blinkit NOV per store per day,900000.0,,1100000.0,Rs/day,Now ~Rs 9 lakh; steady-state guidance ~Rs 11 lakh (Q2FY27 call),Mature throughput benchmark,E3,Company statement (earnings call)
+Blinkit new store ramp benchmark,1000.0,,,orders/day,"New stores in smaller cities reach 1,000/day in similar time as metros (time not given)",Ramp-up assumption,E1,Company statement
+Instamart IOCC (inventory model) uplift,80.0,,,bps of CM,Expected over next 2-3 quarters from Q2FY27,Scenario lever,S1,Company statement

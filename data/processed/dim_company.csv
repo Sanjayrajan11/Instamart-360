@@ -1,0 +1,4 @@
+company_key,company,short_name,order_value_basis,basis_note,colour,sort_order
+1,Swiggy Instamart,Instamart,GOV and NOV,GOV is gross of discounts. NOV is GOV less all discounts.,#FC8019,1
+2,Blinkit (Eternal),Blinkit,NOV,GOV stopped after Q1FY26. NOV is net of discounts.,#F5C518,2
+3,Zepto,Zepto,NRV,"Goods net of discounts plus fees, subscription and advertising income, including taxes.",#A78BFA,3

@@ -1,0 +1,401 @@
+company,fiscal_quarter,quarter_end,metric,value,unit,value_type,source_ids,note
+Swiggy Instamart,Q4FY24,2024-03-31,orders,50.0,million,reported,S5,
+Swiggy Instamart,Q4FY24,2024-03-31,aov_gross,465.0,Rs,reported,S5,Gross AOV (before discounts)
+Swiggy Instamart,Q4FY24,2024-03-31,dark_stores_end,523.0,count,reported,S5,Active dark stores at quarter end
+Swiggy Instamart,Q4FY24,2024-03-31,store_area,1.52,million sq ft,reported,S5,
+Swiggy Instamart,Q4FY24,2024-03-31,avg_store_size,2906.0,sq ft,derived,S5,store_area / dark_stores_end
+Swiggy Instamart,Q4FY24,2024-03-31,adj_ebitda,-307.0,Rs crore,reported,S5,
+Swiggy Instamart,Q4FY24,2024-03-31,adj_ebitda_per_order,-61.4,Rs,derived,S5,adj_ebitda / orders
+Swiggy Instamart,Q4FY24,2024-03-31,mtu,4.7,million,reported,S5,Avg monthly transacting users
+Swiggy Instamart,Q4FY24,2024-03-31,orders_per_store_per_day,1096.0,count,reported,S5,"Company figure, based on active dark-store days"
+Swiggy Instamart,Q4FY24,2024-03-31,order_value_gov,2325.0,Rs crore,derived,S5,orders x gross AOV (matches reported GOV within 0.1% where both exist)
+Swiggy Instamart,Q4FY24,2024-03-31,adj_ebitda_pct_of_order_value,-13.2,%,derived,S5,adj_ebitda / GOV
+Swiggy Instamart,Q1FY25,2024-06-30,orders,55.9,million,reported,S5,
+Swiggy Instamart,Q1FY25,2024-06-30,aov_gross,487.0,Rs,reported,S5,Gross AOV (before discounts)
+Swiggy Instamart,Q1FY25,2024-06-30,dark_stores_end,557.0,count,reported,S5,Active dark stores at quarter end
+Swiggy Instamart,Q1FY25,2024-06-30,store_area,1.66,million sq ft,reported,S5,
+Swiggy Instamart,Q1FY25,2024-06-30,avg_store_size,2980.0,sq ft,derived,S5,store_area / dark_stores_end
+Swiggy Instamart,Q1FY25,2024-06-30,adj_ebitda,-318.0,Rs crore,reported,S5,
+Swiggy Instamart,Q1FY25,2024-06-30,adj_ebitda_per_order,-56.9,Rs,derived,S5,adj_ebitda / orders
+Swiggy Instamart,Q1FY25,2024-06-30,mtu,5.2,million,reported,S5,Avg monthly transacting users
+Swiggy Instamart,Q1FY25,2024-06-30,orders_per_store_per_day,1144.0,count,reported,S5,"Company figure, based on active dark-store days"
+Swiggy Instamart,Q1FY25,2024-06-30,order_value_gov,2722.0,Rs crore,derived,S5,orders x gross AOV (matches reported GOV within 0.1% where both exist)
+Swiggy Instamart,Q1FY25,2024-06-30,adj_ebitda_pct_of_order_value,-11.7,%,derived,S5,adj_ebitda / GOV
+Swiggy Instamart,Q2FY25,2024-09-30,orders,67.8,million,reported,S5,
+Swiggy Instamart,Q2FY25,2024-09-30,aov_gross,499.0,Rs,reported,S5,Gross AOV (before discounts)
+Swiggy Instamart,Q2FY25,2024-09-30,dark_stores_end,609.0,count,reported,S5,Active dark stores at quarter end
+Swiggy Instamart,Q2FY25,2024-09-30,store_area,1.95,million sq ft,reported,S5,
+Swiggy Instamart,Q2FY25,2024-09-30,avg_store_size,3202.0,sq ft,derived,S5,store_area / dark_stores_end
+Swiggy Instamart,Q2FY25,2024-09-30,adj_ebitda,-359.0,Rs crore,reported,S5,
+Swiggy Instamart,Q2FY25,2024-09-30,adj_ebitda_per_order,-52.9,Rs,derived,S5,adj_ebitda / orders
+Swiggy Instamart,Q2FY25,2024-09-30,mtu,6.2,million,reported,S5,Avg monthly transacting users
+Swiggy Instamart,Q2FY25,2024-09-30,orders_per_store_per_day,1260.0,count,reported,S5,"Company figure, based on active dark-store days"
+Swiggy Instamart,Q2FY25,2024-09-30,order_value_gov,3383.0,Rs crore,derived,S5,orders x gross AOV (matches reported GOV within 0.1% where both exist)
+Swiggy Instamart,Q2FY25,2024-09-30,adj_ebitda_pct_of_order_value,-10.6,%,derived,S5,adj_ebitda / GOV
+Swiggy Instamart,Q2FY25,2024-09-30,contribution_margin_pct,-1.9,% of GOV,reported,S5,
+Swiggy Instamart,Q2FY25,2024-09-30,contribution_margin,-64.0,Rs crore,derived,S5,CM% x GOV
+Swiggy Instamart,Q2FY25,2024-09-30,contribution_per_order,-9.5,Rs,derived,S5,CM% x gross AOV
+Swiggy Instamart,Q3FY25,2024-12-31,orders,73.2,million,reported,S5,
+Swiggy Instamart,Q3FY25,2024-12-31,aov_gross,534.0,Rs,reported,S5,Gross AOV (before discounts)
+Swiggy Instamart,Q3FY25,2024-12-31,dark_stores_end,705.0,count,reported,S5,Active dark stores at quarter end
+Swiggy Instamart,Q3FY25,2024-12-31,store_area,2.45,million sq ft,reported,S5,
+Swiggy Instamart,Q3FY25,2024-12-31,avg_store_size,3475.0,sq ft,derived,S5,store_area / dark_stores_end
+Swiggy Instamart,Q3FY25,2024-12-31,adj_ebitda,-578.0,Rs crore,reported,S5,
+Swiggy Instamart,Q3FY25,2024-12-31,adj_ebitda_per_order,-79.0,Rs,derived,S5,adj_ebitda / orders
+Swiggy Instamart,Q3FY25,2024-12-31,mtu,7.0,million,reported,S5,Avg monthly transacting users
+Swiggy Instamart,Q3FY25,2024-12-31,orders_per_store_per_day,1236.0,count,reported,S5,"Company figure, based on active dark-store days"
+Swiggy Instamart,Q3FY25,2024-12-31,order_value_gov,3909.0,Rs crore,derived,S5,orders x gross AOV (matches reported GOV within 0.1% where both exist)
+Swiggy Instamart,Q3FY25,2024-12-31,adj_ebitda_pct_of_order_value,-14.8,%,derived,S5,adj_ebitda / GOV
+Swiggy Instamart,Q3FY25,2024-12-31,contribution_margin_pct,-4.6,% of GOV,reported,S5,
+Swiggy Instamart,Q3FY25,2024-12-31,contribution_margin,-180.0,Rs crore,derived,S5,CM% x GOV
+Swiggy Instamart,Q3FY25,2024-12-31,contribution_per_order,-24.6,Rs,derived,S5,CM% x gross AOV
+Swiggy Instamart,Q3FY25,2024-12-31,revenue,577.0,Rs crore,reported,S4,Quick-commerce segment revenue
+Swiggy Instamart,Q3FY25,2024-12-31,revenue_per_order,78.8,Rs,derived,S4,revenue / orders
+Swiggy Instamart,Q3FY25,2024-12-31,take_rate_pct_of_gov,14.8,%,derived,S4,revenue / GOV
+Swiggy Instamart,Q4FY25,2025-03-31,orders,88.6,million,reported,S5;S3,
+Swiggy Instamart,Q4FY25,2025-03-31,aov_gross,527.0,Rs,reported,S5;S3,Gross AOV (before discounts)
+Swiggy Instamart,Q4FY25,2025-03-31,dark_stores_end,1021.0,count,reported,S5;S3,Active dark stores at quarter end
+Swiggy Instamart,Q4FY25,2025-03-31,store_area,3.97,million sq ft,reported,S5;S3,
+Swiggy Instamart,Q4FY25,2025-03-31,avg_store_size,3888.0,sq ft,derived,S5;S3,store_area / dark_stores_end
+Swiggy Instamart,Q4FY25,2025-03-31,adj_ebitda,-840.0,Rs crore,reported,S5;S3,
+Swiggy Instamart,Q4FY25,2025-03-31,adj_ebitda_per_order,-94.8,Rs,derived,S5;S3,adj_ebitda / orders
+Swiggy Instamart,Q4FY25,2025-03-31,mtu,9.8,million,reported,S5;S3,Avg monthly transacting users
+Swiggy Instamart,Q4FY25,2025-03-31,orders_per_store_per_day,1190.0,count,reported,S5;S3,"Company figure, based on active dark-store days"
+Swiggy Instamart,Q4FY25,2025-03-31,order_value_gov,4670.0,Rs crore,reported,S5,
+Swiggy Instamart,Q4FY25,2025-03-31,adj_ebitda_pct_of_order_value,-18.0,%,derived,S5;S3,adj_ebitda / GOV
+Swiggy Instamart,Q4FY25,2025-03-31,contribution_margin_pct,-5.6,% of GOV,reported,S5,
+Swiggy Instamart,Q4FY25,2025-03-31,contribution_margin,-262.0,Rs crore,derived,S5,CM% x GOV
+Swiggy Instamart,Q4FY25,2025-03-31,contribution_per_order,-29.5,Rs,derived,S5,CM% x gross AOV
+Swiggy Instamart,Q4FY25,2025-03-31,revenue,689.0,Rs crore,reported,S3,Quick-commerce segment revenue
+Swiggy Instamart,Q4FY25,2025-03-31,revenue_per_order,77.8,Rs,derived,S3,revenue / orders
+Swiggy Instamart,Q4FY25,2025-03-31,take_rate_pct_of_gov,14.8,%,derived,S3,revenue / GOV
+Swiggy Instamart,Q1FY26,2025-06-30,orders,92.4,million,reported,S3,
+Swiggy Instamart,Q1FY26,2025-06-30,aov_gross,612.0,Rs,reported,S3,Gross AOV (before discounts)
+Swiggy Instamart,Q1FY26,2025-06-30,dark_stores_end,1062.0,count,reported,S3,Active dark stores at quarter end
+Swiggy Instamart,Q1FY26,2025-06-30,store_area,4.3,million sq ft,reported,S3,
+Swiggy Instamart,Q1FY26,2025-06-30,avg_store_size,4049.0,sq ft,derived,S3,store_area / dark_stores_end
+Swiggy Instamart,Q1FY26,2025-06-30,adj_ebitda,-896.0,Rs crore,reported,S3,
+Swiggy Instamart,Q1FY26,2025-06-30,adj_ebitda_per_order,-97.0,Rs,derived,S3,adj_ebitda / orders
+Swiggy Instamart,Q1FY26,2025-06-30,mtu,11.1,million,reported,S3,Avg monthly transacting users
+Swiggy Instamart,Q1FY26,2025-06-30,orders_per_store_per_day,985.0,count,reported,S3,"Company figure, based on active dark-store days"
+Swiggy Instamart,Q1FY26,2025-06-30,order_value_gov,5655.0,Rs crore,derived,S3,orders x gross AOV (matches reported GOV within 0.1% where both exist)
+Swiggy Instamart,Q1FY26,2025-06-30,adj_ebitda_pct_of_order_value,-15.8,%,derived,S3,adj_ebitda / GOV
+Swiggy Instamart,Q1FY26,2025-06-30,contribution_margin_pct,-4.6,% of GOV,derived,S2,Backed out: Q1FY27 -0.2% was +440 bps YoY
+Swiggy Instamart,Q1FY26,2025-06-30,contribution_margin,-260.0,Rs crore,derived,S2,CM% x GOV
+Swiggy Instamart,Q1FY26,2025-06-30,contribution_per_order,-28.2,Rs,derived,S2,CM% x gross AOV
+Swiggy Instamart,Q1FY26,2025-06-30,revenue,806.0,Rs crore,reported,S2,Quick-commerce segment revenue
+Swiggy Instamart,Q1FY26,2025-06-30,revenue_per_order,87.2,Rs,derived,S2,revenue / orders
+Swiggy Instamart,Q1FY26,2025-06-30,take_rate_pct_of_gov,14.3,%,derived,S2,revenue / GOV
+Swiggy Instamart,Q2FY26,2025-09-30,orders,100.8,million,reported,S3;S1,
+Swiggy Instamart,Q2FY26,2025-09-30,aov_gross,697.0,Rs,reported,S3;S1,Gross AOV (before discounts)
+Swiggy Instamart,Q2FY26,2025-09-30,dark_stores_end,1102.0,count,reported,S3;S1,Active dark stores at quarter end
+Swiggy Instamart,Q2FY26,2025-09-30,store_area,4.59,million sq ft,reported,S3;S1,
+Swiggy Instamart,Q2FY26,2025-09-30,avg_store_size,4165.0,sq ft,derived,S3;S1,store_area / dark_stores_end
+Swiggy Instamart,Q2FY26,2025-09-30,adj_ebitda,-849.0,Rs crore,reported,S3;S1,
+Swiggy Instamart,Q2FY26,2025-09-30,adj_ebitda_per_order,-84.2,Rs,derived,S3;S1,adj_ebitda / orders
+Swiggy Instamart,Q2FY26,2025-09-30,mtu,12.0,million,reported,S3;S1,Avg monthly transacting users
+Swiggy Instamart,Q2FY26,2025-09-30,orders_per_store_per_day,1025.0,count,reported,S3;S1,"Company figure, based on active dark-store days"
+Swiggy Instamart,Q2FY26,2025-09-30,order_value_gov,7026.0,Rs crore,derived,S3;S1,orders x gross AOV (matches reported GOV within 0.1% where both exist)
+Swiggy Instamart,Q2FY26,2025-09-30,adj_ebitda_pct_of_order_value,-12.1,%,derived,S3;S1,adj_ebitda / GOV
+Swiggy Instamart,Q2FY26,2025-09-30,order_value_nov,4918.0,Rs crore,derived,S1;S2,GOV x NOV%-of-GOV printed in letter
+Swiggy Instamart,Q2FY26,2025-09-30,adj_ebitda_pct_of_nov,-17.3,%,derived,S3;S1,"adj_ebitda / NOV (use this to compare with Blinkit, which reports on NOV)"
+Swiggy Instamart,Q2FY26,2025-09-30,aov_net,488.0,Rs,derived,S3;S1,"NOV / orders (letter prints Rs 506 for Q2FY27, Rs 485 for Q2FY26)"
+Swiggy Instamart,Q2FY26,2025-09-30,contribution_margin_pct,-2.6,% of GOV,derived,S1;S4,Backed out: Q2FY27 -1.0% was +157 bps YoY; Q3FY26 -2.5% was +9 bps QoQ
+Swiggy Instamart,Q2FY26,2025-09-30,contribution_margin,-183.0,Rs crore,derived,S1;S4,CM% x GOV
+Swiggy Instamart,Q2FY26,2025-09-30,contribution_per_order,-18.1,Rs,derived,S1;S4,CM% x gross AOV
+Swiggy Instamart,Q2FY26,2025-09-30,revenue,980.0,Rs crore,reported,S4,Quick-commerce segment revenue
+Swiggy Instamart,Q2FY26,2025-09-30,revenue_per_order,97.2,Rs,derived,S4,revenue / orders
+Swiggy Instamart,Q2FY26,2025-09-30,take_rate_pct_of_gov,13.9,%,derived,S4,revenue / GOV
+Swiggy Instamart,Q3FY26,2025-12-31,orders,106.4,million,reported,S3;S1,
+Swiggy Instamart,Q3FY26,2025-12-31,aov_gross,746.0,Rs,reported,S3;S1,Gross AOV (before discounts)
+Swiggy Instamart,Q3FY26,2025-12-31,dark_stores_end,1136.0,count,reported,S3;S1,Active dark stores at quarter end
+Swiggy Instamart,Q3FY26,2025-12-31,store_area,4.79,million sq ft,reported,S3;S1,
+Swiggy Instamart,Q3FY26,2025-12-31,avg_store_size,4217.0,sq ft,derived,S3;S1,store_area / dark_stores_end
+Swiggy Instamart,Q3FY26,2025-12-31,adj_ebitda,-908.0,Rs crore,reported,S3;S1,
+Swiggy Instamart,Q3FY26,2025-12-31,adj_ebitda_per_order,-85.3,Rs,derived,S3;S1,adj_ebitda / orders
+Swiggy Instamart,Q3FY26,2025-12-31,mtu,12.8,million,reported,S3;S1,Avg monthly transacting users
+Swiggy Instamart,Q3FY26,2025-12-31,orders_per_store_per_day,1034.0,count,reported,S3;S1,"Company figure, based on active dark-store days"
+Swiggy Instamart,Q3FY26,2025-12-31,order_value_gov,7938.0,Rs crore,reported,S4,
+Swiggy Instamart,Q3FY26,2025-12-31,adj_ebitda_pct_of_order_value,-11.4,%,derived,S3;S1,adj_ebitda / GOV
+Swiggy Instamart,Q3FY26,2025-12-31,order_value_nov,5477.0,Rs crore,derived,S1;S2,GOV x NOV%-of-GOV printed in letter
+Swiggy Instamart,Q3FY26,2025-12-31,adj_ebitda_pct_of_nov,-16.6,%,derived,S3;S1,"adj_ebitda / NOV (use this to compare with Blinkit, which reports on NOV)"
+Swiggy Instamart,Q3FY26,2025-12-31,aov_net,515.0,Rs,derived,S3;S1,"NOV / orders (letter prints Rs 506 for Q2FY27, Rs 485 for Q2FY26)"
+Swiggy Instamart,Q3FY26,2025-12-31,contribution_margin_pct,-2.5,% of GOV,reported,S4,
+Swiggy Instamart,Q3FY26,2025-12-31,contribution_margin,-198.0,Rs crore,derived,S4,CM% x GOV
+Swiggy Instamart,Q3FY26,2025-12-31,contribution_per_order,-18.7,Rs,derived,S4,CM% x gross AOV
+Swiggy Instamart,Q3FY26,2025-12-31,revenue,1016.0,Rs crore,reported,S4,Quick-commerce segment revenue
+Swiggy Instamart,Q3FY26,2025-12-31,revenue_per_order,95.5,Rs,derived,S4,revenue / orders
+Swiggy Instamart,Q3FY26,2025-12-31,take_rate_pct_of_gov,12.8,%,derived,S4,revenue / GOV
+Swiggy Instamart,Q4FY26,2026-03-31,orders,112.6,million,reported,S3;S1,
+Swiggy Instamart,Q4FY26,2026-03-31,aov_gross,700.0,Rs,reported,S3;S1,Gross AOV (before discounts)
+Swiggy Instamart,Q4FY26,2026-03-31,dark_stores_end,1143.0,count,reported,S3;S1,Active dark stores at quarter end
+Swiggy Instamart,Q4FY26,2026-03-31,store_area,4.81,million sq ft,reported,S3;S1,
+Swiggy Instamart,Q4FY26,2026-03-31,avg_store_size,4208.0,sq ft,derived,S3;S1,store_area / dark_stores_end
+Swiggy Instamart,Q4FY26,2026-03-31,adj_ebitda,-858.0,Rs crore,reported,S3;S1,
+Swiggy Instamart,Q4FY26,2026-03-31,adj_ebitda_per_order,-76.2,Rs,derived,S3;S1,adj_ebitda / orders
+Swiggy Instamart,Q4FY26,2026-03-31,mtu,13.3,million,reported,S3;S1,Avg monthly transacting users
+Swiggy Instamart,Q4FY26,2026-03-31,orders_per_store_per_day,1093.0,count,reported,S3;S1,"Company figure, based on active dark-store days"
+Swiggy Instamart,Q4FY26,2026-03-31,order_value_gov,7881.0,Rs crore,reported,S3,
+Swiggy Instamart,Q4FY26,2026-03-31,adj_ebitda_pct_of_order_value,-10.9,%,derived,S3;S1,adj_ebitda / GOV
+Swiggy Instamart,Q4FY26,2026-03-31,order_value_nov,5675.0,Rs crore,reported,S3,
+Swiggy Instamart,Q4FY26,2026-03-31,adj_ebitda_pct_of_nov,-15.1,%,derived,S3;S1,"adj_ebitda / NOV (use this to compare with Blinkit, which reports on NOV)"
+Swiggy Instamart,Q4FY26,2026-03-31,aov_net,504.0,Rs,derived,S3;S1,"NOV / orders (letter prints Rs 506 for Q2FY27, Rs 485 for Q2FY26)"
+Swiggy Instamart,Q4FY26,2026-03-31,contribution_margin_pct,-1.8,% of GOV,reported,S3,Quarter average; March 2026 month alone -1.1%
+Swiggy Instamart,Q4FY26,2026-03-31,contribution_margin,-142.0,Rs crore,derived,S3,CM% x GOV
+Swiggy Instamart,Q4FY26,2026-03-31,contribution_per_order,-12.6,Rs,derived,S3,CM% x gross AOV
+Swiggy Instamart,Q4FY26,2026-03-31,revenue,1057.0,Rs crore,reported,S3;S2,Quick-commerce segment revenue
+Swiggy Instamart,Q4FY26,2026-03-31,revenue_per_order,93.9,Rs,derived,S3;S2,revenue / orders
+Swiggy Instamart,Q4FY26,2026-03-31,take_rate_pct_of_gov,13.4,%,derived,S3;S2,revenue / GOV
+Swiggy Instamart,Q1FY27,2026-06-30,orders,114.5,million,reported,S1,
+Swiggy Instamart,Q1FY27,2026-06-30,aov_gross,691.0,Rs,reported,S1,Gross AOV (before discounts)
+Swiggy Instamart,Q1FY27,2026-06-30,dark_stores_end,1171.0,count,reported,S1,Active dark stores at quarter end
+Swiggy Instamart,Q1FY27,2026-06-30,store_area,4.92,million sq ft,reported,S1,
+Swiggy Instamart,Q1FY27,2026-06-30,avg_store_size,4202.0,sq ft,derived,S1,store_area / dark_stores_end
+Swiggy Instamart,Q1FY27,2026-06-30,adj_ebitda,-778.0,Rs crore,reported,S1,
+Swiggy Instamart,Q1FY27,2026-06-30,adj_ebitda_per_order,-67.9,Rs,derived,S1,adj_ebitda / orders
+Swiggy Instamart,Q1FY27,2026-06-30,mtu,13.5,million,reported,S1,Avg monthly transacting users
+Swiggy Instamart,Q1FY27,2026-06-30,orders_per_store_per_day,1089.0,count,reported,S1,"Company figure, based on active dark-store days"
+Swiggy Instamart,Q1FY27,2026-06-30,order_value_gov,7907.0,Rs crore,reported,S2,
+Swiggy Instamart,Q1FY27,2026-06-30,adj_ebitda_pct_of_order_value,-9.8,%,derived,S1,adj_ebitda / GOV
+Swiggy Instamart,Q1FY27,2026-06-30,order_value_nov,5817.0,Rs crore,reported,S2,
+Swiggy Instamart,Q1FY27,2026-06-30,adj_ebitda_pct_of_nov,-13.4,%,derived,S1,"adj_ebitda / NOV (use this to compare with Blinkit, which reports on NOV)"
+Swiggy Instamart,Q1FY27,2026-06-30,aov_net,508.0,Rs,derived,S1,"NOV / orders (letter prints Rs 506 for Q2FY27, Rs 485 for Q2FY26)"
+Swiggy Instamart,Q1FY27,2026-06-30,contribution_margin_pct,-0.2,% of GOV,reported,S2,Letter says contribution break-even reached in May 2026
+Swiggy Instamart,Q1FY27,2026-06-30,contribution_margin,-16.0,Rs crore,derived,S2,CM% x GOV
+Swiggy Instamart,Q1FY27,2026-06-30,contribution_per_order,-1.4,Rs,derived,S2,CM% x gross AOV
+Swiggy Instamart,Q1FY27,2026-06-30,revenue,1232.0,Rs crore,reported,S2,Quick-commerce segment revenue
+Swiggy Instamart,Q1FY27,2026-06-30,revenue_per_order,107.6,Rs,derived,S2,revenue / orders
+Swiggy Instamart,Q1FY27,2026-06-30,take_rate_pct_of_gov,15.6,%,derived,S2,revenue / GOV
+Swiggy Instamart,Q2FY27,2026-09-30,orders,130.3,million,reported,S1,
+Swiggy Instamart,Q2FY27,2026-09-30,aov_gross,708.0,Rs,reported,S1,Gross AOV (before discounts)
+Swiggy Instamart,Q2FY27,2026-09-30,dark_stores_end,1240.0,count,reported,S1,Active dark stores at quarter end
+Swiggy Instamart,Q2FY27,2026-09-30,store_area,5.21,million sq ft,reported,S1,
+Swiggy Instamart,Q2FY27,2026-09-30,avg_store_size,4202.0,sq ft,derived,S1,store_area / dark_stores_end
+Swiggy Instamart,Q2FY27,2026-09-30,adj_ebitda,-895.0,Rs crore,reported,S1,
+Swiggy Instamart,Q2FY27,2026-09-30,adj_ebitda_per_order,-68.7,Rs,derived,S1,adj_ebitda / orders
+Swiggy Instamart,Q2FY27,2026-09-30,mtu,14.8,million,reported,S1,Avg monthly transacting users
+Swiggy Instamart,Q2FY27,2026-09-30,orders_per_store_per_day,1192.0,count,reported,S1,"Company figure, based on active dark-store days"
+Swiggy Instamart,Q2FY27,2026-09-30,order_value_gov,9230.0,Rs crore,reported,S1,
+Swiggy Instamart,Q2FY27,2026-09-30,adj_ebitda_pct_of_order_value,-9.7,%,derived,S1,adj_ebitda / GOV
+Swiggy Instamart,Q2FY27,2026-09-30,order_value_nov,6594.0,Rs crore,reported,S1,
+Swiggy Instamart,Q2FY27,2026-09-30,adj_ebitda_pct_of_nov,-13.6,%,derived,S1,"adj_ebitda / NOV (use this to compare with Blinkit, which reports on NOV)"
+Swiggy Instamart,Q2FY27,2026-09-30,aov_net,506.0,Rs,derived,S1,"NOV / orders (letter prints Rs 506 for Q2FY27, Rs 485 for Q2FY26)"
+Swiggy Instamart,Q2FY27,2026-09-30,contribution_margin_pct,-1.0,% of GOV,reported,S1,Fell 82 bps QoQ: ~100 bps growth investment + new-store under-utilisation
+Swiggy Instamart,Q2FY27,2026-09-30,contribution_margin,-92.0,Rs crore,derived,S1,CM% x GOV
+Swiggy Instamart,Q2FY27,2026-09-30,contribution_per_order,-7.1,Rs,derived,S1,CM% x gross AOV
+Swiggy Instamart,Q2FY27,2026-09-30,revenue,1306.0,Rs crore,secondary,S6,Quick-commerce segment revenue
+Swiggy Instamart,Q2FY27,2026-09-30,revenue_per_order,100.2,Rs,derived,S6,revenue / orders
+Swiggy Instamart,Q2FY27,2026-09-30,take_rate_pct_of_gov,14.1,%,derived,S6,revenue / GOV
+Blinkit (Eternal),Q3FY25,2024-12-31,revenue,1399.0,Rs crore,secondary,E6,"Marketplace model, revenue = commissions/fees"
+Blinkit (Eternal),Q3FY25,2024-12-31,adj_ebitda,-103.0,Rs crore,secondary,E6,
+Blinkit (Eternal),Q4FY25,2025-03-31,order_value_gov,9421.0,Rs crore,secondary,E4,Last quarter Eternal disclosed Blinkit GOV
+Blinkit (Eternal),Q4FY25,2025-03-31,dark_stores_end,1301.0,count,secondary,E4;E7,
+Blinkit (Eternal),Q4FY25,2025-03-31,adj_ebitda,-178.0,Rs crore,secondary,E4,
+Blinkit (Eternal),Q4FY25,2025-03-31,revenue,1709.0,Rs crore,secondary,E4,Marketplace model
+Blinkit (Eternal),Q1FY26,2025-06-30,order_value_nov,9206.0,Rs crore,derived,E4,"orders x net AOV (tracker estimate ~9,200)"
+Blinkit (Eternal),Q1FY26,2025-06-30,orders,176.7,million,secondary,E4,
+Blinkit (Eternal),Q1FY26,2025-06-30,aov_net,521.0,Rs,secondary,E4,
+Blinkit (Eternal),Q1FY26,2025-06-30,dark_stores_end,1544.0,count,secondary,E4,
+Blinkit (Eternal),Q1FY26,2025-06-30,adj_ebitda,-162.0,Rs crore,reported,E2,
+Blinkit (Eternal),Q1FY26,2025-06-30,revenue,2400.0,Rs crore,reported,E2,Inventory (1P) model starts; revenue not comparable with earlier quarters
+Blinkit (Eternal),Q2FY26,2025-09-30,order_value_nov,11679.0,Rs crore,derived,E1,"Q2FY27 NOV 20,940 / (1+79.3% YoY)"
+Blinkit (Eternal),Q2FY26,2025-09-30,dark_stores_end,1816.0,count,secondary,E4,
+Blinkit (Eternal),Q2FY26,2025-09-30,adj_ebitda,-156.0,Rs crore,reported,E1,
+Blinkit (Eternal),Q2FY26,2025-09-30,revenue,9891.0,Rs crore,reported,E1,Includes full value of 1P sales
+Blinkit (Eternal),Q3FY26,2025-12-31,order_value_nov,13300.0,Rs crore,secondary,E4,"Tracker estimate, not a company figure"
+Blinkit (Eternal),Q3FY26,2025-12-31,dark_stores_end,2027.0,count,secondary,E4,
+Blinkit (Eternal),Q3FY26,2025-12-31,adj_ebitda,4.0,Rs crore,secondary,E4;E7,First positive quarter
+Blinkit (Eternal),Q3FY26,2025-12-31,revenue,12256.0,Rs crore,secondary,E4,Includes full value of 1P sales
+Blinkit (Eternal),Q4FY26,2026-03-31,order_value_nov,14386.0,Rs crore,secondary,E4,"Consistent with Q1FY27 NOV 17,132 / 1.19"
+Blinkit (Eternal),Q4FY26,2026-03-31,orders,273.9,million,secondary,E4;E7,Tracker cites Eternal KPI databook
+Blinkit (Eternal),Q4FY26,2026-03-31,aov_net,525.0,Rs,secondary,E4;E7,
+Blinkit (Eternal),Q4FY26,2026-03-31,dark_stores_end,2243.0,count,derived,E2,"Q1FY27 stores 2,443 minus 200 net adds"
+Blinkit (Eternal),Q4FY26,2026-03-31,adj_ebitda,37.0,Rs crore,secondary,E4;E7,
+Blinkit (Eternal),Q4FY26,2026-03-31,revenue,13232.0,Rs crore,reported,E2,
+Blinkit (Eternal),Q4FY26,2026-03-31,contribution_margin_pct,4.2,% (denominator unclear),secondary,E7,Tracker cites Eternal KPI databook; Eternal reports CM on NOV basis
+Blinkit (Eternal),Q1FY27,2026-06-30,order_value_nov,17132.0,Rs crore,reported,E2,+86% YoY
+Blinkit (Eternal),Q1FY27,2026-06-30,orders,331.0,million,secondary,E4,
+Blinkit (Eternal),Q1FY27,2026-06-30,aov_net,518.0,Rs,secondary,E4,
+Blinkit (Eternal),Q1FY27,2026-06-30,dark_stores_end,2443.0,count,reported,E2,200 net adds
+Blinkit (Eternal),Q1FY27,2026-06-30,adj_ebitda,102.0,Rs crore,reported,E2,0.6% of NOV
+Blinkit (Eternal),Q1FY27,2026-06-30,revenue,15664.0,Rs crore,reported,E2;E1,
+Blinkit (Eternal),Q1FY27,2026-06-30,contribution_margin_pct,5.3,% of NOV,derived,E5,Q2FY27 CM reported flat QoQ at 5.3%
+Blinkit (Eternal),Q2FY27,2026-09-30,order_value_nov,20940.0,Rs crore,reported,E1,"+79.3% YoY, +22.2% QoQ"
+Blinkit (Eternal),Q2FY27,2026-09-30,aov_net,525.0,Rs,secondary,E5,Reported flat QoQ
+Blinkit (Eternal),Q2FY27,2026-09-30,orders,398.9,million,derived,E1;E5,NOV / net AOV
+Blinkit (Eternal),Q2FY27,2026-09-30,dark_stores_end,2751.0,count,reported,E1,"308 net adds; target 3,500+ by Mar 2027, ~5,000 by Mar 2028"
+Blinkit (Eternal),Q2FY27,2026-09-30,adj_ebitda,184.0,Rs crore,reported,E1,0.9% of NOV
+Blinkit (Eternal),Q2FY27,2026-09-30,revenue,19152.0,Rs crore,reported,E1,
+Blinkit (Eternal),Q2FY27,2026-09-30,contribution_margin_pct,5.3,% of NOV,secondary,E5,"Flat QoQ, +70 bps YoY"
+Blinkit (Eternal),Q2FY27,2026-09-30,mtc,37.0,million,reported,E1,Monthly transacting customers
+Blinkit (Eternal),Q4FY25,2025-03-31,adj_ebitda_pct_of_order_value,-1.9,%,derived,see inputs,adj_ebitda / NOV (GOV for Q4FY25)
+Blinkit (Eternal),Q1FY26,2025-06-30,adj_ebitda_pct_of_order_value,-1.8,%,derived,see inputs,adj_ebitda / NOV (GOV for Q4FY25)
+Blinkit (Eternal),Q1FY26,2025-06-30,adj_ebitda_per_order,-9.2,Rs,derived,see inputs,adj_ebitda / orders
+Blinkit (Eternal),Q1FY26,2025-06-30,orders_per_store_per_day,1365.0,count,derived,see inputs,"orders / days / avg(opening, closing stores); not the same method as Swiggy's"
+Blinkit (Eternal),Q2FY26,2025-09-30,adj_ebitda_pct_of_order_value,-1.3,%,derived,see inputs,adj_ebitda / NOV (GOV for Q4FY25)
+Blinkit (Eternal),Q3FY26,2025-12-31,adj_ebitda_pct_of_order_value,0.0,%,derived,see inputs,adj_ebitda / NOV (GOV for Q4FY25)
+Blinkit (Eternal),Q4FY26,2026-03-31,adj_ebitda_pct_of_order_value,0.3,%,derived,see inputs,adj_ebitda / NOV (GOV for Q4FY25)
+Blinkit (Eternal),Q4FY26,2026-03-31,adj_ebitda_per_order,1.4,Rs,derived,see inputs,adj_ebitda / orders
+Blinkit (Eternal),Q4FY26,2026-03-31,orders_per_store_per_day,1425.0,count,derived,see inputs,"orders / days / avg(opening, closing stores); not the same method as Swiggy's"
+Blinkit (Eternal),Q1FY27,2026-06-30,adj_ebitda_pct_of_order_value,0.6,%,derived,see inputs,adj_ebitda / NOV (GOV for Q4FY25)
+Blinkit (Eternal),Q1FY27,2026-06-30,adj_ebitda_per_order,3.1,Rs,derived,see inputs,adj_ebitda / orders
+Blinkit (Eternal),Q1FY27,2026-06-30,orders_per_store_per_day,1552.0,count,derived,see inputs,"orders / days / avg(opening, closing stores); not the same method as Swiggy's"
+Blinkit (Eternal),Q2FY27,2026-09-30,adj_ebitda_pct_of_order_value,0.9,%,derived,see inputs,adj_ebitda / NOV (GOV for Q4FY25)
+Blinkit (Eternal),Q2FY27,2026-09-30,adj_ebitda_per_order,4.6,Rs,derived,see inputs,adj_ebitda / orders
+Blinkit (Eternal),Q2FY27,2026-09-30,orders_per_store_per_day,1670.0,count,derived,see inputs,"orders / days / avg(opening, closing stores); not the same method as Swiggy's"
+Zepto,Q1FY24,2023-06-30,orders,25.45,million,reported,Z1,
+Zepto,Q1FY24,2023-06-30,orders_per_day,279649.0,count,reported,Z1,
+Zepto,Q1FY24,2023-06-30,orders_per_store_per_day,1279.0,count,reported,Z1,Company KPI
+Zepto,Q1FY24,2023-06-30,order_value_nrv,1017.0,Rs crore,reported,Z1,"NRV: goods value net of discounts + fees, subscriptions, ads, incl. taxes. Closest to NOV, not identical"
+Zepto,Q1FY24,2023-06-30,aov_net,400.0,Rs,derived,Z1,NRV / orders
+Zepto,Q1FY24,2023-06-30,revenue,866.0,Rs crore,reported,Z1,
+Zepto,Q1FY24,2023-06-30,revenue_per_order,340.4,Rs,derived,Z1,revenue / orders
+Zepto,Q1FY24,2023-06-30,dark_stores_end,231.0,count,reported,Z1,
+Zepto,Q1FY24,2023-06-30,atu,5.98,million,reported,Z1,"Annual (trailing 12 month) transacting users, not monthly"
+Zepto,Q1FY24,2023-06-30,adj_ebitda,-244.0,Rs crore,reported,Z1,
+Zepto,Q1FY24,2023-06-30,adj_ebitda_pct_of_order_value,-23.98,%,reported,Z1,% of NRV
+Zepto,Q1FY24,2023-06-30,adj_ebitda_per_order,-95.84,Rs,reported,Z1,
+Zepto,Q1FY24,2023-06-30,net_loss,-252.0,Rs crore,reported,Z1,Restated loss for the period
+Zepto,Q2FY24,2023-09-30,orders,28.48,million,reported,Z1,
+Zepto,Q2FY24,2023-09-30,orders_per_day,309539.0,count,reported,Z1,
+Zepto,Q2FY24,2023-09-30,orders_per_store_per_day,1246.0,count,reported,Z1,Company KPI
+Zepto,Q2FY24,2023-09-30,order_value_nrv,1152.0,Rs crore,reported,Z1,"NRV: goods value net of discounts + fees, subscriptions, ads, incl. taxes. Closest to NOV, not identical"
+Zepto,Q2FY24,2023-09-30,aov_net,405.0,Rs,derived,Z1,NRV / orders
+Zepto,Q2FY24,2023-09-30,revenue,1035.0,Rs crore,reported,Z1,
+Zepto,Q2FY24,2023-09-30,revenue_per_order,363.6,Rs,derived,Z1,revenue / orders
+Zepto,Q2FY24,2023-09-30,dark_stores_end,271.0,count,reported,Z1,
+Zepto,Q2FY24,2023-09-30,atu,6.43,million,reported,Z1,"Annual (trailing 12 month) transacting users, not monthly"
+Zepto,Q2FY24,2023-09-30,adj_ebitda,-233.0,Rs crore,reported,Z1,
+Zepto,Q2FY24,2023-09-30,adj_ebitda_pct_of_order_value,-20.23,%,reported,Z1,% of NRV
+Zepto,Q2FY24,2023-09-30,adj_ebitda_per_order,-81.83,Rs,reported,Z1,
+Zepto,Q2FY24,2023-09-30,net_loss,-257.0,Rs crore,reported,Z1,Restated loss for the period
+Zepto,Q3FY24,2023-12-31,orders,33.79,million,reported,Z1,
+Zepto,Q3FY24,2023-12-31,orders_per_day,367330.0,count,reported,Z1,
+Zepto,Q3FY24,2023-12-31,orders_per_store_per_day,1243.0,count,reported,Z1,Company KPI
+Zepto,Q3FY24,2023-12-31,order_value_nrv,1336.0,Rs crore,reported,Z1,"NRV: goods value net of discounts + fees, subscriptions, ads, incl. taxes. Closest to NOV, not identical"
+Zepto,Q3FY24,2023-12-31,aov_net,395.0,Rs,derived,Z1,NRV / orders
+Zepto,Q3FY24,2023-12-31,revenue,1145.0,Rs crore,reported,Z1,
+Zepto,Q3FY24,2023-12-31,revenue_per_order,339.0,Rs,derived,Z1,revenue / orders
+Zepto,Q3FY24,2023-12-31,dark_stores_end,321.0,count,reported,Z1,
+Zepto,Q3FY24,2023-12-31,atu,7.97,million,reported,Z1,"Annual (trailing 12 month) transacting users, not monthly"
+Zepto,Q3FY24,2023-12-31,adj_ebitda,-309.0,Rs crore,reported,Z1,
+Zepto,Q3FY24,2023-12-31,adj_ebitda_pct_of_order_value,-23.15,%,reported,Z1,% of NRV
+Zepto,Q3FY24,2023-12-31,adj_ebitda_per_order,-91.47,Rs,reported,Z1,
+Zepto,Q3FY24,2023-12-31,net_loss,-314.0,Rs crore,reported,Z1,Restated loss for the period
+Zepto,Q4FY24,2024-03-31,orders,45.15,million,reported,Z1,
+Zepto,Q4FY24,2024-03-31,orders_per_day,496154.0,count,reported,Z1,
+Zepto,Q4FY24,2024-03-31,orders_per_store_per_day,1488.0,count,reported,Z1,Company KPI
+Zepto,Q4FY24,2024-03-31,order_value_nrv,1727.0,Rs crore,reported,Z1,"NRV: goods value net of discounts + fees, subscriptions, ads, incl. taxes. Closest to NOV, not identical"
+Zepto,Q4FY24,2024-03-31,aov_net,382.0,Rs,derived,Z1,NRV / orders
+Zepto,Q4FY24,2024-03-31,revenue,1407.0,Rs crore,reported,Z1,
+Zepto,Q4FY24,2024-03-31,revenue_per_order,311.7,Rs,derived,Z1,revenue / orders
+Zepto,Q4FY24,2024-03-31,dark_stores_end,337.0,count,reported,Z1,
+Zepto,Q4FY24,2024-03-31,atu,10.57,million,reported,Z1,"Annual (trailing 12 month) transacting users, not monthly"
+Zepto,Q4FY24,2024-03-31,adj_ebitda,-339.0,Rs crore,reported,Z1,
+Zepto,Q4FY24,2024-03-31,adj_ebitda_pct_of_order_value,-19.61,%,reported,Z1,% of NRV
+Zepto,Q4FY24,2024-03-31,adj_ebitda_per_order,-74.98,Rs,reported,Z1,
+Zepto,Q4FY24,2024-03-31,net_loss,-392.0,Rs crore,reported,Z1,Restated loss for the period
+Zepto,Q1FY25,2024-06-30,orders,51.23,million,reported,Z1,
+Zepto,Q1FY25,2024-06-30,orders_per_day,563012.0,count,reported,Z1,
+Zepto,Q1FY25,2024-06-30,orders_per_store_per_day,1648.0,count,reported,Z1,Company KPI
+Zepto,Q1FY25,2024-06-30,order_value_nrv,2014.0,Rs crore,reported,Z1,"NRV: goods value net of discounts + fees, subscriptions, ads, incl. taxes. Closest to NOV, not identical"
+Zepto,Q1FY25,2024-06-30,aov_net,393.0,Rs,derived,Z1,NRV / orders
+Zepto,Q1FY25,2024-06-30,revenue,1650.0,Rs crore,reported,Z1,
+Zepto,Q1FY25,2024-06-30,revenue_per_order,322.0,Rs,derived,Z1,revenue / orders
+Zepto,Q1FY25,2024-06-30,dark_stores_end,356.0,count,reported,Z1,
+Zepto,Q1FY25,2024-06-30,atu,12.51,million,reported,Z1,"Annual (trailing 12 month) transacting users, not monthly"
+Zepto,Q1FY25,2024-06-30,adj_ebitda,-316.0,Rs crore,reported,Z1,
+Zepto,Q1FY25,2024-06-30,adj_ebitda_pct_of_order_value,-15.69,%,reported,Z1,% of NRV
+Zepto,Q1FY25,2024-06-30,adj_ebitda_per_order,-61.68,Rs,reported,Z1,
+Zepto,Q1FY25,2024-06-30,net_loss,-395.0,Rs crore,reported,Z1,Restated loss for the period
+Zepto,Q2FY25,2024-09-30,orders,62.61,million,reported,Z1,
+Zepto,Q2FY25,2024-09-30,orders_per_day,680597.0,count,reported,Z1,
+Zepto,Q2FY25,2024-09-30,orders_per_store_per_day,1735.0,count,reported,Z1,Company KPI
+Zepto,Q2FY25,2024-09-30,order_value_nrv,2460.0,Rs crore,reported,Z1,"NRV: goods value net of discounts + fees, subscriptions, ads, incl. taxes. Closest to NOV, not identical"
+Zepto,Q2FY25,2024-09-30,aov_net,393.0,Rs,derived,Z1,NRV / orders
+Zepto,Q2FY25,2024-09-30,revenue,2056.0,Rs crore,reported,Z1,
+Zepto,Q2FY25,2024-09-30,revenue_per_order,328.3,Rs,derived,Z1,revenue / orders
+Zepto,Q2FY25,2024-09-30,dark_stores_end,497.0,count,reported,Z1,
+Zepto,Q2FY25,2024-09-30,atu,16.16,million,reported,Z1,"Annual (trailing 12 month) transacting users, not monthly"
+Zepto,Q2FY25,2024-09-30,adj_ebitda,-822.0,Rs crore,reported,Z1,
+Zepto,Q2FY25,2024-09-30,adj_ebitda_pct_of_order_value,-33.41,%,reported,Z1,% of NRV
+Zepto,Q2FY25,2024-09-30,adj_ebitda_per_order,-131.26,Rs,reported,Z1,
+Zepto,Q2FY25,2024-09-30,net_loss,-800.0,Rs crore,reported,Z1,Restated loss for the period
+Zepto,Q3FY25,2024-12-31,orders,94.64,million,reported,Z1,
+Zepto,Q3FY25,2024-12-31,orders_per_day,1028738.0,count,reported,Z1,
+Zepto,Q3FY25,2024-12-31,orders_per_store_per_day,1625.0,count,reported,Z1,Company KPI
+Zepto,Q3FY25,2024-12-31,order_value_nrv,3528.0,Rs crore,reported,Z1,"NRV: goods value net of discounts + fees, subscriptions, ads, incl. taxes. Closest to NOV, not identical"
+Zepto,Q3FY25,2024-12-31,aov_net,373.0,Rs,derived,Z1,NRV / orders
+Zepto,Q3FY25,2024-12-31,revenue,3127.0,Rs crore,reported,Z1,
+Zepto,Q3FY25,2024-12-31,revenue_per_order,330.4,Rs,derived,Z1,revenue / orders
+Zepto,Q3FY25,2024-12-31,dark_stores_end,872.0,count,reported,Z1,
+Zepto,Q3FY25,2024-12-31,atu,25.5,million,reported,Z1,"Annual (trailing 12 month) transacting users, not monthly"
+Zepto,Q3FY25,2024-12-31,adj_ebitda,-1620.0,Rs crore,reported,Z1,
+Zepto,Q3FY25,2024-12-31,adj_ebitda_pct_of_order_value,-45.92,%,reported,Z1,% of NRV
+Zepto,Q3FY25,2024-12-31,adj_ebitda_per_order,-171.17,Rs,reported,Z1,
+Zepto,Q3FY25,2024-12-31,net_loss,-1673.0,Rs crore,reported,Z1,Restated loss for the period
+Zepto,Q4FY25,2025-03-31,orders,123.61,million,reported,Z1,
+Zepto,Q4FY25,2025-03-31,orders_per_day,1373487.0,count,reported,Z1,
+Zepto,Q4FY25,2025-03-31,orders_per_store_per_day,1425.0,count,reported,Z1,Company KPI
+Zepto,Q4FY25,2025-03-31,order_value_nrv,4703.0,Rs crore,reported,Z1,"NRV: goods value net of discounts + fees, subscriptions, ads, incl. taxes. Closest to NOV, not identical"
+Zepto,Q4FY25,2025-03-31,aov_net,380.0,Rs,derived,Z1,NRV / orders
+Zepto,Q4FY25,2025-03-31,revenue,4278.0,Rs crore,reported,Z1,
+Zepto,Q4FY25,2025-03-31,revenue_per_order,346.1,Rs,derived,Z1,revenue / orders
+Zepto,Q4FY25,2025-03-31,dark_stores_end,1029.0,count,reported,Z1,
+Zepto,Q4FY25,2025-03-31,atu,38.38,million,reported,Z1,"Annual (trailing 12 month) transacting users, not monthly"
+Zepto,Q4FY25,2025-03-31,adj_ebitda,-1764.0,Rs crore,reported,Z1,
+Zepto,Q4FY25,2025-03-31,adj_ebitda_pct_of_order_value,-37.51,%,reported,Z1,% of NRV
+Zepto,Q4FY25,2025-03-31,adj_ebitda_per_order,-142.68,Rs,reported,Z1,
+Zepto,Q4FY25,2025-03-31,net_loss,-1832.0,Rs crore,reported,Z1,Restated loss for the period
+Zepto,Q1FY26,2025-06-30,orders,128.8,million,reported,Z1,
+Zepto,Q1FY26,2025-06-30,orders_per_day,1415365.0,count,reported,Z1,
+Zepto,Q1FY26,2025-06-30,orders_per_store_per_day,1388.0,count,reported,Z1,Company KPI
+Zepto,Q1FY26,2025-06-30,order_value_nrv,5171.0,Rs crore,reported,Z1,"NRV: goods value net of discounts + fees, subscriptions, ads, incl. taxes. Closest to NOV, not identical"
+Zepto,Q1FY26,2025-06-30,aov_net,401.0,Rs,derived,Z1,NRV / orders
+Zepto,Q1FY26,2025-06-30,revenue,4622.0,Rs crore,reported,Z1,
+Zepto,Q1FY26,2025-06-30,revenue_per_order,358.9,Rs,derived,Z1,revenue / orders
+Zepto,Q1FY26,2025-06-30,dark_stores_end,1024.0,count,reported,Z1,
+Zepto,Q1FY26,2025-06-30,atu,43.66,million,reported,Z1,"Annual (trailing 12 month) transacting users, not monthly"
+Zepto,Q1FY26,2025-06-30,adj_ebitda,-1009.0,Rs crore,reported,Z1,
+Zepto,Q1FY26,2025-06-30,adj_ebitda_pct_of_order_value,-19.51,%,reported,Z1,% of NRV
+Zepto,Q1FY26,2025-06-30,adj_ebitda_per_order,-78.35,Rs,reported,Z1,
+Zepto,Q1FY26,2025-06-30,net_loss,-1060.0,Rs crore,reported,Z1,Restated loss for the period
+Zepto,Q2FY26,2025-09-30,orders,134.45,million,reported,Z1,
+Zepto,Q2FY26,2025-09-30,orders_per_day,1461439.0,count,reported,Z1,
+Zepto,Q2FY26,2025-09-30,orders_per_store_per_day,1433.0,count,reported,Z1,Company KPI
+Zepto,Q2FY26,2025-09-30,order_value_nrv,5175.0,Rs crore,reported,Z1,"NRV: goods value net of discounts + fees, subscriptions, ads, incl. taxes. Closest to NOV, not identical"
+Zepto,Q2FY26,2025-09-30,aov_net,385.0,Rs,derived,Z1,NRV / orders
+Zepto,Q2FY26,2025-09-30,revenue,4685.0,Rs crore,reported,Z1,
+Zepto,Q2FY26,2025-09-30,revenue_per_order,348.5,Rs,derived,Z1,revenue / orders
+Zepto,Q2FY26,2025-09-30,dark_stores_end,1046.0,count,reported,Z1,
+Zepto,Q2FY26,2025-09-30,atu,48.55,million,reported,Z1,"Annual (trailing 12 month) transacting users, not monthly"
+Zepto,Q2FY26,2025-09-30,adj_ebitda,-1476.0,Rs crore,reported,Z1,
+Zepto,Q2FY26,2025-09-30,adj_ebitda_pct_of_order_value,-28.53,%,reported,Z1,% of NRV
+Zepto,Q2FY26,2025-09-30,adj_ebitda_per_order,-109.8,Rs,reported,Z1,
+Zepto,Q2FY26,2025-09-30,net_loss,-1618.0,Rs crore,reported,Z1,Restated loss for the period
+Zepto,Q3FY26,2025-12-31,orders,166.91,million,reported,Z1,
+Zepto,Q3FY26,2025-12-31,orders_per_day,1814288.0,count,reported,Z1,
+Zepto,Q3FY26,2025-12-31,orders_per_store_per_day,1722.0,count,reported,Z1,Company KPI
+Zepto,Q3FY26,2025-12-31,order_value_nrv,6336.0,Rs crore,reported,Z1,"NRV: goods value net of discounts + fees, subscriptions, ads, incl. taxes. Closest to NOV, not identical"
+Zepto,Q3FY26,2025-12-31,aov_net,380.0,Rs,derived,Z1,NRV / orders
+Zepto,Q3FY26,2025-12-31,revenue,5818.0,Rs crore,reported,Z1,
+Zepto,Q3FY26,2025-12-31,revenue_per_order,348.6,Rs,derived,Z1,revenue / orders
+Zepto,Q3FY26,2025-12-31,dark_stores_end,1065.0,count,reported,Z1,
+Zepto,Q3FY26,2025-12-31,atu,49.54,million,reported,Z1,"Annual (trailing 12 month) transacting users, not monthly"
+Zepto,Q3FY26,2025-12-31,adj_ebitda,-1309.0,Rs crore,reported,Z1,
+Zepto,Q3FY26,2025-12-31,adj_ebitda_pct_of_order_value,-20.66,%,reported,Z1,% of NRV
+Zepto,Q3FY26,2025-12-31,adj_ebitda_per_order,-78.4,Rs,reported,Z1,
+Zepto,Q3FY26,2025-12-31,net_loss,-1689.0,Rs crore,reported,Z1,Restated loss for the period
+Zepto,Q4FY26,2026-03-31,orders,210.01,million,reported,Z1,
+Zepto,Q4FY26,2026-03-31,orders_per_day,2333488.0,count,reported,Z1,
+Zepto,Q4FY26,2026-03-31,orders_per_store_per_day,2140.0,count,reported,Z1,Company KPI
+Zepto,Q4FY26,2026-03-31,order_value_nrv,8134.0,Rs crore,reported,Z1,"NRV: goods value net of discounts + fees, subscriptions, ads, incl. taxes. Closest to NOV, not identical"
+Zepto,Q4FY26,2026-03-31,aov_net,387.0,Rs,derived,Z1,NRV / orders
+Zepto,Q4FY26,2026-03-31,revenue,7498.0,Rs crore,reported,Z1,
+Zepto,Q4FY26,2026-03-31,revenue_per_order,357.0,Rs,derived,Z1,revenue / orders
+Zepto,Q4FY26,2026-03-31,dark_stores_end,1139.0,count,reported,Z1,
+Zepto,Q4FY26,2026-03-31,atu,47.97,million,reported,Z1,"Annual (trailing 12 month) transacting users, not monthly"
+Zepto,Q4FY26,2026-03-31,adj_ebitda,-1248.0,Rs crore,reported,Z1,
+Zepto,Q4FY26,2026-03-31,adj_ebitda_pct_of_order_value,-15.34,%,reported,Z1,% of NRV
+Zepto,Q4FY26,2026-03-31,adj_ebitda_per_order,-59.4,Rs,reported,Z1,
+Zepto,Q4FY26,2026-03-31,net_loss,-1539.0,Rs crore,reported,Z1,Restated loss for the period

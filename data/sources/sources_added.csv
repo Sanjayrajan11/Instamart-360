@@ -1,0 +1,10 @@
+source_id,company,title,type,published,url
+G1,Geography,"Census of India 2011, million-plus urban agglomerations (table as reproduced on Wikipedia)",Census (secondary copy),2011,https://en.wikipedia.org/wiki/List_of_million-plus_urban_agglomerations_in_India
+G2,Geography,"Census of India 2011, district household indicators (GitHub copy)",Census (secondary copy),2011,https://github.com/nishusharma1608/India-Census-2011-Analysis
+G3,Geography,"RBI Handbook of Statistics on the Indian Economy 2025-26, Table 9, per capita NSDP 2024-25 (as reproduced by Advanton)",RBI / NSO (secondary copy),2026-07,https://advanton.com/per-capita-income-by-state-india/
+G4,Government,"DoPT list of holidays 2027, O.M. F.No.12/2/2023-JCA (PDF copy)",Government order,2026-07,https://www.gconnect.in/gc22/wp-content/uploads/2026/07/Holiday-list-2027.pdf
+G5,Geography,DataMeet India boundaries and Census 2011 district polygons (CC BY 4.0),Open geodata,2011,https://github.com/datameet/maps
+W1,Weather,"Open-Meteo forecast API (model-based current conditions, CC BY 4.0, free non-commercial use)",Public API,live,https://api.open-meteo.com/v1/forecast
+E9,Eternal/Blinkit,Q1FY26 Shareholders letter,Company filing,2025-07,https://b.zmtcdn.com/investor-relations/Eternal_Shareholders_Letter_Q1FY26_Results.pdf
+S8,Swiggy,Q1 FY2026 Shareholder letter,Company filing,2025-07,https://www.swiggy.com/corporate/wp-content/uploads/2025/07/Q1-FY2026-Shareholder-letter.pdf
+S9,Swiggy,Q2 FY2026 Shareholder letter,Company filing,2025-10,https://www.swiggy.com/corporate/wp-content/uploads/2025/10/Q2-FY2026-Shareholder-letter.pdf

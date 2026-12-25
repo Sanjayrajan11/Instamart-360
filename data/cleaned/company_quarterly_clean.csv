@@ -1,0 +1,475 @@
+company_key,quarter_key,metric_key,value,classification,source_ids,note,loaded_at
+1,202404,1,50.0,Officially reported,S5,,2026-12-25T13:43:37Z
+1,202404,16,465.0,Officially reported,S5,Gross AOV (before discounts),2026-12-25T13:43:37Z
+1,202404,19,523.0,Officially reported,S5,Active dark stores at quarter end,2026-12-25T13:43:37Z
+1,202404,20,1.52,Officially reported,S5,,2026-12-25T13:43:37Z
+1,202404,21,2906.0,Derived from reported,S5,store_area / dark_stores_end,2026-12-25T13:43:37Z
+1,202404,11,-307.0,Officially reported,S5,,2026-12-25T13:43:37Z
+1,202404,14,-61.4,Derived from reported,S5,adj_ebitda / orders,2026-12-25T13:43:37Z
+1,202404,24,4.7,Officially reported,S5,Avg monthly transacting users,2026-12-25T13:43:37Z
+1,202404,22,1096.0,Officially reported,S5,"Company figure, based on active dark-store days",2026-12-25T13:43:37Z
+1,202404,2,2325.0,Derived from reported,S5,orders x gross AOV (matches reported GOV within 0.1% where both exist),2026-12-25T13:43:37Z
+1,202404,12,-13.2,Derived from reported,S5,adj_ebitda / GOV,2026-12-25T13:43:37Z
+1,202501,1,55.9,Officially reported,S5,,2026-12-25T13:43:37Z
+1,202501,16,487.0,Officially reported,S5,Gross AOV (before discounts),2026-12-25T13:43:37Z
+1,202501,19,557.0,Officially reported,S5,Active dark stores at quarter end,2026-12-25T13:43:37Z
+1,202501,20,1.66,Officially reported,S5,,2026-12-25T13:43:37Z
+1,202501,21,2980.0,Derived from reported,S5,store_area / dark_stores_end,2026-12-25T13:43:37Z
+1,202501,11,-318.0,Officially reported,S5,,2026-12-25T13:43:37Z
+1,202501,14,-56.9,Derived from reported,S5,adj_ebitda / orders,2026-12-25T13:43:37Z
+1,202501,24,5.2,Officially reported,S5,Avg monthly transacting users,2026-12-25T13:43:37Z
+1,202501,22,1144.0,Officially reported,S5,"Company figure, based on active dark-store days",2026-12-25T13:43:37Z
+1,202501,2,2722.0,Derived from reported,S5,orders x gross AOV (matches reported GOV within 0.1% where both exist),2026-12-25T13:43:37Z
+1,202501,12,-11.7,Derived from reported,S5,adj_ebitda / GOV,2026-12-25T13:43:37Z
+1,202502,1,67.8,Officially reported,S5,,2026-12-25T13:43:37Z
+1,202502,16,499.0,Officially reported,S5,Gross AOV (before discounts),2026-12-25T13:43:37Z
+1,202502,19,609.0,Officially reported,S5,Active dark stores at quarter end,2026-12-25T13:43:37Z
+1,202502,20,1.95,Officially reported,S5,,2026-12-25T13:43:37Z
+1,202502,21,3202.0,Derived from reported,S5,store_area / dark_stores_end,2026-12-25T13:43:37Z
+1,202502,11,-359.0,Officially reported,S5,,2026-12-25T13:43:37Z
+1,202502,14,-52.9,Derived from reported,S5,adj_ebitda / orders,2026-12-25T13:43:37Z
+1,202502,24,6.2,Officially reported,S5,Avg monthly transacting users,2026-12-25T13:43:37Z
+1,202502,22,1260.0,Officially reported,S5,"Company figure, based on active dark-store days",2026-12-25T13:43:37Z
+1,202502,2,3383.0,Derived from reported,S5,orders x gross AOV (matches reported GOV within 0.1% where both exist),2026-12-25T13:43:37Z
+1,202502,12,-10.6,Derived from reported,S5,adj_ebitda / GOV,2026-12-25T13:43:37Z
+1,202502,9,-1.9,Officially reported,S5,,2026-12-25T13:43:37Z
+1,202502,8,-64.0,Derived from reported,S5,CM% x GOV,2026-12-25T13:43:37Z
+1,202502,10,-9.5,Derived from reported,S5,CM% x gross AOV,2026-12-25T13:43:37Z
+1,202503,1,73.2,Officially reported,S5,,2026-12-25T13:43:37Z
+1,202503,16,534.0,Officially reported,S5,Gross AOV (before discounts),2026-12-25T13:43:37Z
+1,202503,19,705.0,Officially reported,S5,Active dark stores at quarter end,2026-12-25T13:43:37Z
+1,202503,20,2.45,Officially reported,S5,,2026-12-25T13:43:37Z
+1,202503,21,3475.0,Derived from reported,S5,store_area / dark_stores_end,2026-12-25T13:43:37Z
+1,202503,11,-578.0,Officially reported,S5,,2026-12-25T13:43:37Z
+1,202503,14,-79.0,Derived from reported,S5,adj_ebitda / orders,2026-12-25T13:43:37Z
+1,202503,24,7.0,Officially reported,S5,Avg monthly transacting users,2026-12-25T13:43:37Z
+1,202503,22,1236.0,Officially reported,S5,"Company figure, based on active dark-store days",2026-12-25T13:43:37Z
+1,202503,2,3909.0,Derived from reported,S5,orders x gross AOV (matches reported GOV within 0.1% where both exist),2026-12-25T13:43:37Z
+1,202503,12,-14.8,Derived from reported,S5,adj_ebitda / GOV,2026-12-25T13:43:37Z
+1,202503,9,-4.6,Officially reported,S5,,2026-12-25T13:43:37Z
+1,202503,8,-180.0,Derived from reported,S5,CM% x GOV,2026-12-25T13:43:37Z
+1,202503,10,-24.6,Derived from reported,S5,CM% x gross AOV,2026-12-25T13:43:37Z
+1,202503,6,577.0,Officially reported,S4,Quick-commerce segment revenue,2026-12-25T13:43:37Z
+1,202503,18,78.8,Derived from reported,S4,revenue / orders,2026-12-25T13:43:37Z
+1,202503,7,14.8,Derived from reported,S4,revenue / GOV,2026-12-25T13:43:37Z
+1,202504,1,88.6,Officially reported,S5;S3,,2026-12-25T13:43:37Z
+1,202504,16,527.0,Officially reported,S5;S3,Gross AOV (before discounts),2026-12-25T13:43:37Z
+1,202504,19,1021.0,Officially reported,S5;S3,Active dark stores at quarter end,2026-12-25T13:43:37Z
+1,202504,20,3.97,Officially reported,S5;S3,,2026-12-25T13:43:37Z
+1,202504,21,3888.0,Derived from reported,S5;S3,store_area / dark_stores_end,2026-12-25T13:43:37Z
+1,202504,11,-840.0,Officially reported,S5;S3,,2026-12-25T13:43:37Z
+1,202504,14,-94.8,Derived from reported,S5;S3,adj_ebitda / orders,2026-12-25T13:43:37Z
+1,202504,24,9.8,Officially reported,S5;S3,Avg monthly transacting users,2026-12-25T13:43:37Z
+1,202504,22,1190.0,Officially reported,S5;S3,"Company figure, based on active dark-store days",2026-12-25T13:43:37Z
+1,202504,2,4670.0,Officially reported,S5,,2026-12-25T13:43:37Z
+1,202504,12,-18.0,Derived from reported,S5;S3,adj_ebitda / GOV,2026-12-25T13:43:37Z
+1,202504,9,-5.6,Officially reported,S5,,2026-12-25T13:43:37Z
+1,202504,8,-262.0,Derived from reported,S5,CM% x GOV,2026-12-25T13:43:37Z
+1,202504,10,-29.5,Derived from reported,S5,CM% x gross AOV,2026-12-25T13:43:37Z
+1,202504,6,689.0,Officially reported,S3,Quick-commerce segment revenue,2026-12-25T13:43:37Z
+1,202504,18,77.8,Derived from reported,S3,revenue / orders,2026-12-25T13:43:37Z
+1,202504,7,14.8,Derived from reported,S3,revenue / GOV,2026-12-25T13:43:37Z
+1,202601,1,92.4,Officially reported,S3,,2026-12-25T13:43:37Z
+1,202601,16,612.0,Officially reported,S3,Gross AOV (before discounts),2026-12-25T13:43:37Z
+1,202601,19,1062.0,Officially reported,S3,Active dark stores at quarter end,2026-12-25T13:43:37Z
+1,202601,20,4.3,Officially reported,S3,,2026-12-25T13:43:37Z
+1,202601,21,4049.0,Derived from reported,S3,store_area / dark_stores_end,2026-12-25T13:43:37Z
+1,202601,11,-896.0,Officially reported,S3,,2026-12-25T13:43:37Z
+1,202601,14,-97.0,Derived from reported,S3,adj_ebitda / orders,2026-12-25T13:43:37Z
+1,202601,24,11.1,Officially reported,S3,Avg monthly transacting users,2026-12-25T13:43:37Z
+1,202601,22,985.0,Officially reported,S3,"Company figure, based on active dark-store days",2026-12-25T13:43:37Z
+1,202601,2,5655.0,Derived from reported,S3,orders x gross AOV (matches reported GOV within 0.1% where both exist),2026-12-25T13:43:37Z
+1,202601,12,-15.8,Derived from reported,S3,adj_ebitda / GOV,2026-12-25T13:43:37Z
+1,202601,9,-4.6,Derived from reported,S2,Backed out: Q1FY27 -0.2% was +440 bps YoY,2026-12-25T13:43:37Z
+1,202601,8,-260.0,Derived from reported,S2,CM% x GOV,2026-12-25T13:43:37Z
+1,202601,10,-28.2,Derived from reported,S2,CM% x gross AOV,2026-12-25T13:43:37Z
+1,202601,6,806.0,Officially reported,S2,Quick-commerce segment revenue,2026-12-25T13:43:37Z
+1,202601,18,87.2,Derived from reported,S2,revenue / orders,2026-12-25T13:43:37Z
+1,202601,7,14.3,Derived from reported,S2,revenue / GOV,2026-12-25T13:43:37Z
+1,202602,1,100.8,Officially reported,S3;S1,,2026-12-25T13:43:37Z
+1,202602,16,697.0,Officially reported,S3;S1,Gross AOV (before discounts),2026-12-25T13:43:37Z
+1,202602,19,1102.0,Officially reported,S3;S1,Active dark stores at quarter end,2026-12-25T13:43:37Z
+1,202602,20,4.59,Officially reported,S3;S1,,2026-12-25T13:43:37Z
+1,202602,21,4165.0,Derived from reported,S3;S1,store_area / dark_stores_end,2026-12-25T13:43:37Z
+1,202602,11,-849.0,Officially reported,S3;S1,,2026-12-25T13:43:37Z
+1,202602,14,-84.2,Derived from reported,S3;S1,adj_ebitda / orders,2026-12-25T13:43:37Z
+1,202602,24,12.0,Officially reported,S3;S1,Avg monthly transacting users,2026-12-25T13:43:37Z
+1,202602,22,1025.0,Officially reported,S3;S1,"Company figure, based on active dark-store days",2026-12-25T13:43:37Z
+1,202602,2,7026.0,Derived from reported,S3;S1,orders x gross AOV (matches reported GOV within 0.1% where both exist),2026-12-25T13:43:37Z
+1,202602,12,-12.1,Derived from reported,S3;S1,adj_ebitda / GOV,2026-12-25T13:43:37Z
+1,202602,3,4918.0,Derived from reported,S1;S2,GOV x NOV%-of-GOV printed in letter,2026-12-25T13:43:37Z
+1,202602,13,-17.3,Derived from reported,S3;S1,"adj_ebitda / NOV (use this to compare with Blinkit, which reports on NOV)",2026-12-25T13:43:37Z
+1,202602,17,488.0,Derived from reported,S3;S1,"NOV / orders (letter prints Rs 506 for Q2FY27, Rs 485 for Q2FY26)",2026-12-25T13:43:37Z
+1,202602,9,-2.6,Derived from reported,S1;S4,Backed out: Q2FY27 -1.0% was +157 bps YoY; Q3FY26 -2.5% was +9 bps QoQ,2026-12-25T13:43:37Z
+1,202602,8,-183.0,Derived from reported,S1;S4,CM% x GOV,2026-12-25T13:43:37Z
+1,202602,10,-18.1,Derived from reported,S1;S4,CM% x gross AOV,2026-12-25T13:43:37Z
+1,202602,6,980.0,Officially reported,S4,Quick-commerce segment revenue,2026-12-25T13:43:37Z
+1,202602,18,97.2,Derived from reported,S4,revenue / orders,2026-12-25T13:43:37Z
+1,202602,7,13.9,Derived from reported,S4,revenue / GOV,2026-12-25T13:43:37Z
+1,202603,1,106.4,Officially reported,S3;S1,,2026-12-25T13:43:37Z
+1,202603,16,746.0,Officially reported,S3;S1,Gross AOV (before discounts),2026-12-25T13:43:37Z
+1,202603,19,1136.0,Officially reported,S3;S1,Active dark stores at quarter end,2026-12-25T13:43:37Z
+1,202603,20,4.79,Officially reported,S3;S1,,2026-12-25T13:43:37Z
+1,202603,21,4217.0,Derived from reported,S3;S1,store_area / dark_stores_end,2026-12-25T13:43:37Z
+1,202603,11,-908.0,Officially reported,S3;S1,,2026-12-25T13:43:37Z
+1,202603,14,-85.3,Derived from reported,S3;S1,adj_ebitda / orders,2026-12-25T13:43:37Z
+1,202603,24,12.8,Officially reported,S3;S1,Avg monthly transacting users,2026-12-25T13:43:37Z
+1,202603,22,1034.0,Officially reported,S3;S1,"Company figure, based on active dark-store days",2026-12-25T13:43:37Z
+1,202603,2,7938.0,Officially reported,S4,,2026-12-25T13:43:37Z
+1,202603,12,-11.4,Derived from reported,S3;S1,adj_ebitda / GOV,2026-12-25T13:43:37Z
+1,202603,3,5477.0,Derived from reported,S1;S2,GOV x NOV%-of-GOV printed in letter,2026-12-25T13:43:37Z
+1,202603,13,-16.6,Derived from reported,S3;S1,"adj_ebitda / NOV (use this to compare with Blinkit, which reports on NOV)",2026-12-25T13:43:37Z
+1,202603,17,515.0,Derived from reported,S3;S1,"NOV / orders (letter prints Rs 506 for Q2FY27, Rs 485 for Q2FY26)",2026-12-25T13:43:37Z
+1,202603,9,-2.5,Officially reported,S4,,2026-12-25T13:43:37Z
+1,202603,8,-198.0,Derived from reported,S4,CM% x GOV,2026-12-25T13:43:37Z
+1,202603,10,-18.7,Derived from reported,S4,CM% x gross AOV,2026-12-25T13:43:37Z
+1,202603,6,1016.0,Officially reported,S4,Quick-commerce segment revenue,2026-12-25T13:43:37Z
+1,202603,18,95.5,Derived from reported,S4,revenue / orders,2026-12-25T13:43:37Z
+1,202603,7,12.8,Derived from reported,S4,revenue / GOV,2026-12-25T13:43:37Z
+1,202604,1,112.6,Officially reported,S3;S1,,2026-12-25T13:43:37Z
+1,202604,16,700.0,Officially reported,S3;S1,Gross AOV (before discounts),2026-12-25T13:43:37Z
+1,202604,19,1143.0,Officially reported,S3;S1,Active dark stores at quarter end,2026-12-25T13:43:37Z
+1,202604,20,4.81,Officially reported,S3;S1,,2026-12-25T13:43:37Z
+1,202604,21,4208.0,Derived from reported,S3;S1,store_area / dark_stores_end,2026-12-25T13:43:37Z
+1,202604,11,-858.0,Officially reported,S3;S1,,2026-12-25T13:43:37Z
+1,202604,14,-76.2,Derived from reported,S3;S1,adj_ebitda / orders,2026-12-25T13:43:37Z
+1,202604,24,13.3,Officially reported,S3;S1,Avg monthly transacting users,2026-12-25T13:43:37Z
+1,202604,22,1093.0,Officially reported,S3;S1,"Company figure, based on active dark-store days",2026-12-25T13:43:37Z
+1,202604,2,7881.0,Officially reported,S3,,2026-12-25T13:43:37Z
+1,202604,12,-10.9,Derived from reported,S3;S1,adj_ebitda / GOV,2026-12-25T13:43:37Z
+1,202604,3,5675.0,Officially reported,S3,,2026-12-25T13:43:37Z
+1,202604,13,-15.1,Derived from reported,S3;S1,"adj_ebitda / NOV (use this to compare with Blinkit, which reports on NOV)",2026-12-25T13:43:37Z
+1,202604,17,504.0,Derived from reported,S3;S1,"NOV / orders (letter prints Rs 506 for Q2FY27, Rs 485 for Q2FY26)",2026-12-25T13:43:37Z
+1,202604,9,-1.8,Officially reported,S3,Quarter average; March 2026 month alone -1.1%,2026-12-25T13:43:37Z
+1,202604,8,-142.0,Derived from reported,S3,CM% x GOV,2026-12-25T13:43:37Z
+1,202604,10,-12.6,Derived from reported,S3,CM% x gross AOV,2026-12-25T13:43:37Z
+1,202604,6,1057.0,Officially reported,S3;S2,Quick-commerce segment revenue,2026-12-25T13:43:37Z
+1,202604,18,93.9,Derived from reported,S3;S2,revenue / orders,2026-12-25T13:43:37Z
+1,202604,7,13.4,Derived from reported,S3;S2,revenue / GOV,2026-12-25T13:43:37Z
+1,202701,1,114.5,Officially reported,S1,,2026-12-25T13:43:37Z
+1,202701,16,691.0,Officially reported,S1,Gross AOV (before discounts),2026-12-25T13:43:37Z
+1,202701,19,1171.0,Officially reported,S1,Active dark stores at quarter end,2026-12-25T13:43:37Z
+1,202701,20,4.92,Officially reported,S1,,2026-12-25T13:43:37Z
+1,202701,21,4202.0,Derived from reported,S1,store_area / dark_stores_end,2026-12-25T13:43:37Z
+1,202701,11,-778.0,Officially reported,S1,,2026-12-25T13:43:37Z
+1,202701,14,-67.9,Derived from reported,S1,adj_ebitda / orders,2026-12-25T13:43:37Z
+1,202701,24,13.5,Officially reported,S1,Avg monthly transacting users,2026-12-25T13:43:37Z
+1,202701,22,1089.0,Officially reported,S1,"Company figure, based on active dark-store days",2026-12-25T13:43:37Z
+1,202701,2,7907.0,Officially reported,S2,,2026-12-25T13:43:37Z
+1,202701,12,-9.8,Derived from reported,S1,adj_ebitda / GOV,2026-12-25T13:43:37Z
+1,202701,3,5817.0,Officially reported,S2,,2026-12-25T13:43:37Z
+1,202701,13,-13.4,Derived from reported,S1,"adj_ebitda / NOV (use this to compare with Blinkit, which reports on NOV)",2026-12-25T13:43:37Z
+1,202701,17,508.0,Derived from reported,S1,"NOV / orders (letter prints Rs 506 for Q2FY27, Rs 485 for Q2FY26)",2026-12-25T13:43:37Z
+1,202701,9,-0.2,Officially reported,S2,Letter says contribution break-even reached in May 2026,2026-12-25T13:43:37Z
+1,202701,8,-16.0,Derived from reported,S2,CM% x GOV,2026-12-25T13:43:37Z
+1,202701,10,-1.4,Derived from reported,S2,CM% x gross AOV,2026-12-25T13:43:37Z
+1,202701,6,1232.0,Officially reported,S2,Quick-commerce segment revenue,2026-12-25T13:43:37Z
+1,202701,18,107.6,Derived from reported,S2,revenue / orders,2026-12-25T13:43:37Z
+1,202701,7,15.6,Derived from reported,S2,revenue / GOV,2026-12-25T13:43:37Z
+1,202702,1,130.3,Officially reported,S1,,2026-12-25T13:43:37Z
+1,202702,16,708.0,Officially reported,S1,Gross AOV (before discounts),2026-12-25T13:43:37Z
+1,202702,19,1240.0,Officially reported,S1,Active dark stores at quarter end,2026-12-25T13:43:37Z
+1,202702,20,5.21,Officially reported,S1,,2026-12-25T13:43:37Z
+1,202702,21,4202.0,Derived from reported,S1,store_area / dark_stores_end,2026-12-25T13:43:37Z
+1,202702,11,-895.0,Officially reported,S1,,2026-12-25T13:43:37Z
+1,202702,14,-68.7,Derived from reported,S1,adj_ebitda / orders,2026-12-25T13:43:37Z
+1,202702,24,14.8,Officially reported,S1,Avg monthly transacting users,2026-12-25T13:43:37Z
+1,202702,22,1192.0,Officially reported,S1,"Company figure, based on active dark-store days",2026-12-25T13:43:37Z
+1,202702,2,9230.0,Officially reported,S1,,2026-12-25T13:43:37Z
+1,202702,12,-9.7,Derived from reported,S1,adj_ebitda / GOV,2026-12-25T13:43:37Z
+1,202702,3,6594.0,Officially reported,S1,,2026-12-25T13:43:37Z
+1,202702,13,-13.6,Derived from reported,S1,"adj_ebitda / NOV (use this to compare with Blinkit, which reports on NOV)",2026-12-25T13:43:37Z
+1,202702,17,506.0,Derived from reported,S1,"NOV / orders (letter prints Rs 506 for Q2FY27, Rs 485 for Q2FY26)",2026-12-25T13:43:37Z
+1,202702,9,-1.0,Officially reported,S1,Fell 82 bps QoQ: ~100 bps growth investment + new-store under-utilisation,2026-12-25T13:43:37Z
+1,202702,8,-92.0,Derived from reported,S1,CM% x GOV,2026-12-25T13:43:37Z
+1,202702,10,-7.1,Derived from reported,S1,CM% x gross AOV,2026-12-25T13:43:37Z
+1,202702,6,1306.0,Officially reported,S1;S6,Confirmed in the segment note of the Q2FY27 letter,2026-12-25T13:43:37Z
+1,202702,18,100.2,Derived from reported,S6,revenue / orders,2026-12-25T13:43:37Z
+1,202702,7,14.1,Derived from reported,S6,revenue / GOV,2026-12-25T13:43:37Z
+2,202503,6,1399.0,Officially reported,E9,,2026-12-25T13:43:37Z
+2,202503,11,-103.0,Officially reported,E9,,2026-12-25T13:43:37Z
+2,202504,2,9421.0,Officially reported,E9,,2026-12-25T13:43:37Z
+2,202504,19,1301.0,Officially reported,E9,,2026-12-25T13:43:37Z
+2,202504,11,-178.0,Officially reported,E9,,2026-12-25T13:43:37Z
+2,202504,6,1709.0,Officially reported,E9,,2026-12-25T13:43:37Z
+2,202601,3,9203.0,Officially reported,E9,"Corrected from 9206 to 9203, the figure in the company letter",2026-12-25T13:43:37Z
+2,202601,1,176.7,Officially reported,E9,,2026-12-25T13:43:37Z
+2,202601,17,521.0,Officially reported,E9,,2026-12-25T13:43:37Z
+2,202601,19,1544.0,Officially reported,E9,,2026-12-25T13:43:37Z
+2,202601,11,-162.0,Officially reported,E9,,2026-12-25T13:43:37Z
+2,202601,6,2400.0,Officially reported,E9,Inventory (1P) model starts; revenue not comparable with earlier quarters,2026-12-25T13:43:37Z
+2,202602,3,11679.0,Officially reported,E1,,2026-12-25T13:43:37Z
+2,202602,19,1816.0,Officially reported,E1,,2026-12-25T13:43:37Z
+2,202602,11,-156.0,Officially reported,E1,,2026-12-25T13:43:37Z
+2,202602,6,9891.0,Officially reported,E1,Includes full value of 1P sales,2026-12-25T13:43:37Z
+2,202603,3,13300.0,Officially reported,E1,,2026-12-25T13:43:37Z
+2,202603,19,2027.0,Officially reported,E1,,2026-12-25T13:43:37Z
+2,202603,11,4.0,Officially reported,E1,,2026-12-25T13:43:37Z
+2,202603,6,12256.0,Officially reported,E1,,2026-12-25T13:43:37Z
+2,202604,3,14386.0,Officially reported,E1,,2026-12-25T13:43:37Z
+2,202604,1,273.9,Officially reported,E1,,2026-12-25T13:43:37Z
+2,202604,17,525.0,Officially reported,E1,,2026-12-25T13:43:37Z
+2,202604,19,2243.0,Officially reported,E1,,2026-12-25T13:43:37Z
+2,202604,11,37.0,Officially reported,E1,,2026-12-25T13:43:37Z
+2,202604,6,13232.0,Officially reported,E1,,2026-12-25T13:43:37Z
+2,202604,9,5.4,Officially reported,E1,"Corrected from 4.2 to 5.4, the figure in the company letter",2026-12-25T13:43:37Z
+2,202701,3,17132.0,Officially reported,E1,+86% YoY,2026-12-25T13:43:37Z
+2,202701,1,331.0,Officially reported,E1,,2026-12-25T13:43:37Z
+2,202701,17,518.0,Officially reported,E1,,2026-12-25T13:43:37Z
+2,202701,19,2443.0,Officially reported,E1,200 net adds,2026-12-25T13:43:37Z
+2,202701,11,102.0,Officially reported,E1,0.6% of NOV,2026-12-25T13:43:37Z
+2,202701,6,15664.0,Officially reported,E1,,2026-12-25T13:43:37Z
+2,202701,9,5.3,Officially reported,E1,,2026-12-25T13:43:37Z
+2,202702,3,20940.0,Officially reported,E1,"+79.3% YoY, +22.2% QoQ",2026-12-25T13:43:37Z
+2,202702,17,525.0,Officially reported,E1,,2026-12-25T13:43:37Z
+2,202702,1,398.9,Officially reported,E1,,2026-12-25T13:43:37Z
+2,202702,19,2751.0,Officially reported,E1,"308 net adds; target 3,500+ by Mar 2027, ~5,000 by Mar 2028",2026-12-25T13:43:37Z
+2,202702,11,184.0,Officially reported,E1,0.9% of NOV,2026-12-25T13:43:37Z
+2,202702,6,19152.0,Officially reported,E1,,2026-12-25T13:43:37Z
+2,202702,9,5.3,Officially reported,E1,,2026-12-25T13:43:37Z
+2,202702,25,37.0,Officially reported,E1,Monthly transacting customers,2026-12-25T13:43:37Z
+2,202504,12,-2.4,Officially reported,E9,"Corrected from -1.9 to -2.4, the figure in the company letter",2026-12-25T13:43:37Z
+2,202601,12,-1.8,Officially reported,E9,,2026-12-25T13:43:37Z
+2,202601,14,-9.2,Derived from reported,see inputs,adj_ebitda / orders,2026-12-25T13:43:37Z
+2,202601,22,1365.0,Derived from reported,see inputs,"orders / days / avg(opening, closing stores); not the same method as Swiggy's",2026-12-25T13:43:37Z
+2,202602,12,-1.3,Officially reported,E1,,2026-12-25T13:43:37Z
+2,202603,12,0.0,Officially reported,E1,,2026-12-25T13:43:37Z
+2,202604,12,0.3,Officially reported,E1,,2026-12-25T13:43:37Z
+2,202604,14,1.4,Derived from reported,see inputs,adj_ebitda / orders,2026-12-25T13:43:37Z
+2,202604,22,1425.0,Derived from reported,see inputs,"orders / days / avg(opening, closing stores); not the same method as Swiggy's",2026-12-25T13:43:37Z
+2,202701,12,0.6,Officially reported,E1,,2026-12-25T13:43:37Z
+2,202701,14,3.1,Derived from reported,see inputs,adj_ebitda / orders,2026-12-25T13:43:37Z
+2,202701,22,1552.0,Derived from reported,see inputs,"orders / days / avg(opening, closing stores); not the same method as Swiggy's",2026-12-25T13:43:37Z
+2,202702,12,0.9,Officially reported,E1,,2026-12-25T13:43:37Z
+2,202702,14,4.6,Derived from reported,see inputs,adj_ebitda / orders,2026-12-25T13:43:37Z
+2,202702,22,1670.0,Derived from reported,see inputs,"orders / days / avg(opening, closing stores); not the same method as Swiggy's",2026-12-25T13:43:37Z
+3,202401,1,25.45,Officially reported,Z1,,2026-12-25T13:43:37Z
+3,202401,23,279649.0,Officially reported,Z1,,2026-12-25T13:43:37Z
+3,202401,22,1279.0,Officially reported,Z1,Company KPI,2026-12-25T13:43:37Z
+3,202401,4,1017.0,Officially reported,Z1,"NRV: goods value net of discounts + fees, subscriptions, ads, incl. taxes. Closest to NOV, not identical",2026-12-25T13:43:37Z
+3,202401,17,400.0,Derived from reported,Z1,NRV / orders,2026-12-25T13:43:37Z
+3,202401,6,866.0,Officially reported,Z1,,2026-12-25T13:43:37Z
+3,202401,18,340.4,Derived from reported,Z1,revenue / orders,2026-12-25T13:43:37Z
+3,202401,19,231.0,Officially reported,Z1,,2026-12-25T13:43:37Z
+3,202401,26,5.98,Officially reported,Z1,"Annual (trailing 12 month) transacting users, not monthly",2026-12-25T13:43:37Z
+3,202401,11,-244.0,Officially reported,Z1,,2026-12-25T13:43:37Z
+3,202401,12,-23.98,Officially reported,Z1,% of NRV,2026-12-25T13:43:37Z
+3,202401,14,-95.84,Officially reported,Z1,,2026-12-25T13:43:37Z
+3,202401,15,-252.0,Officially reported,Z1,Restated loss for the period,2026-12-25T13:43:37Z
+3,202402,1,28.48,Officially reported,Z1,,2026-12-25T13:43:37Z
+3,202402,23,309539.0,Officially reported,Z1,,2026-12-25T13:43:37Z
+3,202402,22,1246.0,Officially reported,Z1,Company KPI,2026-12-25T13:43:37Z
+3,202402,4,1152.0,Officially reported,Z1,"NRV: goods value net of discounts + fees, subscriptions, ads, incl. taxes. Closest to NOV, not identical",2026-12-25T13:43:37Z
+3,202402,17,405.0,Derived from reported,Z1,NRV / orders,2026-12-25T13:43:37Z
+3,202402,6,1035.0,Officially reported,Z1,,2026-12-25T13:43:37Z
+3,202402,18,363.6,Derived from reported,Z1,revenue / orders,2026-12-25T13:43:37Z
+3,202402,19,271.0,Officially reported,Z1,,2026-12-25T13:43:37Z
+3,202402,26,6.43,Officially reported,Z1,"Annual (trailing 12 month) transacting users, not monthly",2026-12-25T13:43:37Z
+3,202402,11,-233.0,Officially reported,Z1,,2026-12-25T13:43:37Z
+3,202402,12,-20.23,Officially reported,Z1,% of NRV,2026-12-25T13:43:37Z
+3,202402,14,-81.83,Officially reported,Z1,,2026-12-25T13:43:37Z
+3,202402,15,-257.0,Officially reported,Z1,Restated loss for the period,2026-12-25T13:43:37Z
+3,202403,1,33.79,Officially reported,Z1,,2026-12-25T13:43:37Z
+3,202403,23,367330.0,Officially reported,Z1,,2026-12-25T13:43:37Z
+3,202403,22,1243.0,Officially reported,Z1,Company KPI,2026-12-25T13:43:37Z
+3,202403,4,1336.0,Officially reported,Z1,"NRV: goods value net of discounts + fees, subscriptions, ads, incl. taxes. Closest to NOV, not identical",2026-12-25T13:43:37Z
+3,202403,17,395.0,Derived from reported,Z1,NRV / orders,2026-12-25T13:43:37Z
+3,202403,6,1145.0,Officially reported,Z1,,2026-12-25T13:43:37Z
+3,202403,18,339.0,Derived from reported,Z1,revenue / orders,2026-12-25T13:43:37Z
+3,202403,19,321.0,Officially reported,Z1,,2026-12-25T13:43:37Z
+3,202403,26,7.97,Officially reported,Z1,"Annual (trailing 12 month) transacting users, not monthly",2026-12-25T13:43:37Z
+3,202403,11,-309.0,Officially reported,Z1,,2026-12-25T13:43:37Z
+3,202403,12,-23.15,Officially reported,Z1,% of NRV,2026-12-25T13:43:37Z
+3,202403,14,-91.47,Officially reported,Z1,,2026-12-25T13:43:37Z
+3,202403,15,-314.0,Officially reported,Z1,Restated loss for the period,2026-12-25T13:43:37Z
+3,202404,1,45.15,Officially reported,Z1,,2026-12-25T13:43:37Z
+3,202404,23,496154.0,Officially reported,Z1,,2026-12-25T13:43:37Z
+3,202404,22,1488.0,Officially reported,Z1,Company KPI,2026-12-25T13:43:37Z
+3,202404,4,1727.0,Officially reported,Z1,"NRV: goods value net of discounts + fees, subscriptions, ads, incl. taxes. Closest to NOV, not identical",2026-12-25T13:43:37Z
+3,202404,17,382.0,Derived from reported,Z1,NRV / orders,2026-12-25T13:43:37Z
+3,202404,6,1407.0,Officially reported,Z1,,2026-12-25T13:43:37Z
+3,202404,18,311.7,Derived from reported,Z1,revenue / orders,2026-12-25T13:43:37Z
+3,202404,19,337.0,Officially reported,Z1,,2026-12-25T13:43:37Z
+3,202404,26,10.57,Officially reported,Z1,"Annual (trailing 12 month) transacting users, not monthly",2026-12-25T13:43:37Z
+3,202404,11,-339.0,Officially reported,Z1,,2026-12-25T13:43:37Z
+3,202404,12,-19.61,Officially reported,Z1,% of NRV,2026-12-25T13:43:37Z
+3,202404,14,-74.98,Officially reported,Z1,,2026-12-25T13:43:37Z
+3,202404,15,-392.0,Officially reported,Z1,Restated loss for the period,2026-12-25T13:43:37Z
+3,202501,1,51.23,Officially reported,Z1,,2026-12-25T13:43:37Z
+3,202501,23,563012.0,Officially reported,Z1,,2026-12-25T13:43:37Z
+3,202501,22,1648.0,Officially reported,Z1,Company KPI,2026-12-25T13:43:37Z
+3,202501,4,2014.0,Officially reported,Z1,"NRV: goods value net of discounts + fees, subscriptions, ads, incl. taxes. Closest to NOV, not identical",2026-12-25T13:43:37Z
+3,202501,17,393.0,Derived from reported,Z1,NRV / orders,2026-12-25T13:43:37Z
+3,202501,6,1650.0,Officially reported,Z1,,2026-12-25T13:43:37Z
+3,202501,18,322.0,Derived from reported,Z1,revenue / orders,2026-12-25T13:43:37Z
+3,202501,19,356.0,Officially reported,Z1,,2026-12-25T13:43:37Z
+3,202501,26,12.51,Officially reported,Z1,"Annual (trailing 12 month) transacting users, not monthly",2026-12-25T13:43:37Z
+3,202501,11,-316.0,Officially reported,Z1,,2026-12-25T13:43:37Z
+3,202501,12,-15.69,Officially reported,Z1,% of NRV,2026-12-25T13:43:37Z
+3,202501,14,-61.68,Officially reported,Z1,,2026-12-25T13:43:37Z
+3,202501,15,-395.0,Officially reported,Z1,Restated loss for the period,2026-12-25T13:43:37Z
+3,202502,1,62.61,Officially reported,Z1,,2026-12-25T13:43:37Z
+3,202502,23,680597.0,Officially reported,Z1,,2026-12-25T13:43:37Z
+3,202502,22,1735.0,Officially reported,Z1,Company KPI,2026-12-25T13:43:37Z
+3,202502,4,2460.0,Officially reported,Z1,"NRV: goods value net of discounts + fees, subscriptions, ads, incl. taxes. Closest to NOV, not identical",2026-12-25T13:43:37Z
+3,202502,17,393.0,Derived from reported,Z1,NRV / orders,2026-12-25T13:43:37Z
+3,202502,6,2056.0,Officially reported,Z1,,2026-12-25T13:43:37Z
+3,202502,18,328.3,Derived from reported,Z1,revenue / orders,2026-12-25T13:43:37Z
+3,202502,19,497.0,Officially reported,Z1,,2026-12-25T13:43:37Z
+3,202502,26,16.16,Officially reported,Z1,"Annual (trailing 12 month) transacting users, not monthly",2026-12-25T13:43:37Z
+3,202502,11,-822.0,Officially reported,Z1,,2026-12-25T13:43:37Z
+3,202502,12,-33.41,Officially reported,Z1,% of NRV,2026-12-25T13:43:37Z
+3,202502,14,-131.26,Officially reported,Z1,,2026-12-25T13:43:37Z
+3,202502,15,-800.0,Officially reported,Z1,Restated loss for the period,2026-12-25T13:43:37Z
+3,202503,1,94.64,Officially reported,Z1,,2026-12-25T13:43:37Z
+3,202503,23,1028738.0,Officially reported,Z1,,2026-12-25T13:43:37Z
+3,202503,22,1625.0,Officially reported,Z1,Company KPI,2026-12-25T13:43:37Z
+3,202503,4,3528.0,Officially reported,Z1,"NRV: goods value net of discounts + fees, subscriptions, ads, incl. taxes. Closest to NOV, not identical",2026-12-25T13:43:37Z
+3,202503,17,373.0,Derived from reported,Z1,NRV / orders,2026-12-25T13:43:37Z
+3,202503,6,3127.0,Officially reported,Z1,,2026-12-25T13:43:37Z
+3,202503,18,330.4,Derived from reported,Z1,revenue / orders,2026-12-25T13:43:37Z
+3,202503,19,872.0,Officially reported,Z1,,2026-12-25T13:43:37Z
+3,202503,26,25.5,Officially reported,Z1,"Annual (trailing 12 month) transacting users, not monthly",2026-12-25T13:43:37Z
+3,202503,11,-1620.0,Officially reported,Z1,,2026-12-25T13:43:37Z
+3,202503,12,-45.92,Officially reported,Z1,% of NRV,2026-12-25T13:43:37Z
+3,202503,14,-171.17,Officially reported,Z1,,2026-12-25T13:43:37Z
+3,202503,15,-1673.0,Officially reported,Z1,Restated loss for the period,2026-12-25T13:43:37Z
+3,202504,1,123.61,Officially reported,Z1,,2026-12-25T13:43:37Z
+3,202504,23,1373487.0,Officially reported,Z1,,2026-12-25T13:43:37Z
+3,202504,22,1425.0,Officially reported,Z1,Company KPI,2026-12-25T13:43:37Z
+3,202504,4,4703.0,Officially reported,Z1,"NRV: goods value net of discounts + fees, subscriptions, ads, incl. taxes. Closest to NOV, not identical",2026-12-25T13:43:37Z
+3,202504,17,380.0,Derived from reported,Z1,NRV / orders,2026-12-25T13:43:37Z
+3,202504,6,4278.0,Officially reported,Z1,,2026-12-25T13:43:37Z
+3,202504,18,346.1,Derived from reported,Z1,revenue / orders,2026-12-25T13:43:37Z
+3,202504,19,1029.0,Officially reported,Z1,,2026-12-25T13:43:37Z
+3,202504,26,38.38,Officially reported,Z1,"Annual (trailing 12 month) transacting users, not monthly",2026-12-25T13:43:37Z
+3,202504,11,-1764.0,Officially reported,Z1,,2026-12-25T13:43:37Z
+3,202504,12,-37.51,Officially reported,Z1,% of NRV,2026-12-25T13:43:37Z
+3,202504,14,-142.68,Officially reported,Z1,,2026-12-25T13:43:37Z
+3,202504,15,-1832.0,Officially reported,Z1,Restated loss for the period,2026-12-25T13:43:37Z
+3,202601,1,128.8,Officially reported,Z1,,2026-12-25T13:43:37Z
+3,202601,23,1415365.0,Officially reported,Z1,,2026-12-25T13:43:37Z
+3,202601,22,1388.0,Officially reported,Z1,Company KPI,2026-12-25T13:43:37Z
+3,202601,4,5171.0,Officially reported,Z1,"NRV: goods value net of discounts + fees, subscriptions, ads, incl. taxes. Closest to NOV, not identical",2026-12-25T13:43:37Z
+3,202601,17,401.0,Derived from reported,Z1,NRV / orders,2026-12-25T13:43:37Z
+3,202601,6,4622.0,Officially reported,Z1,,2026-12-25T13:43:37Z
+3,202601,18,358.9,Derived from reported,Z1,revenue / orders,2026-12-25T13:43:37Z
+3,202601,19,1024.0,Officially reported,Z1,,2026-12-25T13:43:37Z
+3,202601,26,43.66,Officially reported,Z1,"Annual (trailing 12 month) transacting users, not monthly",2026-12-25T13:43:37Z
+3,202601,11,-1009.0,Officially reported,Z1,,2026-12-25T13:43:37Z
+3,202601,12,-19.51,Officially reported,Z1,% of NRV,2026-12-25T13:43:37Z
+3,202601,14,-78.35,Officially reported,Z1,,2026-12-25T13:43:37Z
+3,202601,15,-1060.0,Officially reported,Z1,Restated loss for the period,2026-12-25T13:43:37Z
+3,202602,1,134.45,Officially reported,Z1,,2026-12-25T13:43:37Z
+3,202602,23,1461439.0,Officially reported,Z1,,2026-12-25T13:43:37Z
+3,202602,22,1433.0,Officially reported,Z1,Company KPI,2026-12-25T13:43:37Z
+3,202602,4,5175.0,Officially reported,Z1,"NRV: goods value net of discounts + fees, subscriptions, ads, incl. taxes. Closest to NOV, not identical",2026-12-25T13:43:37Z
+3,202602,17,385.0,Derived from reported,Z1,NRV / orders,2026-12-25T13:43:37Z
+3,202602,6,4685.0,Officially reported,Z1,,2026-12-25T13:43:37Z
+3,202602,18,348.5,Derived from reported,Z1,revenue / orders,2026-12-25T13:43:37Z
+3,202602,19,1046.0,Officially reported,Z1,,2026-12-25T13:43:37Z
+3,202602,26,48.55,Officially reported,Z1,"Annual (trailing 12 month) transacting users, not monthly",2026-12-25T13:43:37Z
+3,202602,11,-1476.0,Officially reported,Z1,,2026-12-25T13:43:37Z
+3,202602,12,-28.53,Officially reported,Z1,% of NRV,2026-12-25T13:43:37Z
+3,202602,14,-109.8,Officially reported,Z1,,2026-12-25T13:43:37Z
+3,202602,15,-1618.0,Officially reported,Z1,Restated loss for the period,2026-12-25T13:43:37Z
+3,202603,1,166.91,Officially reported,Z1,,2026-12-25T13:43:37Z
+3,202603,23,1814288.0,Officially reported,Z1,,2026-12-25T13:43:37Z
+3,202603,22,1722.0,Officially reported,Z1,Company KPI,2026-12-25T13:43:37Z
+3,202603,4,6336.0,Officially reported,Z1,"NRV: goods value net of discounts + fees, subscriptions, ads, incl. taxes. Closest to NOV, not identical",2026-12-25T13:43:37Z
+3,202603,17,380.0,Derived from reported,Z1,NRV / orders,2026-12-25T13:43:37Z
+3,202603,6,5818.0,Officially reported,Z1,,2026-12-25T13:43:37Z
+3,202603,18,348.6,Derived from reported,Z1,revenue / orders,2026-12-25T13:43:37Z
+3,202603,19,1065.0,Officially reported,Z1,,2026-12-25T13:43:37Z
+3,202603,26,49.54,Officially reported,Z1,"Annual (trailing 12 month) transacting users, not monthly",2026-12-25T13:43:37Z
+3,202603,11,-1309.0,Officially reported,Z1,,2026-12-25T13:43:37Z
+3,202603,12,-20.66,Officially reported,Z1,% of NRV,2026-12-25T13:43:37Z
+3,202603,14,-78.4,Officially reported,Z1,,2026-12-25T13:43:37Z
+3,202603,15,-1689.0,Officially reported,Z1,Restated loss for the period,2026-12-25T13:43:37Z
+3,202604,1,210.01,Officially reported,Z1,,2026-12-25T13:43:37Z
+3,202604,23,2333488.0,Officially reported,Z1,,2026-12-25T13:43:37Z
+3,202604,22,2140.0,Officially reported,Z1,Company KPI,2026-12-25T13:43:37Z
+3,202604,4,8134.0,Officially reported,Z1,"NRV: goods value net of discounts + fees, subscriptions, ads, incl. taxes. Closest to NOV, not identical",2026-12-25T13:43:37Z
+3,202604,17,387.0,Derived from reported,Z1,NRV / orders,2026-12-25T13:43:37Z
+3,202604,6,7498.0,Officially reported,Z1,,2026-12-25T13:43:37Z
+3,202604,18,357.0,Derived from reported,Z1,revenue / orders,2026-12-25T13:43:37Z
+3,202604,19,1139.0,Officially reported,Z1,,2026-12-25T13:43:37Z
+3,202604,26,47.97,Officially reported,Z1,"Annual (trailing 12 month) transacting users, not monthly",2026-12-25T13:43:37Z
+3,202604,11,-1248.0,Officially reported,Z1,,2026-12-25T13:43:37Z
+3,202604,12,-15.34,Officially reported,Z1,% of NRV,2026-12-25T13:43:37Z
+3,202604,14,-59.4,Officially reported,Z1,,2026-12-25T13:43:37Z
+3,202604,15,-1539.0,Officially reported,Z1,Restated loss for the period,2026-12-25T13:43:37Z
+1,202404,5,88.0,Officially reported,S5,Printed as a whole percentage,2026-12-25T13:43:37Z
+1,202501,5,88.0,Officially reported,S5,Printed as a whole percentage,2026-12-25T13:43:37Z
+1,202502,5,85.0,Officially reported,S5,Printed as a whole percentage,2026-12-25T13:43:37Z
+1,202503,5,79.0,Officially reported,S5,Printed as a whole percentage,2026-12-25T13:43:37Z
+1,202504,5,76.0,Officially reported,S5,Printed as a whole percentage,2026-12-25T13:43:37Z
+1,202601,5,74.0,Officially reported,S2,Printed as a whole percentage,2026-12-25T13:43:37Z
+1,202602,5,70.0,Officially reported,S1,Printed as a whole percentage,2026-12-25T13:43:37Z
+1,202603,5,69.0,Officially reported,S1,Printed as a whole percentage,2026-12-25T13:43:37Z
+1,202604,5,72.0,Officially reported,S1,Printed as a whole percentage,2026-12-25T13:43:37Z
+1,202701,5,74.0,Officially reported,S1,Printed as a whole percentage,2026-12-25T13:43:37Z
+1,202702,5,71.0,Officially reported,S1,Printed as a whole percentage,2026-12-25T13:43:37Z
+1,202404,3,2046.0,Derived from reported,S5,"GOV x reported NOV share, rounded share gives about 0.7% precision",2026-12-25T13:43:37Z
+1,202501,3,2395.0,Derived from reported,S5,"GOV x reported NOV share, rounded share gives about 0.7% precision",2026-12-25T13:43:37Z
+1,202502,3,2876.0,Derived from reported,S5,"GOV x reported NOV share, rounded share gives about 0.7% precision",2026-12-25T13:43:37Z
+1,202503,3,3088.0,Derived from reported,S5,"GOV x reported NOV share, rounded share gives about 0.7% precision",2026-12-25T13:43:37Z
+1,202504,3,3549.0,Derived from reported,S5,"GOV x reported NOV share, rounded share gives about 0.7% precision",2026-12-25T13:43:37Z
+1,202601,3,4185.0,Derived from reported,S2,"GOV x reported NOV share, rounded share gives about 0.7% precision",2026-12-25T13:43:37Z
+2,202501,2,4923.0,Officially reported,E9,Added from the KPI table of the company letter,2026-12-25T13:43:37Z
+2,202502,2,6132.0,Officially reported,E9,Added from the KPI table of the company letter,2026-12-25T13:43:37Z
+2,202503,2,7798.0,Officially reported,E9,Added from the KPI table of the company letter,2026-12-25T13:43:37Z
+2,202601,2,11821.0,Officially reported,E9,Added from the KPI table of the company letter,2026-12-25T13:43:37Z
+2,202501,3,4061.0,Officially reported,E9,Added from the KPI table of the company letter,2026-12-25T13:43:37Z
+2,202502,3,4928.0,Officially reported,E9,Added from the KPI table of the company letter,2026-12-25T13:43:37Z
+2,202503,3,6020.0,Officially reported,E9,Added from the KPI table of the company letter,2026-12-25T13:43:37Z
+2,202504,3,7362.0,Officially reported,E9,Added from the KPI table of the company letter,2026-12-25T13:43:37Z
+2,202501,6,942.0,Officially reported,E9,Added from the KPI table of the company letter,2026-12-25T13:43:37Z
+2,202502,6,1156.0,Officially reported,E9,Added from the KPI table of the company letter,2026-12-25T13:43:37Z
+2,202501,9,4.9,Officially reported,E9,Added from the KPI table of the company letter,2026-12-25T13:43:37Z
+2,202502,9,4.7,Officially reported,E9,Added from the KPI table of the company letter,2026-12-25T13:43:37Z
+2,202503,9,3.8,Officially reported,E9,Added from the KPI table of the company letter,2026-12-25T13:43:37Z
+2,202504,9,3.9,Officially reported,E9,Added from the KPI table of the company letter,2026-12-25T13:43:37Z
+2,202601,9,3.9,Officially reported,E9,Added from the KPI table of the company letter,2026-12-25T13:43:37Z
+2,202501,11,-3.0,Officially reported,E9,Added from the KPI table of the company letter,2026-12-25T13:43:37Z
+2,202502,11,-8.0,Officially reported,E9,Added from the KPI table of the company letter,2026-12-25T13:43:37Z
+2,202501,12,-0.1,Officially reported,E9,Added from the KPI table of the company letter,2026-12-25T13:43:37Z
+2,202502,12,-0.2,Officially reported,E9,Added from the KPI table of the company letter,2026-12-25T13:43:37Z
+2,202503,12,-1.7,Officially reported,E9,Added from the KPI table of the company letter,2026-12-25T13:43:37Z
+2,202501,1,78.8,Officially reported,E9,Added from the KPI table of the company letter,2026-12-25T13:43:37Z
+2,202502,1,92.9,Officially reported,E9,Added from the KPI table of the company letter,2026-12-25T13:43:37Z
+2,202503,1,110.3,Officially reported,E9,Added from the KPI table of the company letter,2026-12-25T13:43:37Z
+2,202504,1,141.7,Officially reported,E9,Added from the KPI table of the company letter,2026-12-25T13:43:37Z
+2,202501,17,516.0,Officially reported,E9,Added from the KPI table of the company letter,2026-12-25T13:43:37Z
+2,202502,17,531.0,Officially reported,E9,Added from the KPI table of the company letter,2026-12-25T13:43:37Z
+2,202503,17,546.0,Officially reported,E9,Added from the KPI table of the company letter,2026-12-25T13:43:37Z
+2,202504,17,520.0,Officially reported,E9,Added from the KPI table of the company letter,2026-12-25T13:43:37Z
+2,202501,25,7.6,Officially reported,E9,Added from the KPI table of the company letter,2026-12-25T13:43:37Z
+2,202502,25,8.9,Officially reported,E9,Added from the KPI table of the company letter,2026-12-25T13:43:37Z
+2,202503,25,10.6,Officially reported,E9,Added from the KPI table of the company letter,2026-12-25T13:43:37Z
+2,202504,25,13.7,Officially reported,E9,Added from the KPI table of the company letter,2026-12-25T13:43:37Z
+2,202601,25,16.9,Officially reported,E9,Added from the KPI table of the company letter,2026-12-25T13:43:37Z
+2,202501,19,639.0,Officially reported,E9,Added from the KPI table of the company letter,2026-12-25T13:43:37Z
+2,202502,19,791.0,Officially reported,E9,Added from the KPI table of the company letter,2026-12-25T13:43:37Z
+2,202503,19,1007.0,Officially reported,E9,Added from the KPI table of the company letter,2026-12-25T13:43:37Z
+2,202602,9,4.6,Officially reported,E1,Added from the KPI table of the company letter,2026-12-25T13:43:37Z
+2,202603,9,5.5,Officially reported,E1,Added from the KPI table of the company letter,2026-12-25T13:43:37Z
+2,202602,1,222.7,Officially reported,E1,Added from the KPI table of the company letter,2026-12-25T13:43:37Z
+2,202603,1,243.3,Officially reported,E1,Added from the KPI table of the company letter,2026-12-25T13:43:37Z
+2,202602,17,524.0,Officially reported,E1,Added from the KPI table of the company letter,2026-12-25T13:43:37Z
+2,202603,17,547.0,Officially reported,E1,Added from the KPI table of the company letter,2026-12-25T13:43:37Z
+2,202602,25,20.8,Officially reported,E1,Added from the KPI table of the company letter,2026-12-25T13:43:37Z
+2,202603,25,23.6,Officially reported,E1,Added from the KPI table of the company letter,2026-12-25T13:43:37Z
+2,202604,25,27.2,Officially reported,E1,Added from the KPI table of the company letter,2026-12-25T13:43:37Z
+2,202701,25,31.8,Officially reported,E1,Added from the KPI table of the company letter,2026-12-25T13:43:37Z
+2,202501,14,-0.4,Derived from reported,see inputs,adj_ebitda / orders,2026-12-25T13:43:37Z
+2,202502,14,-0.9,Derived from reported,see inputs,adj_ebitda / orders,2026-12-25T13:43:37Z
+2,202502,22,1412.0,Derived from reported,see inputs,"orders / days / avg(opening, closing stores); not the same method as Swiggy's",2026-12-25T13:43:37Z
+2,202602,14,-7.0,Derived from reported,see inputs,adj_ebitda / orders,2026-12-25T13:43:37Z
+2,202602,22,1441.0,Derived from reported,see inputs,"orders / days / avg(opening, closing stores); not the same method as Swiggy's",2026-12-25T13:43:37Z
+2,202503,14,-9.3,Derived from reported,see inputs,adj_ebitda / orders,2026-12-25T13:43:37Z
+2,202503,22,1334.0,Derived from reported,see inputs,"orders / days / avg(opening, closing stores); not the same method as Swiggy's",2026-12-25T13:43:37Z
+2,202603,14,0.2,Derived from reported,see inputs,adj_ebitda / orders,2026-12-25T13:43:37Z
+2,202603,22,1376.0,Derived from reported,see inputs,"orders / days / avg(opening, closing stores); not the same method as Swiggy's",2026-12-25T13:43:37Z
+2,202504,14,-12.6,Derived from reported,see inputs,adj_ebitda / orders,2026-12-25T13:43:37Z
+2,202504,22,1364.0,Derived from reported,see inputs,"orders / days / avg(opening, closing stores); not the same method as Swiggy's",2026-12-25T13:43:37Z

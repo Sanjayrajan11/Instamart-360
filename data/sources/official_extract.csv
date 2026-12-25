@@ -1,0 +1,317 @@
+company,fiscal_quarter,metric,official_value,source_id,page_ref,url,read_date,authority
+Swiggy Instamart,Q4FY24,orders,50.0,S5,p7,https://www.swiggy.com/corporate/wp-content/uploads/2025/05/Q4-FY2025-Shareholder-letter.pdf,2026-12-25,Official
+Swiggy Instamart,Q1FY25,orders,55.9,S5,p7,https://www.swiggy.com/corporate/wp-content/uploads/2025/05/Q4-FY2025-Shareholder-letter.pdf,2026-12-25,Official
+Swiggy Instamart,Q2FY25,orders,67.8,S5,p7,https://www.swiggy.com/corporate/wp-content/uploads/2025/05/Q4-FY2025-Shareholder-letter.pdf,2026-12-25,Official
+Swiggy Instamart,Q3FY25,orders,73.2,S5,p7,https://www.swiggy.com/corporate/wp-content/uploads/2025/05/Q4-FY2025-Shareholder-letter.pdf,2026-12-25,Official
+Swiggy Instamart,Q4FY25,orders,88.6,S5,p7,https://www.swiggy.com/corporate/wp-content/uploads/2025/05/Q4-FY2025-Shareholder-letter.pdf,2026-12-25,Official
+Swiggy Instamart,Q4FY24,aov_gross,465,S5,p7,https://www.swiggy.com/corporate/wp-content/uploads/2025/05/Q4-FY2025-Shareholder-letter.pdf,2026-12-25,Official
+Swiggy Instamart,Q1FY25,aov_gross,487,S5,p7,https://www.swiggy.com/corporate/wp-content/uploads/2025/05/Q4-FY2025-Shareholder-letter.pdf,2026-12-25,Official
+Swiggy Instamart,Q2FY25,aov_gross,499,S5,p7,https://www.swiggy.com/corporate/wp-content/uploads/2025/05/Q4-FY2025-Shareholder-letter.pdf,2026-12-25,Official
+Swiggy Instamart,Q3FY25,aov_gross,534,S5,p7,https://www.swiggy.com/corporate/wp-content/uploads/2025/05/Q4-FY2025-Shareholder-letter.pdf,2026-12-25,Official
+Swiggy Instamart,Q4FY25,aov_gross,527,S5,p7,https://www.swiggy.com/corporate/wp-content/uploads/2025/05/Q4-FY2025-Shareholder-letter.pdf,2026-12-25,Official
+Swiggy Instamart,Q4FY24,adj_ebitda,-307,S5,p7,https://www.swiggy.com/corporate/wp-content/uploads/2025/05/Q4-FY2025-Shareholder-letter.pdf,2026-12-25,Official
+Swiggy Instamart,Q1FY25,adj_ebitda,-318,S5,p7,https://www.swiggy.com/corporate/wp-content/uploads/2025/05/Q4-FY2025-Shareholder-letter.pdf,2026-12-25,Official
+Swiggy Instamart,Q2FY25,adj_ebitda,-359,S5,p7,https://www.swiggy.com/corporate/wp-content/uploads/2025/05/Q4-FY2025-Shareholder-letter.pdf,2026-12-25,Official
+Swiggy Instamart,Q3FY25,adj_ebitda,-578,S5,p7,https://www.swiggy.com/corporate/wp-content/uploads/2025/05/Q4-FY2025-Shareholder-letter.pdf,2026-12-25,Official
+Swiggy Instamart,Q4FY25,adj_ebitda,-840,S5,p7,https://www.swiggy.com/corporate/wp-content/uploads/2025/05/Q4-FY2025-Shareholder-letter.pdf,2026-12-25,Official
+Swiggy Instamart,Q4FY24,dark_stores_end,523,S5,p7,https://www.swiggy.com/corporate/wp-content/uploads/2025/05/Q4-FY2025-Shareholder-letter.pdf,2026-12-25,Official
+Swiggy Instamart,Q1FY25,dark_stores_end,557,S5,p7,https://www.swiggy.com/corporate/wp-content/uploads/2025/05/Q4-FY2025-Shareholder-letter.pdf,2026-12-25,Official
+Swiggy Instamart,Q2FY25,dark_stores_end,609,S5,p7,https://www.swiggy.com/corporate/wp-content/uploads/2025/05/Q4-FY2025-Shareholder-letter.pdf,2026-12-25,Official
+Swiggy Instamart,Q3FY25,dark_stores_end,705,S5,p7,https://www.swiggy.com/corporate/wp-content/uploads/2025/05/Q4-FY2025-Shareholder-letter.pdf,2026-12-25,Official
+Swiggy Instamart,Q4FY25,dark_stores_end,1021,S5,p7,https://www.swiggy.com/corporate/wp-content/uploads/2025/05/Q4-FY2025-Shareholder-letter.pdf,2026-12-25,Official
+Swiggy Instamart,Q4FY24,orders_per_store_per_day,1096,S5,p7,https://www.swiggy.com/corporate/wp-content/uploads/2025/05/Q4-FY2025-Shareholder-letter.pdf,2026-12-25,Official
+Swiggy Instamart,Q1FY25,orders_per_store_per_day,1144,S5,p7,https://www.swiggy.com/corporate/wp-content/uploads/2025/05/Q4-FY2025-Shareholder-letter.pdf,2026-12-25,Official
+Swiggy Instamart,Q2FY25,orders_per_store_per_day,1260,S5,p7,https://www.swiggy.com/corporate/wp-content/uploads/2025/05/Q4-FY2025-Shareholder-letter.pdf,2026-12-25,Official
+Swiggy Instamart,Q3FY25,orders_per_store_per_day,1236,S5,p7,https://www.swiggy.com/corporate/wp-content/uploads/2025/05/Q4-FY2025-Shareholder-letter.pdf,2026-12-25,Official
+Swiggy Instamart,Q4FY25,orders_per_store_per_day,1190,S5,p7,https://www.swiggy.com/corporate/wp-content/uploads/2025/05/Q4-FY2025-Shareholder-letter.pdf,2026-12-25,Official
+Swiggy Instamart,Q4FY24,store_area,1.52,S5,p7,https://www.swiggy.com/corporate/wp-content/uploads/2025/05/Q4-FY2025-Shareholder-letter.pdf,2026-12-25,Official
+Swiggy Instamart,Q1FY25,store_area,1.66,S5,p7,https://www.swiggy.com/corporate/wp-content/uploads/2025/05/Q4-FY2025-Shareholder-letter.pdf,2026-12-25,Official
+Swiggy Instamart,Q2FY25,store_area,1.95,S5,p7,https://www.swiggy.com/corporate/wp-content/uploads/2025/05/Q4-FY2025-Shareholder-letter.pdf,2026-12-25,Official
+Swiggy Instamart,Q3FY25,store_area,2.45,S5,p7,https://www.swiggy.com/corporate/wp-content/uploads/2025/05/Q4-FY2025-Shareholder-letter.pdf,2026-12-25,Official
+Swiggy Instamart,Q4FY25,store_area,3.97,S5,p7,https://www.swiggy.com/corporate/wp-content/uploads/2025/05/Q4-FY2025-Shareholder-letter.pdf,2026-12-25,Official
+Swiggy Instamart,Q4FY24,mtu,4.7,S5,p7,https://www.swiggy.com/corporate/wp-content/uploads/2025/05/Q4-FY2025-Shareholder-letter.pdf,2026-12-25,Official
+Swiggy Instamart,Q1FY25,mtu,5.2,S5,p7,https://www.swiggy.com/corporate/wp-content/uploads/2025/05/Q4-FY2025-Shareholder-letter.pdf,2026-12-25,Official
+Swiggy Instamart,Q2FY25,mtu,6.2,S5,p7,https://www.swiggy.com/corporate/wp-content/uploads/2025/05/Q4-FY2025-Shareholder-letter.pdf,2026-12-25,Official
+Swiggy Instamart,Q3FY25,mtu,7.0,S5,p7,https://www.swiggy.com/corporate/wp-content/uploads/2025/05/Q4-FY2025-Shareholder-letter.pdf,2026-12-25,Official
+Swiggy Instamart,Q4FY25,mtu,9.8,S5,p7,https://www.swiggy.com/corporate/wp-content/uploads/2025/05/Q4-FY2025-Shareholder-letter.pdf,2026-12-25,Official
+Swiggy Instamart,Q4FY24,nov_pct_of_gov,88,S5,p7,https://www.swiggy.com/corporate/wp-content/uploads/2025/05/Q4-FY2025-Shareholder-letter.pdf,2026-12-25,Official
+Swiggy Instamart,Q1FY25,nov_pct_of_gov,88,S5,p7,https://www.swiggy.com/corporate/wp-content/uploads/2025/05/Q4-FY2025-Shareholder-letter.pdf,2026-12-25,Official
+Swiggy Instamart,Q2FY25,nov_pct_of_gov,85,S5,p7,https://www.swiggy.com/corporate/wp-content/uploads/2025/05/Q4-FY2025-Shareholder-letter.pdf,2026-12-25,Official
+Swiggy Instamart,Q3FY25,nov_pct_of_gov,79,S5,p7,https://www.swiggy.com/corporate/wp-content/uploads/2025/05/Q4-FY2025-Shareholder-letter.pdf,2026-12-25,Official
+Swiggy Instamart,Q4FY25,nov_pct_of_gov,76,S5,p7,https://www.swiggy.com/corporate/wp-content/uploads/2025/05/Q4-FY2025-Shareholder-letter.pdf,2026-12-25,Official
+Swiggy Instamart,Q4FY25,order_value_gov,4670,S5,p2,https://www.swiggy.com/corporate/wp-content/uploads/2025/05/Q4-FY2025-Shareholder-letter.pdf,2026-12-25,Official
+Swiggy Instamart,Q2FY25,contribution_margin_pct,-1.9,S5,p13,https://www.swiggy.com/corporate/wp-content/uploads/2025/05/Q4-FY2025-Shareholder-letter.pdf,2026-12-25,Official
+Swiggy Instamart,Q3FY25,contribution_margin_pct,-4.6,S5,p2,https://www.swiggy.com/corporate/wp-content/uploads/2025/05/Q4-FY2025-Shareholder-letter.pdf,2026-12-25,Official
+Swiggy Instamart,Q4FY25,contribution_margin_pct,-5.6,S5,p2,https://www.swiggy.com/corporate/wp-content/uploads/2025/05/Q4-FY2025-Shareholder-letter.pdf,2026-12-25,Official
+Swiggy Instamart,Q3FY25,revenue,576.5,S5,segment note 6,https://www.swiggy.com/corporate/wp-content/uploads/2025/05/Q4-FY2025-Shareholder-letter.pdf,2026-12-25,Official
+Swiggy Instamart,Q4FY25,revenue,689.1,S5,segment note 6,https://www.swiggy.com/corporate/wp-content/uploads/2025/05/Q4-FY2025-Shareholder-letter.pdf,2026-12-25,Official
+Swiggy Instamart,Q1FY26,orders,92.4,S2,p7,https://www.swiggy.com/corporate/wp-content/uploads/2026/07/Q1-FY2027-Shareholder-letter.pdf,2026-12-25,Official
+Swiggy Instamart,Q1FY26,aov_gross,612,S2,p7,https://www.swiggy.com/corporate/wp-content/uploads/2026/07/Q1-FY2027-Shareholder-letter.pdf,2026-12-25,Official
+Swiggy Instamart,Q1FY26,adj_ebitda,-896,S2,p7,https://www.swiggy.com/corporate/wp-content/uploads/2026/07/Q1-FY2027-Shareholder-letter.pdf,2026-12-25,Official
+Swiggy Instamart,Q1FY26,dark_stores_end,1062,S2,p7,https://www.swiggy.com/corporate/wp-content/uploads/2026/07/Q1-FY2027-Shareholder-letter.pdf,2026-12-25,Official
+Swiggy Instamart,Q1FY26,orders_per_store_per_day,985,S2,p7,https://www.swiggy.com/corporate/wp-content/uploads/2026/07/Q1-FY2027-Shareholder-letter.pdf,2026-12-25,Official
+Swiggy Instamart,Q1FY26,store_area,4.3,S2,p7,https://www.swiggy.com/corporate/wp-content/uploads/2026/07/Q1-FY2027-Shareholder-letter.pdf,2026-12-25,Official
+Swiggy Instamart,Q1FY26,mtu,11.1,S2,p7,https://www.swiggy.com/corporate/wp-content/uploads/2026/07/Q1-FY2027-Shareholder-letter.pdf,2026-12-25,Official
+Swiggy Instamart,Q1FY26,nov_pct_of_gov,74,S2,p7,https://www.swiggy.com/corporate/wp-content/uploads/2026/07/Q1-FY2027-Shareholder-letter.pdf,2026-12-25,Official
+Swiggy Instamart,Q2FY26,orders,100.8,S1,p7,https://www.swiggy.com/corporate/wp-content/uploads/2026/10/Q2-FY2027-Shareholder-letter.pdf,2026-12-25,Official
+Swiggy Instamart,Q3FY26,orders,106.4,S1,p7,https://www.swiggy.com/corporate/wp-content/uploads/2026/10/Q2-FY2027-Shareholder-letter.pdf,2026-12-25,Official
+Swiggy Instamart,Q4FY26,orders,112.6,S1,p7,https://www.swiggy.com/corporate/wp-content/uploads/2026/10/Q2-FY2027-Shareholder-letter.pdf,2026-12-25,Official
+Swiggy Instamart,Q1FY27,orders,114.5,S1,p7,https://www.swiggy.com/corporate/wp-content/uploads/2026/10/Q2-FY2027-Shareholder-letter.pdf,2026-12-25,Official
+Swiggy Instamart,Q2FY27,orders,130.3,S1,p7,https://www.swiggy.com/corporate/wp-content/uploads/2026/10/Q2-FY2027-Shareholder-letter.pdf,2026-12-25,Official
+Swiggy Instamart,Q2FY26,aov_gross,697,S1,p7,https://www.swiggy.com/corporate/wp-content/uploads/2026/10/Q2-FY2027-Shareholder-letter.pdf,2026-12-25,Official
+Swiggy Instamart,Q3FY26,aov_gross,746,S1,p7,https://www.swiggy.com/corporate/wp-content/uploads/2026/10/Q2-FY2027-Shareholder-letter.pdf,2026-12-25,Official
+Swiggy Instamart,Q4FY26,aov_gross,700,S1,p7,https://www.swiggy.com/corporate/wp-content/uploads/2026/10/Q2-FY2027-Shareholder-letter.pdf,2026-12-25,Official
+Swiggy Instamart,Q1FY27,aov_gross,691,S1,p7,https://www.swiggy.com/corporate/wp-content/uploads/2026/10/Q2-FY2027-Shareholder-letter.pdf,2026-12-25,Official
+Swiggy Instamart,Q2FY27,aov_gross,708,S1,p7,https://www.swiggy.com/corporate/wp-content/uploads/2026/10/Q2-FY2027-Shareholder-letter.pdf,2026-12-25,Official
+Swiggy Instamart,Q2FY26,adj_ebitda,-849,S1,p7,https://www.swiggy.com/corporate/wp-content/uploads/2026/10/Q2-FY2027-Shareholder-letter.pdf,2026-12-25,Official
+Swiggy Instamart,Q3FY26,adj_ebitda,-908,S1,p7,https://www.swiggy.com/corporate/wp-content/uploads/2026/10/Q2-FY2027-Shareholder-letter.pdf,2026-12-25,Official
+Swiggy Instamart,Q4FY26,adj_ebitda,-858,S1,p7,https://www.swiggy.com/corporate/wp-content/uploads/2026/10/Q2-FY2027-Shareholder-letter.pdf,2026-12-25,Official
+Swiggy Instamart,Q1FY27,adj_ebitda,-778,S1,p7,https://www.swiggy.com/corporate/wp-content/uploads/2026/10/Q2-FY2027-Shareholder-letter.pdf,2026-12-25,Official
+Swiggy Instamart,Q2FY27,adj_ebitda,-895,S1,p7,https://www.swiggy.com/corporate/wp-content/uploads/2026/10/Q2-FY2027-Shareholder-letter.pdf,2026-12-25,Official
+Swiggy Instamart,Q2FY26,dark_stores_end,1102,S1,p7,https://www.swiggy.com/corporate/wp-content/uploads/2026/10/Q2-FY2027-Shareholder-letter.pdf,2026-12-25,Official
+Swiggy Instamart,Q3FY26,dark_stores_end,1136,S1,p7,https://www.swiggy.com/corporate/wp-content/uploads/2026/10/Q2-FY2027-Shareholder-letter.pdf,2026-12-25,Official
+Swiggy Instamart,Q4FY26,dark_stores_end,1143,S1,p7,https://www.swiggy.com/corporate/wp-content/uploads/2026/10/Q2-FY2027-Shareholder-letter.pdf,2026-12-25,Official
+Swiggy Instamart,Q1FY27,dark_stores_end,1171,S1,p7,https://www.swiggy.com/corporate/wp-content/uploads/2026/10/Q2-FY2027-Shareholder-letter.pdf,2026-12-25,Official
+Swiggy Instamart,Q2FY27,dark_stores_end,1240,S1,p7,https://www.swiggy.com/corporate/wp-content/uploads/2026/10/Q2-FY2027-Shareholder-letter.pdf,2026-12-25,Official
+Swiggy Instamart,Q2FY26,store_area,4.59,S1,p7,https://www.swiggy.com/corporate/wp-content/uploads/2026/10/Q2-FY2027-Shareholder-letter.pdf,2026-12-25,Official
+Swiggy Instamart,Q3FY26,store_area,4.79,S1,p7,https://www.swiggy.com/corporate/wp-content/uploads/2026/10/Q2-FY2027-Shareholder-letter.pdf,2026-12-25,Official
+Swiggy Instamart,Q4FY26,store_area,4.81,S1,p7,https://www.swiggy.com/corporate/wp-content/uploads/2026/10/Q2-FY2027-Shareholder-letter.pdf,2026-12-25,Official
+Swiggy Instamart,Q1FY27,store_area,4.92,S1,p7,https://www.swiggy.com/corporate/wp-content/uploads/2026/10/Q2-FY2027-Shareholder-letter.pdf,2026-12-25,Official
+Swiggy Instamart,Q2FY27,store_area,5.21,S1,p7,https://www.swiggy.com/corporate/wp-content/uploads/2026/10/Q2-FY2027-Shareholder-letter.pdf,2026-12-25,Official
+Swiggy Instamart,Q2FY26,orders_per_store_per_day,1025,S1,p7,https://www.swiggy.com/corporate/wp-content/uploads/2026/10/Q2-FY2027-Shareholder-letter.pdf,2026-12-25,Official
+Swiggy Instamart,Q3FY26,orders_per_store_per_day,1034,S1,p7,https://www.swiggy.com/corporate/wp-content/uploads/2026/10/Q2-FY2027-Shareholder-letter.pdf,2026-12-25,Official
+Swiggy Instamart,Q4FY26,orders_per_store_per_day,1093,S1,p7,https://www.swiggy.com/corporate/wp-content/uploads/2026/10/Q2-FY2027-Shareholder-letter.pdf,2026-12-25,Official
+Swiggy Instamart,Q1FY27,orders_per_store_per_day,1089,S1,p7,https://www.swiggy.com/corporate/wp-content/uploads/2026/10/Q2-FY2027-Shareholder-letter.pdf,2026-12-25,Official
+Swiggy Instamart,Q2FY27,orders_per_store_per_day,1192,S1,p7,https://www.swiggy.com/corporate/wp-content/uploads/2026/10/Q2-FY2027-Shareholder-letter.pdf,2026-12-25,Official
+Swiggy Instamart,Q2FY26,mtu,12.0,S1,p7,https://www.swiggy.com/corporate/wp-content/uploads/2026/10/Q2-FY2027-Shareholder-letter.pdf,2026-12-25,Official
+Swiggy Instamart,Q3FY26,mtu,12.8,S1,p7,https://www.swiggy.com/corporate/wp-content/uploads/2026/10/Q2-FY2027-Shareholder-letter.pdf,2026-12-25,Official
+Swiggy Instamart,Q4FY26,mtu,13.3,S1,p7,https://www.swiggy.com/corporate/wp-content/uploads/2026/10/Q2-FY2027-Shareholder-letter.pdf,2026-12-25,Official
+Swiggy Instamart,Q1FY27,mtu,13.5,S1,p7,https://www.swiggy.com/corporate/wp-content/uploads/2026/10/Q2-FY2027-Shareholder-letter.pdf,2026-12-25,Official
+Swiggy Instamart,Q2FY27,mtu,14.8,S1,p7,https://www.swiggy.com/corporate/wp-content/uploads/2026/10/Q2-FY2027-Shareholder-letter.pdf,2026-12-25,Official
+Swiggy Instamart,Q2FY26,nov_pct_of_gov,70,S1,p7,https://www.swiggy.com/corporate/wp-content/uploads/2026/10/Q2-FY2027-Shareholder-letter.pdf,2026-12-25,Official
+Swiggy Instamart,Q3FY26,nov_pct_of_gov,69,S1,p7,https://www.swiggy.com/corporate/wp-content/uploads/2026/10/Q2-FY2027-Shareholder-letter.pdf,2026-12-25,Official
+Swiggy Instamart,Q4FY26,nov_pct_of_gov,72,S1,p7,https://www.swiggy.com/corporate/wp-content/uploads/2026/10/Q2-FY2027-Shareholder-letter.pdf,2026-12-25,Official
+Swiggy Instamart,Q1FY27,nov_pct_of_gov,74,S1,p7,https://www.swiggy.com/corporate/wp-content/uploads/2026/10/Q2-FY2027-Shareholder-letter.pdf,2026-12-25,Official
+Swiggy Instamart,Q2FY27,nov_pct_of_gov,71,S1,p7,https://www.swiggy.com/corporate/wp-content/uploads/2026/10/Q2-FY2027-Shareholder-letter.pdf,2026-12-25,Official
+Swiggy Instamart,Q3FY26,order_value_gov,7938,S4,p2,https://www.swiggy.com/corporate/wp-content/uploads/2026/01/Q3-FY2026-Shareholder-letter.pdf,2026-12-25,Official
+Swiggy Instamart,Q4FY26,order_value_gov,7881,S3,p4,https://www.swiggy.com/corporate/wp-content/uploads/2026/05/Q4-FY2026-Shareholder-letter.pdf,2026-12-25,Official
+Swiggy Instamart,Q1FY27,order_value_gov,7907,S2,p4,https://www.swiggy.com/corporate/wp-content/uploads/2026/07/Q1-FY2027-Shareholder-letter.pdf,2026-12-25,Official
+Swiggy Instamart,Q2FY27,order_value_gov,9230,S1,p4,https://www.swiggy.com/corporate/wp-content/uploads/2026/10/Q2-FY2027-Shareholder-letter.pdf,2026-12-25,Official
+Swiggy Instamart,Q4FY26,order_value_nov,5675,S3,p4,https://www.swiggy.com/corporate/wp-content/uploads/2026/05/Q4-FY2026-Shareholder-letter.pdf,2026-12-25,Official
+Swiggy Instamart,Q1FY27,order_value_nov,5817,S2,p4,https://www.swiggy.com/corporate/wp-content/uploads/2026/07/Q1-FY2027-Shareholder-letter.pdf,2026-12-25,Official
+Swiggy Instamart,Q2FY27,order_value_nov,6594,S1,p4,https://www.swiggy.com/corporate/wp-content/uploads/2026/10/Q2-FY2027-Shareholder-letter.pdf,2026-12-25,Official
+Swiggy Instamart,Q3FY26,contribution_margin_pct,-2.5,S4,p2,https://www.swiggy.com/corporate/wp-content/uploads/2026/01/Q3-FY2026-Shareholder-letter.pdf,2026-12-25,Official
+Swiggy Instamart,Q4FY26,contribution_margin_pct,-1.8,S3,p4,https://www.swiggy.com/corporate/wp-content/uploads/2026/05/Q4-FY2026-Shareholder-letter.pdf,2026-12-25,Official
+Swiggy Instamart,Q1FY27,contribution_margin_pct,-0.2,S2,p4,https://www.swiggy.com/corporate/wp-content/uploads/2026/07/Q1-FY2027-Shareholder-letter.pdf,2026-12-25,Official
+Swiggy Instamart,Q2FY27,contribution_margin_pct,-1.0,S1,p4,https://www.swiggy.com/corporate/wp-content/uploads/2026/10/Q2-FY2027-Shareholder-letter.pdf,2026-12-25,Official
+Swiggy Instamart,Q1FY26,revenue,806,S2,segment note,https://www.swiggy.com/corporate/wp-content/uploads/2026/07/Q1-FY2027-Shareholder-letter.pdf,2026-12-25,Official
+Swiggy Instamart,Q2FY26,revenue,980,S4,segment note,https://www.swiggy.com/corporate/wp-content/uploads/2026/01/Q3-FY2026-Shareholder-letter.pdf,2026-12-25,Official
+Swiggy Instamart,Q3FY26,revenue,1016,S4,segment note,https://www.swiggy.com/corporate/wp-content/uploads/2026/01/Q3-FY2026-Shareholder-letter.pdf,2026-12-25,Official
+Swiggy Instamart,Q4FY26,revenue,1057,S3,segment note 5,https://www.swiggy.com/corporate/wp-content/uploads/2026/05/Q4-FY2026-Shareholder-letter.pdf,2026-12-25,Official
+Swiggy Instamart,Q1FY27,revenue,1232,S1,segment note,https://www.swiggy.com/corporate/wp-content/uploads/2026/10/Q2-FY2027-Shareholder-letter.pdf,2026-12-25,Official
+Swiggy Instamart,Q2FY27,revenue,1306,S1,segment note,https://www.swiggy.com/corporate/wp-content/uploads/2026/10/Q2-FY2027-Shareholder-letter.pdf,2026-12-25,Official
+Zepto,Q1FY24,orders,25.45,Z1,KPI table,https://www.morganstanley.com/content/dam/msdotcom/en/indiaofferdocuments/pdfs/Zepto_Limited_Draft_Abridged_Prospectus.pdf,2026-12-25,Official
+Zepto,Q2FY24,orders,28.48,Z1,KPI table,https://www.morganstanley.com/content/dam/msdotcom/en/indiaofferdocuments/pdfs/Zepto_Limited_Draft_Abridged_Prospectus.pdf,2026-12-25,Official
+Zepto,Q3FY24,orders,33.79,Z1,KPI table,https://www.morganstanley.com/content/dam/msdotcom/en/indiaofferdocuments/pdfs/Zepto_Limited_Draft_Abridged_Prospectus.pdf,2026-12-25,Official
+Zepto,Q4FY24,orders,45.15,Z1,KPI table,https://www.morganstanley.com/content/dam/msdotcom/en/indiaofferdocuments/pdfs/Zepto_Limited_Draft_Abridged_Prospectus.pdf,2026-12-25,Official
+Zepto,Q1FY25,orders,51.23,Z1,KPI table,https://www.morganstanley.com/content/dam/msdotcom/en/indiaofferdocuments/pdfs/Zepto_Limited_Draft_Abridged_Prospectus.pdf,2026-12-25,Official
+Zepto,Q2FY25,orders,62.61,Z1,KPI table,https://www.morganstanley.com/content/dam/msdotcom/en/indiaofferdocuments/pdfs/Zepto_Limited_Draft_Abridged_Prospectus.pdf,2026-12-25,Official
+Zepto,Q3FY25,orders,94.64,Z1,KPI table,https://www.morganstanley.com/content/dam/msdotcom/en/indiaofferdocuments/pdfs/Zepto_Limited_Draft_Abridged_Prospectus.pdf,2026-12-25,Official
+Zepto,Q4FY25,orders,123.61,Z1,KPI table,https://www.morganstanley.com/content/dam/msdotcom/en/indiaofferdocuments/pdfs/Zepto_Limited_Draft_Abridged_Prospectus.pdf,2026-12-25,Official
+Zepto,Q1FY26,orders,128.8,Z1,KPI table,https://www.morganstanley.com/content/dam/msdotcom/en/indiaofferdocuments/pdfs/Zepto_Limited_Draft_Abridged_Prospectus.pdf,2026-12-25,Official
+Zepto,Q2FY26,orders,134.45,Z1,KPI table,https://www.morganstanley.com/content/dam/msdotcom/en/indiaofferdocuments/pdfs/Zepto_Limited_Draft_Abridged_Prospectus.pdf,2026-12-25,Official
+Zepto,Q3FY26,orders,166.91,Z1,KPI table,https://www.morganstanley.com/content/dam/msdotcom/en/indiaofferdocuments/pdfs/Zepto_Limited_Draft_Abridged_Prospectus.pdf,2026-12-25,Official
+Zepto,Q4FY26,orders,210.01,Z1,KPI table,https://www.morganstanley.com/content/dam/msdotcom/en/indiaofferdocuments/pdfs/Zepto_Limited_Draft_Abridged_Prospectus.pdf,2026-12-25,Official
+Zepto,Q1FY24,order_value_nrv,1017.257,Z1,KPI table,https://www.morganstanley.com/content/dam/msdotcom/en/indiaofferdocuments/pdfs/Zepto_Limited_Draft_Abridged_Prospectus.pdf,2026-12-25,Official
+Zepto,Q2FY24,order_value_nrv,1152.127,Z1,KPI table,https://www.morganstanley.com/content/dam/msdotcom/en/indiaofferdocuments/pdfs/Zepto_Limited_Draft_Abridged_Prospectus.pdf,2026-12-25,Official
+Zepto,Q3FY24,order_value_nrv,1335.582,Z1,KPI table,https://www.morganstanley.com/content/dam/msdotcom/en/indiaofferdocuments/pdfs/Zepto_Limited_Draft_Abridged_Prospectus.pdf,2026-12-25,Official
+Zepto,Q4FY24,order_value_nrv,1726.738,Z1,KPI table,https://www.morganstanley.com/content/dam/msdotcom/en/indiaofferdocuments/pdfs/Zepto_Limited_Draft_Abridged_Prospectus.pdf,2026-12-25,Official
+Zepto,Q1FY25,order_value_nrv,2013.73,Z1,KPI table,https://www.morganstanley.com/content/dam/msdotcom/en/indiaofferdocuments/pdfs/Zepto_Limited_Draft_Abridged_Prospectus.pdf,2026-12-25,Official
+Zepto,Q2FY25,order_value_nrv,2459.676,Z1,KPI table,https://www.morganstanley.com/content/dam/msdotcom/en/indiaofferdocuments/pdfs/Zepto_Limited_Draft_Abridged_Prospectus.pdf,2026-12-25,Official
+Zepto,Q3FY25,order_value_nrv,3527.664,Z1,KPI table,https://www.morganstanley.com/content/dam/msdotcom/en/indiaofferdocuments/pdfs/Zepto_Limited_Draft_Abridged_Prospectus.pdf,2026-12-25,Official
+Zepto,Q4FY25,order_value_nrv,4702.659,Z1,KPI table,https://www.morganstanley.com/content/dam/msdotcom/en/indiaofferdocuments/pdfs/Zepto_Limited_Draft_Abridged_Prospectus.pdf,2026-12-25,Official
+Zepto,Q1FY26,order_value_nrv,5171.278,Z1,KPI table,https://www.morganstanley.com/content/dam/msdotcom/en/indiaofferdocuments/pdfs/Zepto_Limited_Draft_Abridged_Prospectus.pdf,2026-12-25,Official
+Zepto,Q2FY26,order_value_nrv,5174.752,Z1,KPI table,https://www.morganstanley.com/content/dam/msdotcom/en/indiaofferdocuments/pdfs/Zepto_Limited_Draft_Abridged_Prospectus.pdf,2026-12-25,Official
+Zepto,Q3FY26,order_value_nrv,6335.627,Z1,KPI table,https://www.morganstanley.com/content/dam/msdotcom/en/indiaofferdocuments/pdfs/Zepto_Limited_Draft_Abridged_Prospectus.pdf,2026-12-25,Official
+Zepto,Q4FY26,order_value_nrv,8133.882,Z1,KPI table,https://www.morganstanley.com/content/dam/msdotcom/en/indiaofferdocuments/pdfs/Zepto_Limited_Draft_Abridged_Prospectus.pdf,2026-12-25,Official
+Zepto,Q1FY24,revenue,866.394,Z1,KPI table,https://www.morganstanley.com/content/dam/msdotcom/en/indiaofferdocuments/pdfs/Zepto_Limited_Draft_Abridged_Prospectus.pdf,2026-12-25,Official
+Zepto,Q2FY24,revenue,1035.485,Z1,KPI table,https://www.morganstanley.com/content/dam/msdotcom/en/indiaofferdocuments/pdfs/Zepto_Limited_Draft_Abridged_Prospectus.pdf,2026-12-25,Official
+Zepto,Q3FY24,revenue,1145.33,Z1,KPI table,https://www.morganstanley.com/content/dam/msdotcom/en/indiaofferdocuments/pdfs/Zepto_Limited_Draft_Abridged_Prospectus.pdf,2026-12-25,Official
+Zepto,Q4FY24,revenue,1407.307,Z1,KPI table,https://www.morganstanley.com/content/dam/msdotcom/en/indiaofferdocuments/pdfs/Zepto_Limited_Draft_Abridged_Prospectus.pdf,2026-12-25,Official
+Zepto,Q1FY25,revenue,1649.518,Z1,KPI table,https://www.morganstanley.com/content/dam/msdotcom/en/indiaofferdocuments/pdfs/Zepto_Limited_Draft_Abridged_Prospectus.pdf,2026-12-25,Official
+Zepto,Q2FY25,revenue,2055.685,Z1,KPI table,https://www.morganstanley.com/content/dam/msdotcom/en/indiaofferdocuments/pdfs/Zepto_Limited_Draft_Abridged_Prospectus.pdf,2026-12-25,Official
+Zepto,Q3FY25,revenue,3126.682,Z1,KPI table,https://www.morganstanley.com/content/dam/msdotcom/en/indiaofferdocuments/pdfs/Zepto_Limited_Draft_Abridged_Prospectus.pdf,2026-12-25,Official
+Zepto,Q4FY25,revenue,4278.062,Z1,KPI table,https://www.morganstanley.com/content/dam/msdotcom/en/indiaofferdocuments/pdfs/Zepto_Limited_Draft_Abridged_Prospectus.pdf,2026-12-25,Official
+Zepto,Q1FY26,revenue,4622.27,Z1,KPI table,https://www.morganstanley.com/content/dam/msdotcom/en/indiaofferdocuments/pdfs/Zepto_Limited_Draft_Abridged_Prospectus.pdf,2026-12-25,Official
+Zepto,Q2FY26,revenue,4685.372,Z1,KPI table,https://www.morganstanley.com/content/dam/msdotcom/en/indiaofferdocuments/pdfs/Zepto_Limited_Draft_Abridged_Prospectus.pdf,2026-12-25,Official
+Zepto,Q3FY26,revenue,5818.296,Z1,KPI table,https://www.morganstanley.com/content/dam/msdotcom/en/indiaofferdocuments/pdfs/Zepto_Limited_Draft_Abridged_Prospectus.pdf,2026-12-25,Official
+Zepto,Q4FY26,revenue,7497.646,Z1,KPI table,https://www.morganstanley.com/content/dam/msdotcom/en/indiaofferdocuments/pdfs/Zepto_Limited_Draft_Abridged_Prospectus.pdf,2026-12-25,Official
+Zepto,Q1FY24,adj_ebitda,-243.888,Z1,KPI table,https://www.morganstanley.com/content/dam/msdotcom/en/indiaofferdocuments/pdfs/Zepto_Limited_Draft_Abridged_Prospectus.pdf,2026-12-25,Official
+Zepto,Q2FY24,adj_ebitda,-233.033,Z1,KPI table,https://www.morganstanley.com/content/dam/msdotcom/en/indiaofferdocuments/pdfs/Zepto_Limited_Draft_Abridged_Prospectus.pdf,2026-12-25,Official
+Zepto,Q3FY24,adj_ebitda,-309.125,Z1,KPI table,https://www.morganstanley.com/content/dam/msdotcom/en/indiaofferdocuments/pdfs/Zepto_Limited_Draft_Abridged_Prospectus.pdf,2026-12-25,Official
+Zepto,Q4FY24,adj_ebitda,-338.541,Z1,KPI table,https://www.morganstanley.com/content/dam/msdotcom/en/indiaofferdocuments/pdfs/Zepto_Limited_Draft_Abridged_Prospectus.pdf,2026-12-25,Official
+Zepto,Q1FY25,adj_ebitda,-316.006,Z1,KPI table,https://www.morganstanley.com/content/dam/msdotcom/en/indiaofferdocuments/pdfs/Zepto_Limited_Draft_Abridged_Prospectus.pdf,2026-12-25,Official
+Zepto,Q2FY25,adj_ebitda,-821.88,Z1,KPI table,https://www.morganstanley.com/content/dam/msdotcom/en/indiaofferdocuments/pdfs/Zepto_Limited_Draft_Abridged_Prospectus.pdf,2026-12-25,Official
+Zepto,Q3FY25,adj_ebitda,-1620.035,Z1,KPI table,https://www.morganstanley.com/content/dam/msdotcom/en/indiaofferdocuments/pdfs/Zepto_Limited_Draft_Abridged_Prospectus.pdf,2026-12-25,Official
+Zepto,Q4FY25,adj_ebitda,-1763.77,Z1,KPI table,https://www.morganstanley.com/content/dam/msdotcom/en/indiaofferdocuments/pdfs/Zepto_Limited_Draft_Abridged_Prospectus.pdf,2026-12-25,Official
+Zepto,Q1FY26,adj_ebitda,-1009.086,Z1,KPI table,https://www.morganstanley.com/content/dam/msdotcom/en/indiaofferdocuments/pdfs/Zepto_Limited_Draft_Abridged_Prospectus.pdf,2026-12-25,Official
+Zepto,Q2FY26,adj_ebitda,-1476.251,Z1,KPI table,https://www.morganstanley.com/content/dam/msdotcom/en/indiaofferdocuments/pdfs/Zepto_Limited_Draft_Abridged_Prospectus.pdf,2026-12-25,Official
+Zepto,Q3FY26,adj_ebitda,-1308.684,Z1,KPI table,https://www.morganstanley.com/content/dam/msdotcom/en/indiaofferdocuments/pdfs/Zepto_Limited_Draft_Abridged_Prospectus.pdf,2026-12-25,Official
+Zepto,Q4FY26,adj_ebitda,-1247.533,Z1,KPI table,https://www.morganstanley.com/content/dam/msdotcom/en/indiaofferdocuments/pdfs/Zepto_Limited_Draft_Abridged_Prospectus.pdf,2026-12-25,Official
+Zepto,Q1FY24,adj_ebitda_pct_of_order_value,-23.98,Z1,KPI table,https://www.morganstanley.com/content/dam/msdotcom/en/indiaofferdocuments/pdfs/Zepto_Limited_Draft_Abridged_Prospectus.pdf,2026-12-25,Official
+Zepto,Q2FY24,adj_ebitda_pct_of_order_value,-20.23,Z1,KPI table,https://www.morganstanley.com/content/dam/msdotcom/en/indiaofferdocuments/pdfs/Zepto_Limited_Draft_Abridged_Prospectus.pdf,2026-12-25,Official
+Zepto,Q3FY24,adj_ebitda_pct_of_order_value,-23.15,Z1,KPI table,https://www.morganstanley.com/content/dam/msdotcom/en/indiaofferdocuments/pdfs/Zepto_Limited_Draft_Abridged_Prospectus.pdf,2026-12-25,Official
+Zepto,Q4FY24,adj_ebitda_pct_of_order_value,-19.61,Z1,KPI table,https://www.morganstanley.com/content/dam/msdotcom/en/indiaofferdocuments/pdfs/Zepto_Limited_Draft_Abridged_Prospectus.pdf,2026-12-25,Official
+Zepto,Q1FY25,adj_ebitda_pct_of_order_value,-15.69,Z1,KPI table,https://www.morganstanley.com/content/dam/msdotcom/en/indiaofferdocuments/pdfs/Zepto_Limited_Draft_Abridged_Prospectus.pdf,2026-12-25,Official
+Zepto,Q2FY25,adj_ebitda_pct_of_order_value,-33.41,Z1,KPI table,https://www.morganstanley.com/content/dam/msdotcom/en/indiaofferdocuments/pdfs/Zepto_Limited_Draft_Abridged_Prospectus.pdf,2026-12-25,Official
+Zepto,Q3FY25,adj_ebitda_pct_of_order_value,-45.92,Z1,KPI table,https://www.morganstanley.com/content/dam/msdotcom/en/indiaofferdocuments/pdfs/Zepto_Limited_Draft_Abridged_Prospectus.pdf,2026-12-25,Official
+Zepto,Q4FY25,adj_ebitda_pct_of_order_value,-37.51,Z1,KPI table,https://www.morganstanley.com/content/dam/msdotcom/en/indiaofferdocuments/pdfs/Zepto_Limited_Draft_Abridged_Prospectus.pdf,2026-12-25,Official
+Zepto,Q1FY26,adj_ebitda_pct_of_order_value,-19.51,Z1,KPI table,https://www.morganstanley.com/content/dam/msdotcom/en/indiaofferdocuments/pdfs/Zepto_Limited_Draft_Abridged_Prospectus.pdf,2026-12-25,Official
+Zepto,Q2FY26,adj_ebitda_pct_of_order_value,-28.53,Z1,KPI table,https://www.morganstanley.com/content/dam/msdotcom/en/indiaofferdocuments/pdfs/Zepto_Limited_Draft_Abridged_Prospectus.pdf,2026-12-25,Official
+Zepto,Q3FY26,adj_ebitda_pct_of_order_value,-20.66,Z1,KPI table,https://www.morganstanley.com/content/dam/msdotcom/en/indiaofferdocuments/pdfs/Zepto_Limited_Draft_Abridged_Prospectus.pdf,2026-12-25,Official
+Zepto,Q4FY26,adj_ebitda_pct_of_order_value,-15.34,Z1,KPI table,https://www.morganstanley.com/content/dam/msdotcom/en/indiaofferdocuments/pdfs/Zepto_Limited_Draft_Abridged_Prospectus.pdf,2026-12-25,Official
+Zepto,Q1FY24,dark_stores_end,231,Z1,KPI table,https://www.morganstanley.com/content/dam/msdotcom/en/indiaofferdocuments/pdfs/Zepto_Limited_Draft_Abridged_Prospectus.pdf,2026-12-25,Official
+Zepto,Q2FY24,dark_stores_end,271,Z1,KPI table,https://www.morganstanley.com/content/dam/msdotcom/en/indiaofferdocuments/pdfs/Zepto_Limited_Draft_Abridged_Prospectus.pdf,2026-12-25,Official
+Zepto,Q3FY24,dark_stores_end,321,Z1,KPI table,https://www.morganstanley.com/content/dam/msdotcom/en/indiaofferdocuments/pdfs/Zepto_Limited_Draft_Abridged_Prospectus.pdf,2026-12-25,Official
+Zepto,Q4FY24,dark_stores_end,337,Z1,KPI table,https://www.morganstanley.com/content/dam/msdotcom/en/indiaofferdocuments/pdfs/Zepto_Limited_Draft_Abridged_Prospectus.pdf,2026-12-25,Official
+Zepto,Q1FY25,dark_stores_end,356,Z1,KPI table,https://www.morganstanley.com/content/dam/msdotcom/en/indiaofferdocuments/pdfs/Zepto_Limited_Draft_Abridged_Prospectus.pdf,2026-12-25,Official
+Zepto,Q2FY25,dark_stores_end,497,Z1,KPI table,https://www.morganstanley.com/content/dam/msdotcom/en/indiaofferdocuments/pdfs/Zepto_Limited_Draft_Abridged_Prospectus.pdf,2026-12-25,Official
+Zepto,Q3FY25,dark_stores_end,872,Z1,KPI table,https://www.morganstanley.com/content/dam/msdotcom/en/indiaofferdocuments/pdfs/Zepto_Limited_Draft_Abridged_Prospectus.pdf,2026-12-25,Official
+Zepto,Q4FY25,dark_stores_end,1029,Z1,KPI table,https://www.morganstanley.com/content/dam/msdotcom/en/indiaofferdocuments/pdfs/Zepto_Limited_Draft_Abridged_Prospectus.pdf,2026-12-25,Official
+Zepto,Q1FY26,dark_stores_end,1024,Z1,KPI table,https://www.morganstanley.com/content/dam/msdotcom/en/indiaofferdocuments/pdfs/Zepto_Limited_Draft_Abridged_Prospectus.pdf,2026-12-25,Official
+Zepto,Q2FY26,dark_stores_end,1046,Z1,KPI table,https://www.morganstanley.com/content/dam/msdotcom/en/indiaofferdocuments/pdfs/Zepto_Limited_Draft_Abridged_Prospectus.pdf,2026-12-25,Official
+Zepto,Q3FY26,dark_stores_end,1065,Z1,KPI table,https://www.morganstanley.com/content/dam/msdotcom/en/indiaofferdocuments/pdfs/Zepto_Limited_Draft_Abridged_Prospectus.pdf,2026-12-25,Official
+Zepto,Q4FY26,dark_stores_end,1139,Z1,KPI table,https://www.morganstanley.com/content/dam/msdotcom/en/indiaofferdocuments/pdfs/Zepto_Limited_Draft_Abridged_Prospectus.pdf,2026-12-25,Official
+Zepto,Q1FY24,orders_per_store_per_day,1279,Z1,KPI table,https://www.morganstanley.com/content/dam/msdotcom/en/indiaofferdocuments/pdfs/Zepto_Limited_Draft_Abridged_Prospectus.pdf,2026-12-25,Official
+Zepto,Q2FY24,orders_per_store_per_day,1246,Z1,KPI table,https://www.morganstanley.com/content/dam/msdotcom/en/indiaofferdocuments/pdfs/Zepto_Limited_Draft_Abridged_Prospectus.pdf,2026-12-25,Official
+Zepto,Q3FY24,orders_per_store_per_day,1243,Z1,KPI table,https://www.morganstanley.com/content/dam/msdotcom/en/indiaofferdocuments/pdfs/Zepto_Limited_Draft_Abridged_Prospectus.pdf,2026-12-25,Official
+Zepto,Q4FY24,orders_per_store_per_day,1488,Z1,KPI table,https://www.morganstanley.com/content/dam/msdotcom/en/indiaofferdocuments/pdfs/Zepto_Limited_Draft_Abridged_Prospectus.pdf,2026-12-25,Official
+Zepto,Q1FY25,orders_per_store_per_day,1648,Z1,KPI table,https://www.morganstanley.com/content/dam/msdotcom/en/indiaofferdocuments/pdfs/Zepto_Limited_Draft_Abridged_Prospectus.pdf,2026-12-25,Official
+Zepto,Q2FY25,orders_per_store_per_day,1735,Z1,KPI table,https://www.morganstanley.com/content/dam/msdotcom/en/indiaofferdocuments/pdfs/Zepto_Limited_Draft_Abridged_Prospectus.pdf,2026-12-25,Official
+Zepto,Q3FY25,orders_per_store_per_day,1625,Z1,KPI table,https://www.morganstanley.com/content/dam/msdotcom/en/indiaofferdocuments/pdfs/Zepto_Limited_Draft_Abridged_Prospectus.pdf,2026-12-25,Official
+Zepto,Q4FY25,orders_per_store_per_day,1425,Z1,KPI table,https://www.morganstanley.com/content/dam/msdotcom/en/indiaofferdocuments/pdfs/Zepto_Limited_Draft_Abridged_Prospectus.pdf,2026-12-25,Official
+Zepto,Q1FY26,orders_per_store_per_day,1388,Z1,KPI table,https://www.morganstanley.com/content/dam/msdotcom/en/indiaofferdocuments/pdfs/Zepto_Limited_Draft_Abridged_Prospectus.pdf,2026-12-25,Official
+Zepto,Q2FY26,orders_per_store_per_day,1433,Z1,KPI table,https://www.morganstanley.com/content/dam/msdotcom/en/indiaofferdocuments/pdfs/Zepto_Limited_Draft_Abridged_Prospectus.pdf,2026-12-25,Official
+Zepto,Q3FY26,orders_per_store_per_day,1722,Z1,KPI table,https://www.morganstanley.com/content/dam/msdotcom/en/indiaofferdocuments/pdfs/Zepto_Limited_Draft_Abridged_Prospectus.pdf,2026-12-25,Official
+Zepto,Q4FY26,orders_per_store_per_day,2140,Z1,KPI table,https://www.morganstanley.com/content/dam/msdotcom/en/indiaofferdocuments/pdfs/Zepto_Limited_Draft_Abridged_Prospectus.pdf,2026-12-25,Official
+Zepto,Q1FY24,atu,5.98,Z1,KPI table,https://www.morganstanley.com/content/dam/msdotcom/en/indiaofferdocuments/pdfs/Zepto_Limited_Draft_Abridged_Prospectus.pdf,2026-12-25,Official
+Zepto,Q2FY24,atu,6.43,Z1,KPI table,https://www.morganstanley.com/content/dam/msdotcom/en/indiaofferdocuments/pdfs/Zepto_Limited_Draft_Abridged_Prospectus.pdf,2026-12-25,Official
+Zepto,Q3FY24,atu,7.97,Z1,KPI table,https://www.morganstanley.com/content/dam/msdotcom/en/indiaofferdocuments/pdfs/Zepto_Limited_Draft_Abridged_Prospectus.pdf,2026-12-25,Official
+Zepto,Q4FY24,atu,10.57,Z1,KPI table,https://www.morganstanley.com/content/dam/msdotcom/en/indiaofferdocuments/pdfs/Zepto_Limited_Draft_Abridged_Prospectus.pdf,2026-12-25,Official
+Zepto,Q1FY25,atu,12.51,Z1,KPI table,https://www.morganstanley.com/content/dam/msdotcom/en/indiaofferdocuments/pdfs/Zepto_Limited_Draft_Abridged_Prospectus.pdf,2026-12-25,Official
+Zepto,Q2FY25,atu,16.16,Z1,KPI table,https://www.morganstanley.com/content/dam/msdotcom/en/indiaofferdocuments/pdfs/Zepto_Limited_Draft_Abridged_Prospectus.pdf,2026-12-25,Official
+Zepto,Q3FY25,atu,25.5,Z1,KPI table,https://www.morganstanley.com/content/dam/msdotcom/en/indiaofferdocuments/pdfs/Zepto_Limited_Draft_Abridged_Prospectus.pdf,2026-12-25,Official
+Zepto,Q4FY25,atu,38.38,Z1,KPI table,https://www.morganstanley.com/content/dam/msdotcom/en/indiaofferdocuments/pdfs/Zepto_Limited_Draft_Abridged_Prospectus.pdf,2026-12-25,Official
+Zepto,Q1FY26,atu,43.66,Z1,KPI table,https://www.morganstanley.com/content/dam/msdotcom/en/indiaofferdocuments/pdfs/Zepto_Limited_Draft_Abridged_Prospectus.pdf,2026-12-25,Official
+Zepto,Q2FY26,atu,48.55,Z1,KPI table,https://www.morganstanley.com/content/dam/msdotcom/en/indiaofferdocuments/pdfs/Zepto_Limited_Draft_Abridged_Prospectus.pdf,2026-12-25,Official
+Zepto,Q3FY26,atu,49.54,Z1,KPI table,https://www.morganstanley.com/content/dam/msdotcom/en/indiaofferdocuments/pdfs/Zepto_Limited_Draft_Abridged_Prospectus.pdf,2026-12-25,Official
+Zepto,Q4FY26,atu,47.97,Z1,KPI table,https://www.morganstanley.com/content/dam/msdotcom/en/indiaofferdocuments/pdfs/Zepto_Limited_Draft_Abridged_Prospectus.pdf,2026-12-25,Official
+Zepto,Q1FY24,net_loss,-251.989,Z1,financial table,https://www.morganstanley.com/content/dam/msdotcom/en/indiaofferdocuments/pdfs/Zepto_Limited_Draft_Abridged_Prospectus.pdf,2026-12-25,Official
+Zepto,Q2FY24,net_loss,-256.803,Z1,financial table,https://www.morganstanley.com/content/dam/msdotcom/en/indiaofferdocuments/pdfs/Zepto_Limited_Draft_Abridged_Prospectus.pdf,2026-12-25,Official
+Zepto,Q3FY24,net_loss,-313.739,Z1,financial table,https://www.morganstanley.com/content/dam/msdotcom/en/indiaofferdocuments/pdfs/Zepto_Limited_Draft_Abridged_Prospectus.pdf,2026-12-25,Official
+Zepto,Q4FY24,net_loss,-392.263,Z1,financial table,https://www.morganstanley.com/content/dam/msdotcom/en/indiaofferdocuments/pdfs/Zepto_Limited_Draft_Abridged_Prospectus.pdf,2026-12-25,Official
+Zepto,Q1FY25,net_loss,-395.409,Z1,financial table,https://www.morganstanley.com/content/dam/msdotcom/en/indiaofferdocuments/pdfs/Zepto_Limited_Draft_Abridged_Prospectus.pdf,2026-12-25,Official
+Zepto,Q2FY25,net_loss,-799.662,Z1,financial table,https://www.morganstanley.com/content/dam/msdotcom/en/indiaofferdocuments/pdfs/Zepto_Limited_Draft_Abridged_Prospectus.pdf,2026-12-25,Official
+Zepto,Q3FY25,net_loss,-1672.73,Z1,financial table,https://www.morganstanley.com/content/dam/msdotcom/en/indiaofferdocuments/pdfs/Zepto_Limited_Draft_Abridged_Prospectus.pdf,2026-12-25,Official
+Zepto,Q4FY25,net_loss,-1831.913,Z1,financial table,https://www.morganstanley.com/content/dam/msdotcom/en/indiaofferdocuments/pdfs/Zepto_Limited_Draft_Abridged_Prospectus.pdf,2026-12-25,Official
+Zepto,Q1FY26,net_loss,-1060.045,Z1,financial table,https://www.morganstanley.com/content/dam/msdotcom/en/indiaofferdocuments/pdfs/Zepto_Limited_Draft_Abridged_Prospectus.pdf,2026-12-25,Official
+Zepto,Q2FY26,net_loss,-1617.626,Z1,financial table,https://www.morganstanley.com/content/dam/msdotcom/en/indiaofferdocuments/pdfs/Zepto_Limited_Draft_Abridged_Prospectus.pdf,2026-12-25,Official
+Zepto,Q3FY26,net_loss,-1688.848,Z1,financial table,https://www.morganstanley.com/content/dam/msdotcom/en/indiaofferdocuments/pdfs/Zepto_Limited_Draft_Abridged_Prospectus.pdf,2026-12-25,Official
+Zepto,Q4FY26,net_loss,-1538.673,Z1,financial table,https://www.morganstanley.com/content/dam/msdotcom/en/indiaofferdocuments/pdfs/Zepto_Limited_Draft_Abridged_Prospectus.pdf,2026-12-25,Official
+Blinkit (Eternal),Q1FY25,order_value_gov,4923,E9,"PDF p13, Annexure A",https://b.zmtcdn.com/investor-relations/Eternal_Shareholders_Letter_Q1FY26_Results.pdf,2026-12-25,Official
+Blinkit (Eternal),Q2FY25,order_value_gov,6132,E9,"PDF p13, Annexure A",https://b.zmtcdn.com/investor-relations/Eternal_Shareholders_Letter_Q1FY26_Results.pdf,2026-12-25,Official
+Blinkit (Eternal),Q3FY25,order_value_gov,7798,E9,"PDF p13, Annexure A",https://b.zmtcdn.com/investor-relations/Eternal_Shareholders_Letter_Q1FY26_Results.pdf,2026-12-25,Official
+Blinkit (Eternal),Q4FY25,order_value_gov,9421,E9,"PDF p13, Annexure A",https://b.zmtcdn.com/investor-relations/Eternal_Shareholders_Letter_Q1FY26_Results.pdf,2026-12-25,Official
+Blinkit (Eternal),Q1FY26,order_value_gov,11821,E9,"PDF p13, Annexure A",https://b.zmtcdn.com/investor-relations/Eternal_Shareholders_Letter_Q1FY26_Results.pdf,2026-12-25,Official
+Blinkit (Eternal),Q1FY25,order_value_nov,4061,E9,"PDF p13, Annexure A",https://b.zmtcdn.com/investor-relations/Eternal_Shareholders_Letter_Q1FY26_Results.pdf,2026-12-25,Official
+Blinkit (Eternal),Q2FY25,order_value_nov,4928,E9,"PDF p13, Annexure A",https://b.zmtcdn.com/investor-relations/Eternal_Shareholders_Letter_Q1FY26_Results.pdf,2026-12-25,Official
+Blinkit (Eternal),Q3FY25,order_value_nov,6020,E9,"PDF p13, Annexure A",https://b.zmtcdn.com/investor-relations/Eternal_Shareholders_Letter_Q1FY26_Results.pdf,2026-12-25,Official
+Blinkit (Eternal),Q4FY25,order_value_nov,7362,E9,"PDF p13, Annexure A",https://b.zmtcdn.com/investor-relations/Eternal_Shareholders_Letter_Q1FY26_Results.pdf,2026-12-25,Official
+Blinkit (Eternal),Q1FY26,order_value_nov,9203,E9,"PDF p13, Annexure A",https://b.zmtcdn.com/investor-relations/Eternal_Shareholders_Letter_Q1FY26_Results.pdf,2026-12-25,Official
+Blinkit (Eternal),Q1FY25,revenue,942,E9,"PDF p13, Annexure A",https://b.zmtcdn.com/investor-relations/Eternal_Shareholders_Letter_Q1FY26_Results.pdf,2026-12-25,Official
+Blinkit (Eternal),Q2FY25,revenue,1156,E9,"PDF p13, Annexure A",https://b.zmtcdn.com/investor-relations/Eternal_Shareholders_Letter_Q1FY26_Results.pdf,2026-12-25,Official
+Blinkit (Eternal),Q3FY25,revenue,1399,E9,"PDF p13, Annexure A",https://b.zmtcdn.com/investor-relations/Eternal_Shareholders_Letter_Q1FY26_Results.pdf,2026-12-25,Official
+Blinkit (Eternal),Q4FY25,revenue,1709,E9,"PDF p13, Annexure A",https://b.zmtcdn.com/investor-relations/Eternal_Shareholders_Letter_Q1FY26_Results.pdf,2026-12-25,Official
+Blinkit (Eternal),Q1FY26,revenue,2400,E9,"PDF p13, Annexure A",https://b.zmtcdn.com/investor-relations/Eternal_Shareholders_Letter_Q1FY26_Results.pdf,2026-12-25,Official
+Blinkit (Eternal),Q1FY25,contribution_margin_pct,4.9,E9,"PDF p13, Annexure A",https://b.zmtcdn.com/investor-relations/Eternal_Shareholders_Letter_Q1FY26_Results.pdf,2026-12-25,Official
+Blinkit (Eternal),Q2FY25,contribution_margin_pct,4.7,E9,"PDF p13, Annexure A",https://b.zmtcdn.com/investor-relations/Eternal_Shareholders_Letter_Q1FY26_Results.pdf,2026-12-25,Official
+Blinkit (Eternal),Q3FY25,contribution_margin_pct,3.8,E9,"PDF p13, Annexure A",https://b.zmtcdn.com/investor-relations/Eternal_Shareholders_Letter_Q1FY26_Results.pdf,2026-12-25,Official
+Blinkit (Eternal),Q4FY25,contribution_margin_pct,3.9,E9,"PDF p13, Annexure A",https://b.zmtcdn.com/investor-relations/Eternal_Shareholders_Letter_Q1FY26_Results.pdf,2026-12-25,Official
+Blinkit (Eternal),Q1FY26,contribution_margin_pct,3.9,E9,"PDF p13, Annexure A",https://b.zmtcdn.com/investor-relations/Eternal_Shareholders_Letter_Q1FY26_Results.pdf,2026-12-25,Official
+Blinkit (Eternal),Q1FY25,adj_ebitda,-3,E9,"PDF p13, Annexure A",https://b.zmtcdn.com/investor-relations/Eternal_Shareholders_Letter_Q1FY26_Results.pdf,2026-12-25,Official
+Blinkit (Eternal),Q2FY25,adj_ebitda,-8,E9,"PDF p13, Annexure A",https://b.zmtcdn.com/investor-relations/Eternal_Shareholders_Letter_Q1FY26_Results.pdf,2026-12-25,Official
+Blinkit (Eternal),Q3FY25,adj_ebitda,-103,E9,"PDF p13, Annexure A",https://b.zmtcdn.com/investor-relations/Eternal_Shareholders_Letter_Q1FY26_Results.pdf,2026-12-25,Official
+Blinkit (Eternal),Q4FY25,adj_ebitda,-178,E9,"PDF p13, Annexure A",https://b.zmtcdn.com/investor-relations/Eternal_Shareholders_Letter_Q1FY26_Results.pdf,2026-12-25,Official
+Blinkit (Eternal),Q1FY26,adj_ebitda,-162,E9,"PDF p13, Annexure A",https://b.zmtcdn.com/investor-relations/Eternal_Shareholders_Letter_Q1FY26_Results.pdf,2026-12-25,Official
+Blinkit (Eternal),Q1FY25,adj_ebitda_pct_of_order_value,-0.1,E9,"PDF p13, Annexure A",https://b.zmtcdn.com/investor-relations/Eternal_Shareholders_Letter_Q1FY26_Results.pdf,2026-12-25,Official
+Blinkit (Eternal),Q2FY25,adj_ebitda_pct_of_order_value,-0.2,E9,"PDF p13, Annexure A",https://b.zmtcdn.com/investor-relations/Eternal_Shareholders_Letter_Q1FY26_Results.pdf,2026-12-25,Official
+Blinkit (Eternal),Q3FY25,adj_ebitda_pct_of_order_value,-1.7,E9,"PDF p13, Annexure A",https://b.zmtcdn.com/investor-relations/Eternal_Shareholders_Letter_Q1FY26_Results.pdf,2026-12-25,Official
+Blinkit (Eternal),Q4FY25,adj_ebitda_pct_of_order_value,-2.4,E9,"PDF p13, Annexure A",https://b.zmtcdn.com/investor-relations/Eternal_Shareholders_Letter_Q1FY26_Results.pdf,2026-12-25,Official
+Blinkit (Eternal),Q1FY26,adj_ebitda_pct_of_order_value,-1.8,E9,"PDF p13, Annexure A",https://b.zmtcdn.com/investor-relations/Eternal_Shareholders_Letter_Q1FY26_Results.pdf,2026-12-25,Official
+Blinkit (Eternal),Q1FY25,orders,78.8,E9,"PDF p14, Annexure A",https://b.zmtcdn.com/investor-relations/Eternal_Shareholders_Letter_Q1FY26_Results.pdf,2026-12-25,Official
+Blinkit (Eternal),Q2FY25,orders,92.9,E9,"PDF p14, Annexure A",https://b.zmtcdn.com/investor-relations/Eternal_Shareholders_Letter_Q1FY26_Results.pdf,2026-12-25,Official
+Blinkit (Eternal),Q3FY25,orders,110.3,E9,"PDF p14, Annexure A",https://b.zmtcdn.com/investor-relations/Eternal_Shareholders_Letter_Q1FY26_Results.pdf,2026-12-25,Official
+Blinkit (Eternal),Q4FY25,orders,141.7,E9,"PDF p14, Annexure A",https://b.zmtcdn.com/investor-relations/Eternal_Shareholders_Letter_Q1FY26_Results.pdf,2026-12-25,Official
+Blinkit (Eternal),Q1FY26,orders,176.7,E9,"PDF p14, Annexure A",https://b.zmtcdn.com/investor-relations/Eternal_Shareholders_Letter_Q1FY26_Results.pdf,2026-12-25,Official
+Blinkit (Eternal),Q1FY25,aov_net,516,E9,"PDF p14, Annexure A",https://b.zmtcdn.com/investor-relations/Eternal_Shareholders_Letter_Q1FY26_Results.pdf,2026-12-25,Official
+Blinkit (Eternal),Q2FY25,aov_net,531,E9,"PDF p14, Annexure A",https://b.zmtcdn.com/investor-relations/Eternal_Shareholders_Letter_Q1FY26_Results.pdf,2026-12-25,Official
+Blinkit (Eternal),Q3FY25,aov_net,546,E9,"PDF p14, Annexure A",https://b.zmtcdn.com/investor-relations/Eternal_Shareholders_Letter_Q1FY26_Results.pdf,2026-12-25,Official
+Blinkit (Eternal),Q4FY25,aov_net,520,E9,"PDF p14, Annexure A",https://b.zmtcdn.com/investor-relations/Eternal_Shareholders_Letter_Q1FY26_Results.pdf,2026-12-25,Official
+Blinkit (Eternal),Q1FY26,aov_net,521,E9,"PDF p14, Annexure A",https://b.zmtcdn.com/investor-relations/Eternal_Shareholders_Letter_Q1FY26_Results.pdf,2026-12-25,Official
+Blinkit (Eternal),Q1FY25,mtc,7.6,E9,"PDF p14, Annexure A",https://b.zmtcdn.com/investor-relations/Eternal_Shareholders_Letter_Q1FY26_Results.pdf,2026-12-25,Official
+Blinkit (Eternal),Q2FY25,mtc,8.9,E9,"PDF p14, Annexure A",https://b.zmtcdn.com/investor-relations/Eternal_Shareholders_Letter_Q1FY26_Results.pdf,2026-12-25,Official
+Blinkit (Eternal),Q3FY25,mtc,10.6,E9,"PDF p14, Annexure A",https://b.zmtcdn.com/investor-relations/Eternal_Shareholders_Letter_Q1FY26_Results.pdf,2026-12-25,Official
+Blinkit (Eternal),Q4FY25,mtc,13.7,E9,"PDF p14, Annexure A",https://b.zmtcdn.com/investor-relations/Eternal_Shareholders_Letter_Q1FY26_Results.pdf,2026-12-25,Official
+Blinkit (Eternal),Q1FY26,mtc,16.9,E9,"PDF p14, Annexure A",https://b.zmtcdn.com/investor-relations/Eternal_Shareholders_Letter_Q1FY26_Results.pdf,2026-12-25,Official
+Blinkit (Eternal),Q1FY25,dark_stores_end,639,E9,"PDF p14, Annexure A",https://b.zmtcdn.com/investor-relations/Eternal_Shareholders_Letter_Q1FY26_Results.pdf,2026-12-25,Official
+Blinkit (Eternal),Q2FY25,dark_stores_end,791,E9,"PDF p14, Annexure A",https://b.zmtcdn.com/investor-relations/Eternal_Shareholders_Letter_Q1FY26_Results.pdf,2026-12-25,Official
+Blinkit (Eternal),Q3FY25,dark_stores_end,1007,E9,"PDF p14, Annexure A",https://b.zmtcdn.com/investor-relations/Eternal_Shareholders_Letter_Q1FY26_Results.pdf,2026-12-25,Official
+Blinkit (Eternal),Q4FY25,dark_stores_end,1301,E9,"PDF p14, Annexure A",https://b.zmtcdn.com/investor-relations/Eternal_Shareholders_Letter_Q1FY26_Results.pdf,2026-12-25,Official
+Blinkit (Eternal),Q1FY26,dark_stores_end,1544,E9,"PDF p14, Annexure A",https://b.zmtcdn.com/investor-relations/Eternal_Shareholders_Letter_Q1FY26_Results.pdf,2026-12-25,Official
+Blinkit (Eternal),Q2FY26,order_value_nov,11679,E1,"PDF p14, Annexure A",https://b.zmtcdn.com/investor-relations/Eternal_Limited_Shareholders_Letter_Q2FY27_Results.pdf,2026-12-25,Official
+Blinkit (Eternal),Q3FY26,order_value_nov,13300,E1,"PDF p14, Annexure A",https://b.zmtcdn.com/investor-relations/Eternal_Limited_Shareholders_Letter_Q2FY27_Results.pdf,2026-12-25,Official
+Blinkit (Eternal),Q4FY26,order_value_nov,14386,E1,"PDF p14, Annexure A",https://b.zmtcdn.com/investor-relations/Eternal_Limited_Shareholders_Letter_Q2FY27_Results.pdf,2026-12-25,Official
+Blinkit (Eternal),Q1FY27,order_value_nov,17132,E1,"PDF p14, Annexure A",https://b.zmtcdn.com/investor-relations/Eternal_Limited_Shareholders_Letter_Q2FY27_Results.pdf,2026-12-25,Official
+Blinkit (Eternal),Q2FY27,order_value_nov,20940,E1,"PDF p14, Annexure A",https://b.zmtcdn.com/investor-relations/Eternal_Limited_Shareholders_Letter_Q2FY27_Results.pdf,2026-12-25,Official
+Blinkit (Eternal),Q2FY26,revenue,9891,E1,"PDF p14, Annexure A",https://b.zmtcdn.com/investor-relations/Eternal_Limited_Shareholders_Letter_Q2FY27_Results.pdf,2026-12-25,Official
+Blinkit (Eternal),Q3FY26,revenue,12256,E1,"PDF p14, Annexure A",https://b.zmtcdn.com/investor-relations/Eternal_Limited_Shareholders_Letter_Q2FY27_Results.pdf,2026-12-25,Official
+Blinkit (Eternal),Q4FY26,revenue,13232,E1,"PDF p14, Annexure A",https://b.zmtcdn.com/investor-relations/Eternal_Limited_Shareholders_Letter_Q2FY27_Results.pdf,2026-12-25,Official
+Blinkit (Eternal),Q1FY27,revenue,15664,E1,"PDF p14, Annexure A",https://b.zmtcdn.com/investor-relations/Eternal_Limited_Shareholders_Letter_Q2FY27_Results.pdf,2026-12-25,Official
+Blinkit (Eternal),Q2FY27,revenue,19152,E1,"PDF p14, Annexure A",https://b.zmtcdn.com/investor-relations/Eternal_Limited_Shareholders_Letter_Q2FY27_Results.pdf,2026-12-25,Official
+Blinkit (Eternal),Q2FY26,contribution_margin_pct,4.6,E1,"PDF p14, Annexure A",https://b.zmtcdn.com/investor-relations/Eternal_Limited_Shareholders_Letter_Q2FY27_Results.pdf,2026-12-25,Official
+Blinkit (Eternal),Q3FY26,contribution_margin_pct,5.5,E1,"PDF p14, Annexure A",https://b.zmtcdn.com/investor-relations/Eternal_Limited_Shareholders_Letter_Q2FY27_Results.pdf,2026-12-25,Official
+Blinkit (Eternal),Q4FY26,contribution_margin_pct,5.4,E1,"PDF p14, Annexure A",https://b.zmtcdn.com/investor-relations/Eternal_Limited_Shareholders_Letter_Q2FY27_Results.pdf,2026-12-25,Official
+Blinkit (Eternal),Q1FY27,contribution_margin_pct,5.3,E1,"PDF p14, Annexure A",https://b.zmtcdn.com/investor-relations/Eternal_Limited_Shareholders_Letter_Q2FY27_Results.pdf,2026-12-25,Official
+Blinkit (Eternal),Q2FY27,contribution_margin_pct,5.3,E1,"PDF p14, Annexure A",https://b.zmtcdn.com/investor-relations/Eternal_Limited_Shareholders_Letter_Q2FY27_Results.pdf,2026-12-25,Official
+Blinkit (Eternal),Q2FY26,adj_ebitda,-156,E1,"PDF p14, Annexure A",https://b.zmtcdn.com/investor-relations/Eternal_Limited_Shareholders_Letter_Q2FY27_Results.pdf,2026-12-25,Official
+Blinkit (Eternal),Q3FY26,adj_ebitda,4,E1,"PDF p14, Annexure A",https://b.zmtcdn.com/investor-relations/Eternal_Limited_Shareholders_Letter_Q2FY27_Results.pdf,2026-12-25,Official
+Blinkit (Eternal),Q4FY26,adj_ebitda,37,E1,"PDF p14, Annexure A",https://b.zmtcdn.com/investor-relations/Eternal_Limited_Shareholders_Letter_Q2FY27_Results.pdf,2026-12-25,Official
+Blinkit (Eternal),Q1FY27,adj_ebitda,102,E1,"PDF p14, Annexure A",https://b.zmtcdn.com/investor-relations/Eternal_Limited_Shareholders_Letter_Q2FY27_Results.pdf,2026-12-25,Official
+Blinkit (Eternal),Q2FY27,adj_ebitda,184,E1,"PDF p14, Annexure A",https://b.zmtcdn.com/investor-relations/Eternal_Limited_Shareholders_Letter_Q2FY27_Results.pdf,2026-12-25,Official
+Blinkit (Eternal),Q2FY26,adj_ebitda_pct_of_order_value,-1.3,E1,"PDF p14, Annexure A",https://b.zmtcdn.com/investor-relations/Eternal_Limited_Shareholders_Letter_Q2FY27_Results.pdf,2026-12-25,Official
+Blinkit (Eternal),Q3FY26,adj_ebitda_pct_of_order_value,0.0,E1,"PDF p14, Annexure A",https://b.zmtcdn.com/investor-relations/Eternal_Limited_Shareholders_Letter_Q2FY27_Results.pdf,2026-12-25,Official
+Blinkit (Eternal),Q4FY26,adj_ebitda_pct_of_order_value,0.3,E1,"PDF p14, Annexure A",https://b.zmtcdn.com/investor-relations/Eternal_Limited_Shareholders_Letter_Q2FY27_Results.pdf,2026-12-25,Official
+Blinkit (Eternal),Q1FY27,adj_ebitda_pct_of_order_value,0.6,E1,"PDF p14, Annexure A",https://b.zmtcdn.com/investor-relations/Eternal_Limited_Shareholders_Letter_Q2FY27_Results.pdf,2026-12-25,Official
+Blinkit (Eternal),Q2FY27,adj_ebitda_pct_of_order_value,0.9,E1,"PDF p14, Annexure A",https://b.zmtcdn.com/investor-relations/Eternal_Limited_Shareholders_Letter_Q2FY27_Results.pdf,2026-12-25,Official
+Blinkit (Eternal),Q2FY26,orders,222.7,E1,"PDF p14, Annexure A",https://b.zmtcdn.com/investor-relations/Eternal_Limited_Shareholders_Letter_Q2FY27_Results.pdf,2026-12-25,Official
+Blinkit (Eternal),Q3FY26,orders,243.3,E1,"PDF p14, Annexure A",https://b.zmtcdn.com/investor-relations/Eternal_Limited_Shareholders_Letter_Q2FY27_Results.pdf,2026-12-25,Official
+Blinkit (Eternal),Q4FY26,orders,273.9,E1,"PDF p14, Annexure A",https://b.zmtcdn.com/investor-relations/Eternal_Limited_Shareholders_Letter_Q2FY27_Results.pdf,2026-12-25,Official
+Blinkit (Eternal),Q1FY27,orders,331.0,E1,"PDF p14, Annexure A",https://b.zmtcdn.com/investor-relations/Eternal_Limited_Shareholders_Letter_Q2FY27_Results.pdf,2026-12-25,Official
+Blinkit (Eternal),Q2FY27,orders,398.9,E1,"PDF p14, Annexure A",https://b.zmtcdn.com/investor-relations/Eternal_Limited_Shareholders_Letter_Q2FY27_Results.pdf,2026-12-25,Official
+Blinkit (Eternal),Q2FY26,aov_net,524,E1,"PDF p14, Annexure A",https://b.zmtcdn.com/investor-relations/Eternal_Limited_Shareholders_Letter_Q2FY27_Results.pdf,2026-12-25,Official
+Blinkit (Eternal),Q3FY26,aov_net,547,E1,"PDF p14, Annexure A",https://b.zmtcdn.com/investor-relations/Eternal_Limited_Shareholders_Letter_Q2FY27_Results.pdf,2026-12-25,Official
+Blinkit (Eternal),Q4FY26,aov_net,525,E1,"PDF p14, Annexure A",https://b.zmtcdn.com/investor-relations/Eternal_Limited_Shareholders_Letter_Q2FY27_Results.pdf,2026-12-25,Official
+Blinkit (Eternal),Q1FY27,aov_net,518,E1,"PDF p14, Annexure A",https://b.zmtcdn.com/investor-relations/Eternal_Limited_Shareholders_Letter_Q2FY27_Results.pdf,2026-12-25,Official
+Blinkit (Eternal),Q2FY27,aov_net,525,E1,"PDF p14, Annexure A",https://b.zmtcdn.com/investor-relations/Eternal_Limited_Shareholders_Letter_Q2FY27_Results.pdf,2026-12-25,Official
+Blinkit (Eternal),Q2FY26,mtc,20.8,E1,"PDF p14, Annexure A",https://b.zmtcdn.com/investor-relations/Eternal_Limited_Shareholders_Letter_Q2FY27_Results.pdf,2026-12-25,Official
+Blinkit (Eternal),Q3FY26,mtc,23.6,E1,"PDF p14, Annexure A",https://b.zmtcdn.com/investor-relations/Eternal_Limited_Shareholders_Letter_Q2FY27_Results.pdf,2026-12-25,Official
+Blinkit (Eternal),Q4FY26,mtc,27.2,E1,"PDF p14, Annexure A",https://b.zmtcdn.com/investor-relations/Eternal_Limited_Shareholders_Letter_Q2FY27_Results.pdf,2026-12-25,Official
+Blinkit (Eternal),Q1FY27,mtc,31.8,E1,"PDF p14, Annexure A",https://b.zmtcdn.com/investor-relations/Eternal_Limited_Shareholders_Letter_Q2FY27_Results.pdf,2026-12-25,Official
+Blinkit (Eternal),Q2FY27,mtc,37.0,E1,"PDF p14, Annexure A",https://b.zmtcdn.com/investor-relations/Eternal_Limited_Shareholders_Letter_Q2FY27_Results.pdf,2026-12-25,Official
+Blinkit (Eternal),Q2FY26,dark_stores_end,1816,E1,"PDF p14, Annexure A",https://b.zmtcdn.com/investor-relations/Eternal_Limited_Shareholders_Letter_Q2FY27_Results.pdf,2026-12-25,Official
+Blinkit (Eternal),Q3FY26,dark_stores_end,2027,E1,"PDF p14, Annexure A",https://b.zmtcdn.com/investor-relations/Eternal_Limited_Shareholders_Letter_Q2FY27_Results.pdf,2026-12-25,Official
+Blinkit (Eternal),Q4FY26,dark_stores_end,2243,E1,"PDF p14, Annexure A",https://b.zmtcdn.com/investor-relations/Eternal_Limited_Shareholders_Letter_Q2FY27_Results.pdf,2026-12-25,Official
+Blinkit (Eternal),Q1FY27,dark_stores_end,2443,E1,"PDF p14, Annexure A",https://b.zmtcdn.com/investor-relations/Eternal_Limited_Shareholders_Letter_Q2FY27_Results.pdf,2026-12-25,Official
+Blinkit (Eternal),Q2FY27,dark_stores_end,2751,E1,"PDF p14, Annexure A",https://b.zmtcdn.com/investor-relations/Eternal_Limited_Shareholders_Letter_Q2FY27_Results.pdf,2026-12-25,Official
+Swiggy Instamart,Q1FY26,contribution_margin_pct,-4.6,S8,Highlights of the quarter,https://www.swiggy.com/corporate/wp-content/uploads/2025/07/Q1-FY2026-Shareholder-letter.pdf,2026-12-25,Official
+Swiggy Instamart,Q2FY26,contribution_margin_pct,-2.6,S9,Highlights of the quarter,https://www.swiggy.com/corporate/wp-content/uploads/2025/10/Q2-FY2026-Shareholder-letter.pdf,2026-12-25,Official

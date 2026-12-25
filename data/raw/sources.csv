@@ -1,0 +1,22 @@
+source_id,company,title,type,published,url
+S1,Swiggy,Q2 FY2027 Shareholder letter,Company,2026-10,https://www.swiggy.com/corporate/wp-content/uploads/2026/10/Q2-FY2027-Shareholder-letter.pdf
+S2,Swiggy,Q1 FY2027 Shareholder letter,Company,2026-07,https://www.swiggy.com/corporate/wp-content/uploads/2026/07/Q1-FY2027-Shareholder-letter.pdf
+S3,Swiggy,Q4 FY2026 Shareholder letter,Company,2026-05,https://www.swiggy.com/corporate/wp-content/uploads/2026/05/Q4-FY2026-Shareholder-letter.pdf
+S4,Swiggy,Q3 FY2026 Shareholder letter,Company,2026-01,https://www.swiggy.com/corporate/wp-content/uploads/2026/01/Q3-FY2026-Shareholder-letter.pdf
+S5,Swiggy,Q4 FY2025 Shareholder letter,Company,2025-05,https://www.swiggy.com/corporate/wp-content/uploads/2025/05/Q4-FY2025-Shareholder-letter.pdf
+S6,Swiggy,"Inc42: Swiggy Q2 FY27 results (Instamart revenue 1,306)",News (secondary),2026-10,https://inc42.com/?p=577230
+S7,Swiggy,CIOL: Swiggy Q2 results summary,News (secondary),2026-10,https://www.ciol.com/news/swiggy-q2-food-ebitda-hits-341-cr-instamart-loss-895-cr-12741327
+E1,Eternal/Blinkit,Q2FY27 Shareholders letter,Company,2026-10,https://b.zmtcdn.com/investor-relations/Eternal_Limited_Shareholders_Letter_Q2FY27_Results.pdf
+E2,Eternal/Blinkit,Q1FY27 Shareholders letter,Company,2026-07,https://b.zmtcdn.com/investor-relations/Eternal_Limited_Shareholders_Letter_Q1FY27_Results.pdf
+E3,Eternal/Blinkit,Q2FY27 earnings call transcript,Company,2026-10,https://b.zmtcdn.com/investor-relations/Q2FY27-earnings-call-transcript.pdf
+E4,Eternal/Blinkit,Dark Store Tracker: Blinkit results compilation (cites Eternal letters),Tracker (secondary),2026-12,https://darkstoretracker.com/results/eternal-blinkit/
+E5,Eternal/Blinkit,Business Standard: easing competition may boost Blinkit margins,News (secondary),2026-12,https://www.business-standard.com/amp/markets/news/easing-competition-in-quick-commerce-may-boost-blinkit-s-profit-margins-126121001305_1.html
+E6,Eternal/Blinkit,Inc42: Blinkit Q3 FY25 adjusted EBITDA loss,News (secondary),2025-01,https://inc42.com/?p=495760
+E7,Eternal/Blinkit,Datumintell: Blinkit vs Instamart over five quarters (cites Eternal KPI databook),Analysis (secondary),2026,https://datumintell.com/insight-blinkit-instamart-5q
+E8,Eternal/Blinkit,Entrackr: spoiled inventory at Blinkit (cites Q1FY27 letter),News (secondary),2026-07,https://entrackr.com/news-analysis/spoiled-inventory-costs-blinkit-nearly-three-times-its-adjusted-ebitda-12188049
+Z1,Zepto,"Draft Abridged Prospectus (UDRHP-I, 8 Jun 2026), hosted by Morgan Stanley",Company offer document,2026-06,https://www.morganstanley.com/content/dam/msdotcom/en/indiaofferdocuments/pdfs/Zepto_Limited_Draft_Abridged_Prospectus.pdf
+Z2,Zepto,"SEBI filing page for Zepto UDRHP-I (full document, not yet read)",Regulator,2026-06,https://www.sebi.gov.in/filings/public-issues/jun-2026/zepto-limited-udrhp1_101929.html
+B1,Benchmark,"JM Financial: India Internet, Quick Commerce",Broker research (estimate),2024-02,https://jmflresearch.com/JMnew/JMCRM/analystreports/pdf/[JMFL]India_Internet_Quick_Commerce_29Feb24.pdf
+B2,Benchmark,"CBRE: India's Quick Commerce Scale-up, decoding dark stores",Real estate research,2026-10,https://www.cbre.com/insights/reports/india-s-quick-commerce-scale-up-decoding-dark-stores-and-urban-logistics-demand
+B3,Benchmark,ThePrint: India's dark store phenomenon and rentals,News (secondary),2026-02,https://theprint.in/ground-reports/indias-dark-store-phenomenon-blinkit-swiggy-zepto-are-changing-rentals-neighbourhoods/2855819
+B4,Benchmark,Business Today: Quick commerce firms go big on dark stores,News (secondary),2026-02,https://www.businesstoday.in/amp/magazine/deep-dive/story/quick-commerce-firms-go-big-on-dark-stores-517751-2026-02-24

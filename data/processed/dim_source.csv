@@ -1,0 +1,31 @@
+source_id,publisher,title,source_type,published,url,authority
+B1,Benchmark,"JM Financial: India Internet, Quick Commerce",Broker research (estimate),2024-02,https://jmflresearch.com/JMnew/JMCRM/analystreports/pdf/[JMFL]India_Internet_Quick_Commerce_29Feb24.pdf,Secondary
+B2,Benchmark,"CBRE: India's Quick Commerce Scale-up, decoding dark stores",Real estate research,2026-10,https://www.cbre.com/insights/reports/india-s-quick-commerce-scale-up-decoding-dark-stores-and-urban-logistics-demand,Secondary
+B3,Benchmark,ThePrint: India's dark store phenomenon and rentals,News (secondary),2026-02,https://theprint.in/ground-reports/indias-dark-store-phenomenon-blinkit-swiggy-zepto-are-changing-rentals-neighbourhoods/2855819,Secondary
+B4,Benchmark,Business Today: Quick commerce firms go big on dark stores,News (secondary),2026-02,https://www.businesstoday.in/amp/magazine/deep-dive/story/quick-commerce-firms-go-big-on-dark-stores-517751-2026-02-24,Secondary
+E1,Eternal/Blinkit,Q2FY27 Shareholders letter,Company,2026-10,https://b.zmtcdn.com/investor-relations/Eternal_Limited_Shareholders_Letter_Q2FY27_Results.pdf,Official
+E2,Eternal/Blinkit,Q1FY27 Shareholders letter,Company,2026-07,https://b.zmtcdn.com/investor-relations/Eternal_Limited_Shareholders_Letter_Q1FY27_Results.pdf,Official
+E3,Eternal/Blinkit,Q2FY27 earnings call transcript,Company,2026-10,https://b.zmtcdn.com/investor-relations/Q2FY27-earnings-call-transcript.pdf,Official
+E4,Eternal/Blinkit,Dark Store Tracker: Blinkit results compilation (cites Eternal letters),Tracker (secondary),2026-12,https://darkstoretracker.com/results/eternal-blinkit/,Secondary
+E5,Eternal/Blinkit,Business Standard: easing competition may boost Blinkit margins,News (secondary),2026-12,https://www.business-standard.com/amp/markets/news/easing-competition-in-quick-commerce-may-boost-blinkit-s-profit-margins-126121001305_1.html,Secondary
+E6,Eternal/Blinkit,Inc42: Blinkit Q3 FY25 adjusted EBITDA loss,News (secondary),2025-01,https://inc42.com/?p=495760,Secondary
+E7,Eternal/Blinkit,Datumintell: Blinkit vs Instamart over five quarters (cites Eternal KPI databook),Analysis (secondary),2026,https://datumintell.com/insight-blinkit-instamart-5q,Secondary
+E8,Eternal/Blinkit,Entrackr: spoiled inventory at Blinkit (cites Q1FY27 letter),News (secondary),2026-07,https://entrackr.com/news-analysis/spoiled-inventory-costs-blinkit-nearly-three-times-its-adjusted-ebitda-12188049,Secondary
+E9,Eternal/Blinkit,Q1FY26 Shareholders letter,Company filing,2025-07,https://b.zmtcdn.com/investor-relations/Eternal_Shareholders_Letter_Q1FY26_Results.pdf,Official
+G1,Geography,"Census of India 2011, million-plus urban agglomerations (table as reproduced on Wikipedia)",Census (secondary copy),2011,https://en.wikipedia.org/wiki/List_of_million-plus_urban_agglomerations_in_India,Secondary
+G2,Geography,"Census of India 2011, district household indicators (GitHub copy)",Census (secondary copy),2011,https://github.com/nishusharma1608/India-Census-2011-Analysis,Secondary
+G3,Geography,"RBI Handbook of Statistics on the Indian Economy 2025-26, Table 9, per capita NSDP 2024-25 (as reproduced by Advanton)",RBI / NSO (secondary copy),2026-07,https://advanton.com/per-capita-income-by-state-india/,Secondary
+G4,Government,"DoPT list of holidays 2027, O.M. F.No.12/2/2023-JCA (PDF copy)",Government order,2026-07,https://www.gconnect.in/gc22/wp-content/uploads/2026/07/Holiday-list-2027.pdf,Official
+G5,Geography,DataMeet India boundaries and Census 2011 district polygons (CC BY 4.0),Open geodata,2011,https://github.com/datameet/maps,Secondary
+S1,Swiggy,Q2 FY2027 Shareholder letter,Company,2026-10,https://www.swiggy.com/corporate/wp-content/uploads/2026/10/Q2-FY2027-Shareholder-letter.pdf,Official
+S2,Swiggy,Q1 FY2027 Shareholder letter,Company,2026-07,https://www.swiggy.com/corporate/wp-content/uploads/2026/07/Q1-FY2027-Shareholder-letter.pdf,Official
+S3,Swiggy,Q4 FY2026 Shareholder letter,Company,2026-05,https://www.swiggy.com/corporate/wp-content/uploads/2026/05/Q4-FY2026-Shareholder-letter.pdf,Official
+S4,Swiggy,Q3 FY2026 Shareholder letter,Company,2026-01,https://www.swiggy.com/corporate/wp-content/uploads/2026/01/Q3-FY2026-Shareholder-letter.pdf,Official
+S5,Swiggy,Q4 FY2025 Shareholder letter,Company,2025-05,https://www.swiggy.com/corporate/wp-content/uploads/2025/05/Q4-FY2025-Shareholder-letter.pdf,Official
+S6,Swiggy,"Inc42: Swiggy Q2 FY27 results (Instamart revenue 1,306)",News (secondary),2026-10,https://inc42.com/?p=577230,Secondary
+S7,Swiggy,CIOL: Swiggy Q2 results summary,News (secondary),2026-10,https://www.ciol.com/news/swiggy-q2-food-ebitda-hits-341-cr-instamart-loss-895-cr-12741327,Secondary
+S8,Swiggy,Q1 FY2026 Shareholder letter,Company filing,2025-07,https://www.swiggy.com/corporate/wp-content/uploads/2025/07/Q1-FY2026-Shareholder-letter.pdf,Official
+S9,Swiggy,Q2 FY2026 Shareholder letter,Company filing,2025-10,https://www.swiggy.com/corporate/wp-content/uploads/2025/10/Q2-FY2026-Shareholder-letter.pdf,Official
+W1,Weather,"Open-Meteo forecast API (model-based current conditions, CC BY 4.0, free non-commercial use)",Public API,live,https://api.open-meteo.com/v1/forecast,Official
+Z1,Zepto,"Draft Abridged Prospectus (UDRHP-I, 8 Jun 2026), hosted by Morgan Stanley",Company offer document,2026-06,https://www.morganstanley.com/content/dam/msdotcom/en/indiaofferdocuments/pdfs/Zepto_Limited_Draft_Abridged_Prospectus.pdf,Official
+Z2,Zepto,"SEBI filing page for Zepto UDRHP-I (full document, not yet read)",Regulator,2026-06,https://www.sebi.gov.in/filings/public-issues/jun-2026/zepto-limited-udrhp1_101929.html,Official

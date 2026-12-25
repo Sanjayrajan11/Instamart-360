@@ -1,0 +1,28 @@
+# Local settings and secrets
+.env
+*.pem
+*.key
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pip-cache/
+.pytest_cache/
+
+# Power BI caches and local settings
+**/.pbi/localSettings.json
+**/.pbi/cache.abf
+*.pbix.tmp
+~$*
+
+# Built by the pipeline on each computer
+sql/database/*.db
+data/api_data/
+automation/logs/*
+!automation/logs/.gitkeep
+
+# System files
+Thumbs.db
+desktop.ini
+.DS_Store
