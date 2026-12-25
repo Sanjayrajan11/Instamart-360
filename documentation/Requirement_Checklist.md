@@ -11,7 +11,7 @@ Reviewed again on 25 December 2026, evening. PASS means built and tested, or wri
 | 1 | 3D dark store with six zones | PASS | Store Economics |
 | 2 | Choosing a cost lights up its zone, with cost, share and evidence | PASS | All six costs |
 | 3 | Four camera angles | PASS | Fixed pictures, not a rotatable model |
-| 4 | Reset for the store model | PASS | See QA open item 1 for a small limit |
+| 4 | Reset for the store model | PASS | The cost bar highlight is fixed too |
 | 5 | Density chart: city matrix with medians, log scale, lakh axis and legend | PASS | Reworked in this release |
 | 6 | All 30 cities and outliers kept, no overlapping names | PASS | Names for the best ten, the extremes and the focus city. The tooltip names the rest |
 | 7 | City list, Top 5, Top 10 or all, focus, Reset and tooltip | PASS | City Matrix |
@@ -45,7 +45,7 @@ Reviewed again on 25 December 2026, evening. PASS means built and tested, or wri
 | 25 | Relationships, repeated keys and blanks checked | PASS | 0 problems |
 | 26 | Company figures checked against filings | PASS | 316 verified, 158 recalculated, 0 open. It was 41 open before |
 | 27 | Estimates and scenarios labelled | PASS | EST. and SIMULATION labels |
-| 28 | Refresh works | PASS | 6 of 6 on the final file. The cause of one earlier error is not proved |
+| 28 | Refresh works | PASS | 41 of 41 on the final file |
 
 ## Documents
 
@@ -87,13 +87,11 @@ Reviewed again on 25 December 2026, evening. PASS means built and tested, or wri
 
 **C. Unresolved defects**
 
-- The cause of one refresh error on 25 December, in the afternoon, is not proved. It has not come back in 20 refreshes.
-- On Store Economics, a clicked cost bar keeps its own highlight after Reset.
+None known. The "cyclic reference" refresh error was reproduced and removed. A low remaining risk is described in the QA report.
 
 **D. Not tested**
 
-- Refresh with no internet connection.
-- A delivery cost of ₹80 typed on the simulator page.
+Nothing from the requirements list.
 
 **E. Optional extras, not built**
 

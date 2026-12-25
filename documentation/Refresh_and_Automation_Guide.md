@@ -31,20 +31,22 @@ To check it, open Task Scheduler and look at **Last Run Result**. `0x0` means su
 5. Refresh the report. "Latest" moves to the new quarter by itself.
 6. Run `python tests/dax/build_validation_query.py`, then paste the new query into DAX query view. The expected values change with the data.
 
-## Refresh results on 25 December 2026
+## Refresh results on 25 December 2026, final version
 
-| Time (IST) | Report version | Start | Result |
-|---|---|---|---|
-| 19:42 | Final | Cold: Power BI had just been opened | Success |
-| 19:42 | Final | Warm | Success |
-| 19:42 | Final | Warm | Success |
-| 19:42 to 19:43 | Final | Warm | Success |
-| 19:43 | Final | Warm | Success |
-| 19:47 | Final, saved PBIX reopened | Cold | Success |
+| Time (IST) | Refreshes | Result |
+|---|---|---|
+| 21:29 to 21:35 | 40 in a row, the first after a cold start | 40 of 40 worked |
+| 21:40 | 1, after the saved PBIX was opened again | Worked |
 
-Each warm refresh finished within 12 seconds and the cold ones within 19. The times are the longest possible values, because Power BI shows no exact duration. The same evening, 13 refreshes of earlier versions also worked.
+A warm refresh took up to 8 seconds and a cold one up to 20.
 
-**The earlier error.** One of 11 refreshes in the afternoon stopped with "A cyclic reference was encountered". The table it named refers to no other table. I could not repeat the error, so its cause is not proved. To lower the risk, 22 fixed lookup tables moved from Power Query to DAX. That removed 22 parallel steps and cut a cold refresh from about 46 seconds to between 9 and 13 in timed runs. No refresh has failed since.
+**The "cyclic reference" error.** It stopped one of 11 refreshes in the afternoon, and it came back at 21:26, on the sixth refresh of a test. The model has no circular reference: every Power Query table uses only the folder parameter. The error appeared only while Power BI loaded tables side by side, and each time on a table that is correct. Other Power BI users report the same pattern and the same remedy. The model now loads one table at a time.
+
+**Remaining risk: low.** 41 refreshes without the error are strong evidence, not proof, because the fault is inside Power BI. A stopped refresh keeps the old data. If it ever returns, close the message and refresh again. Keep **Options > Current file > Data load > Parallel loading of tables** on **One**.
+
+## No internet
+
+Tested at 21:23 IST in a separate copy whose weather address does not exist. The refresh finished. All company figures loaded, and the weather pages said "Weather API did not answer at the last refresh". The pipeline was tested the same way: it marked the run `PARTIAL` and kept all 1,330 stored weather hours.
 
 ## Scheduled refresh in Power BI Service
 

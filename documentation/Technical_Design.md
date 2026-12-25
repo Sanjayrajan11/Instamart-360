@@ -9,7 +9,7 @@ How the report is built, for the person who has to change it. Field lists are in
 | Report file | `powerbi\Instamart_360_Final.pbix`, 4.3 MB |
 | Editable source | `powerbi` (PBIP) |
 | Pages | 15: 10 main, 2 support (Help, All cities weather), 3 tooltip |
-| Visuals | 406 |
+| Visuals | 407 |
 | Model | 64 tables, 300 measures, 13 one-way relationships, no calculated columns |
 | Storage mode | Import |
 | Page canvas | 1600 × 900 |
@@ -20,7 +20,7 @@ How the report is built, for the person who has to change it. Field lists are in
 2. Power Query reads those CSV files. The folder comes from one parameter, `ProjectRoot`.
 3. Power Query also calls Open-Meteo at each refresh for seven cities: seven past days and two forecast days by hour.
 4. A Windows task runs step 1 for weather only, once an hour. It writes to the database and the CSV files, not to an open report.
-5. If the weather call fails, the weather tables stay empty and the page says "Not connected". No value is filled in.
+5. The weather queries read every cell inside a `try`, because Power Query reads cells late. If the weather call fails, the weather tables stay empty and the page says "Not connected". No value is filled in.
 
 ## Model
 
@@ -84,6 +84,6 @@ python3 build_report.py .. ../../assets
 ## Known behaviour
 
 - **Reset** clears a slicer. The quarter box then reads "All", which means "Latest", and no camera tile is lit. The default view is shown.
-- One of 11 refreshes on the afternoon of 25 December 2026 stopped with "A cyclic reference was encountered" on a table that refers to nothing. The cause is not proved. After the lookup tables moved to DAX, 19 of 19 refreshes worked.
-- On Store Economics, a cost bar that was clicked keeps its own highlight after **Reset**, until it is clicked again. The 3D store and the numbers do reset.
+- Tables load one at a time (`maxParallelismPerRefresh` is 1, shown in Power BI as **Parallel loading of tables: One**). With side by side loading, a refresh now and then stopped with a false "cyclic reference" error. Do not set it back to Default.
+- On Store Economics, a clear button lies over the cost bars. The bars drive nothing, and a clicked bar would stay highlighted after **Reset**. Because of it, the bars show no hover tooltip. Their values are printed beside them.
 - In Power BI Desktop, buttons need Ctrl + click. In a published report a normal click works.

@@ -54,7 +54,7 @@ python build_report.py .. ../../assets
 | What you see | What to do |
 |---|---|
 | "Could not find a part of the path" during refresh | Correct `ProjectRoot` (step 1) |
-| "A cyclic reference was encountered" | Close the message and refresh again. It appeared once on 25 December 2026 and has not come back since the lookup tables were changed |
+| "A cyclic reference was encountered" | Close the message and refresh again. The old data stays. Then check that **Options > Current file > Data load > Parallel loading of tables** is set to **One** |
 | Weather says "Not connected" | Check the internet connection and refresh. Company figures are not affected |
 | Data Health says "Status unavailable" | Run the pipeline once. The page reads its logs |
 | "Python 3.10 or newer was not found" | Install Python from python.org, then run file 1 again |

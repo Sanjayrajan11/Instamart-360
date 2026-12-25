@@ -108,7 +108,8 @@ The full register with links is in [dim_source.csv](data/processed/dim_source.cs
 |---|---|
 | DAX against a separate Python calculation | 28 of 28 checks, 0 mismatches |
 | Automated Python tests | 23 of 23 |
-| Refreshes in a row on the final report | 6 of 6 |
+| Refreshes in a row on the final report | 41 of 41 |
+| Refresh with no weather service | Company figures load, and the page says the weather is missing |
 | Page opening on the author's laptop | 1.3 to 1.8 seconds |
 
 Open items are listed in the [QA report](documentation/QA_Report.md).

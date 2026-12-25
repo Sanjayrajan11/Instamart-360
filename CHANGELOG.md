@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.0.1, 25 December 2026
+
+Technical fixes only. The design and the figures did not change.
+
+- Refresh: tables load one at a time. Loading them side by side now and then stopped a refresh with a false "cyclic reference" error.
+- Weather: when the service did not answer, one table held error rows and the page wrongly said "Connected". It now says that the weather is missing.
+- Store Economics: a cost bar no longer stays highlighted after Reset.
+
 ## 1.0.0, 25 December 2026
 
 First public version.

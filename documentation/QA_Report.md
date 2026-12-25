@@ -1,14 +1,14 @@
 # QA report: final release
 
-File tested: `Instamart_360_Final.pbix`, saved 25 December 2026, 19:50 IST. SHA-256 `855789a8...6433bd`. It was saved, closed, reopened, refreshed and tested in Power BI Desktop (December 2026) on Windows 11.
+File tested: `Instamart_360_Final.pbix`, saved 25 December 2026, 21:38 IST. SHA-256 `637e83cb...c38126`. It was saved, closed, reopened, refreshed and tested in Power BI Desktop (December 2026) on Windows 11.
 
-**67 tests: 60 PASS, 1 FAIL, 3 BLOCKED, 1 NOT TESTED, 2 NOT APPLICABLE.**
+**69 tests: 64 PASS, 0 FAIL, 3 BLOCKED, 0 NOT TESTED, 2 NOT APPLICABLE.**
 
 Two of these tests hold a group of automatic checks: 28 DAX checks and 23 Python tests. All of them passed.
 
 Where a test was seen:
 
-- **Final file:** in the saved report named above.
+- **Final file:** in the saved report, or in the 19:50 version for parts that did not change after it. After 19:50 only four technical things changed: the weather error check, one table at a time, the clear button over the cost bars, and this report.
 - **Same evening build:** between 18:40 and 19:40 IST, on pages that did not change afterwards. The last changes were sentences for early quarters, the quarter list, one chart subtitle and two warning texts.
 
 
@@ -16,7 +16,7 @@ Where a test was seen:
 
 | Test | Status | Seen in | Evidence |
 |---|---|---|---|
-| 28 validation checks in DAX query view compare the model with a separate Python calculation | PASS | Final file | 28 of 28, 0 mismatches, 6.7 seconds, 19:44 IST |
+| 28 validation checks in DAX query view compare the model with a separate Python calculation | PASS | Final file | 28 of 28, 0 mismatches, 6.1 seconds, 21:40 IST |
 | All 300 measures evaluate without an error | PASS | Final file | Check 28 |
 | Every KPI card, trend, previous quarter and growth value, for all 11 quarters | PASS | Final file | 510 values, checks 1 to 4 |
 | Scenarios, sliders, break-even grid and cost per order | PASS | Final file | 112 values, checks 6 to 9 |
@@ -42,9 +42,9 @@ Where a test was seen:
 | Oldest quarter, Q4 FY24 | PASS | Final file | Cards, charts and sentences explain what is missing |
 | QoQ and YoY switch, metric explorer list | PASS | Same evening build | Financial Analytics |
 | Store: each of the six costs, four cameras, Reset model | PASS | Final file | Each cost lights up its zone and shows its own cost and share. Reset was seen in the same evening build |
-| Store: a cost tile and a cost bar chosen together, then Reset | PASS | Same evening build | The 3D model resets. See open item 1 |
+| Store: a cost bar is clicked with and without a chosen tile, then Reset | PASS | Final file | No bar stays highlighted. All six colours come back |
 | Store: two costs chosen with Ctrl | PASS | Same evening build | The whole store is shown, with no error |
-| Simulator: scenarios, typed slider value and Reset | PASS | Same evening build | Base, Combined and ₹780 basket |
+| Simulator: scenarios, typed slider value and Reset | PASS | Same evening build | Base, Combined and ₹780 basket. In the final file: ₹80 delivery cost shows "Not possible", and Reset brings back 1,386 |
 | Expansion: score weights and Reset | PASS | Final file | Market size 80 changes the order. Reset brings Delhi back to 78 |
 | Matrix: All 30, Top 10, Top 5, focus on one city, Reset matrix | PASS | Same evening build | Kochi and Amritsar |
 | Matrix: a focus city outside the chosen top 5 | PASS | Same evening build | Amritsar is added to the five, with its ring and card |
@@ -55,7 +55,8 @@ Where a test was seen:
 | Weather: two city tiles chosen with Ctrl | PASS | Final file | The title says "Choose one city. Showing Chennai" |
 | Two quarters chosen with Ctrl | PASS | Final file | The header says "Choose one quarter. Showing Q2 FY27" |
 | Missing pipeline logs | PASS | Isolated copy, 19:17 IST | Data Health says "Status unavailable" and shows -- in the cards |
-| Refresh with no internet | NOT TESTED |  | The laptop stayed online. The query returns empty weather tables, and the page is written to say "Not connected" |
+| Refresh with no weather service | PASS | Isolated copy, 21:23 IST | The refresh finishes, company figures load, and three pages say the weather is missing. The first try found a false "Connected" message, now fixed |
+| Pipeline with no weather service | PASS | Isolated copy, 21:16 IST | Run marked PARTIAL. All 1,330 stored hours kept |
 | Phone layout | NOT APPLICABLE |  | Not in scope. The canvas is 1600 × 900 |
 
 ## Tooltips, seen by pointing at a chart
@@ -74,9 +75,9 @@ Where a test was seen:
 
 | Test | Status | Seen in | Evidence |
 |---|---|---|---|
-| Five refreshes in a row, with a cold start and one after reopening the saved PBIX | PASS | Final file | 6 of 6. See the log below |
-| No refresh error since the lookup tables moved into DAX | PASS | Same evening build | 19 of 19 this evening |
-| Cause of the earlier "cyclic reference" error proved | FAIL |  | It happened once in 11 refreshes in the afternoon and could not be repeated. The model now runs 22 fewer Power Query steps. Treated as reduced, not as solved for certain |
+| 40 refreshes in a row, and one after reopening the saved PBIX | PASS | Final file | 41 of 41. See the log below |
+| Tables load one at a time in the saved PBIX | PASS | Final file | Options shows "One (disable parallel loading)" after reopening |
+| "Cyclic reference" error reproduced and removed | PASS | Final file | Came back at 21:26 on the sixth refresh of the version before. Gone in 41 refreshes with one table at a time. The fault is inside Power BI, so this is strong evidence and not proof |
 
 ## Speed, Performance Analyzer at 19:23 IST
 
@@ -95,7 +96,7 @@ Where a test was seen:
 | Weather API from Python | PASS | 19:13 IST | 1,316 hourly rows, 7 cities |
 | Second run adds no repeated rows | PASS | 19:13 IST | 1,316 rows before and after |
 | Scheduled task created and run once by Windows | PASS | 19:14 IST | Last result 0 |
-| Scheduled task starts by itself at its next hour | PASS | 20:07 IST | Windows started it without help. SUCCESS, 7 new hourly rows, no repeats |
+| Scheduled task keeps running by itself | PASS | 20:07 and 21:07 IST | Both runs SUCCESS. 14 new hours, no repeats, all 1,316 earlier hours still there with the same temperatures |
 | PostgreSQL loader against a real server | PASS | PostgreSQL 16.16 in the cloud test environment | 9 tables, row counts equal to SQLite |
 | PostgreSQL on this laptop | BLOCKED |  | PostgreSQL 17 runs here, but the password is not known. Sanjay can type it once in 7_load_postgresql_optional.bat |
 | Processor, memory, graphics and disk readings | PASS | 19:14 IST | CPU 3%, RAM 82% of 15.2 GB, GPU 0% at 50°C, D drive 212 GB free |
@@ -105,11 +106,12 @@ Where a test was seen:
 
 | Test | Status | Seen in | Evidence |
 |---|---|---|---|
-| PBIX saved, closed, reopened and refreshed | PASS | Final file | 19:45 to 19:50 IST |
+| PBIX saved, closed, reopened and refreshed | PASS | Final file | 21:38 to 21:41 IST |
+| PBIX, PBIP and GitHub copy hold the same report | PASS | Final file | 423 report files match. Differences are only defaults that Power BI writes when it saves. Same validation query |
 | Original Master PBIX unchanged | PASS |  | Same SHA-256 before and after |
 | GitHub folder rebuilt in an empty folder: pipeline, tests and model | PASS | Windows, 20:20 IST | New folder on D drive. Setup, 23 of 23 tests and a full pipeline run worked. In a second empty folder in the cloud, the model rebuilt from its script was identical |
-| GitHub copy opens and refreshes in Power BI | PASS | 20:22 IST | Same figures as the final report. 3D pictures and logs load |
-| Secret and personal data scan of the GitHub folder | PASS |  | No password, key, token, email address, Windows user name or computer name found |
+| GitHub copy opens and refreshes in Power BI | PASS | 20:22 IST | Version 1.0.0 of the copy. Version 1.0.1 was not opened again. Its report and model come from the same files as the tested PBIX, with only the folder names changed |
+| Secret and personal data scan of the GitHub folder and its full history | PASS |  | No password, key, token, private email address, Windows user name, computer name, cache, log or database file, in any commit |
 | README links and pictures | PASS |  | Every relative link in the Markdown files opens a file that exists |
 
 ## Outside this laptop
@@ -121,23 +123,21 @@ Where a test was seen:
 
 ## Refresh log, final report
 
-| # | Time (IST) | Start | Longest possible duration | Result |
-|---|---|---|---|---|
-| 1 | 19:42 | Cold, Power BI just opened | 15 s | Success |
-| 2 | 19:42 | Warm | 12 s | Success |
-| 3 | 19:42 | Warm | 12 s | Success |
-| 4 | 19:42 to 19:43 | Warm | 12 s | Success |
-| 5 | 19:43 | Warm | 13 s | Success |
-| 6 | 19:47 | Cold, saved PBIX reopened | 19 s | Success |
+| Time (IST) | Refreshes | Longest possible duration | Result |
+|---|---|---|---|
+| 21:29 | 1, cold start | 20 s | Success |
+| 21:29 to 21:35 | 39, warm | 8 s each, 13 s for the first | Success |
+| 21:40 | 1, saved PBIX reopened | 18 s | Success |
 
-Records after each refresh: 474 company figures and 1,680 weather hours. Refreshes 2 to 4 fall in the same minute, and the page shows no seconds, so their order comes from my test log. The GitHub copy also refreshed at 20:22 IST.
+Records after each refresh: 474 company figures and 1,680 weather hours. The version before this one failed on one of six refreshes at 21:26.
 
 ## Open items
 
-1. **Known limit, minor.** A cost bar that was clicked on Store Economics keeps its own highlight after Reset, until it is clicked again. Numbers and the 3D store reset.
-2. **Known risk.** The cause of one refresh error in the afternoon was never proved. If it returns, close the message and refresh again.
-3. **Weak data.** Store costs are 2024 broker estimates. City figures come from published copies.
-4. **Not tested.** Refresh with no internet connection.
+1. **Remaining risk, low.** The "cyclic reference" error comes from Power BI itself. It has not come back in 41 refreshes with the new setting. A stopped refresh keeps the old data.
+2. **Normal Power BI behaviour.** Other charts, such as the Cost mix ring, keep a clicked part highlighted until it is clicked again. Reset clears the choices in tiles and lists.
+3. **Small trade-off.** The cost bars show no hover tooltip. Their values are printed on the chart.
+4. **Weak data.** Store costs are 2024 broker estimates. City figures come from published copies.
+5. **Scheduled weather** runs only while the laptop is on, online and signed in.
 
 ## Defects found and fixed in this release
 
@@ -151,5 +151,8 @@ Records after each refresh: 474 company figures and 1,680 weather hours. Refresh
 | Missing logs showed 0 failures instead of nothing | Cards show -- and the panel says "Status unavailable" |
 | Two tiles chosen together gave no message | The title asks for one city or one quarter |
 | Cut-off quarter labels, heatmap headings and long subtitles | Wider visuals and shorter text |
+| With no weather service, the page said "Connected. 7 cities received" over empty charts | Every cell is now read inside the error check |
+| Refresh stopped now and then with "cyclic reference" | Tables load one at a time |
+| A clicked cost bar stayed highlighted after Reset | A clear button covers the bars, which drive nothing |
 | Navy pictures on emerald pages | Colours of the renders and the map changed |
 | Python tests failed on Windows in the default temp folder | Tests use a folder inside the project |
