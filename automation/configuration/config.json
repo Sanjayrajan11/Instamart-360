@@ -1,0 +1,22 @@
+{
+  "database_url_env": "I360_DATABASE_URL",
+  "sqlite_file": "sql/database/instamart360.db",
+  "reporting_company": "Swiggy Instamart",
+  "http": {"timeout_seconds": 20, "max_attempts": 3, "backoff_seconds": 2},
+  "weather": {
+    "endpoint": "https://api.open-meteo.com/v1/forecast",
+    "past_days": 7,
+    "forecast_days": 2,
+    "timezone": "Asia/Kolkata",
+    "source_id": "W1"
+  },
+  "report_watch": {
+    "pages": {
+      "Swiggy": "https://www.swiggy.com/corporate/investor-relations/financial-results/",
+      "Eternal": "https://www.eternal.com/investor-relations/results"
+    },
+    "known_letters": {
+      "S1": "https://www.swiggy.com/corporate/wp-content/uploads/2026/10/Q2-FY2027-Shareholder-letter.pdf"
+    }
+  }
+}
