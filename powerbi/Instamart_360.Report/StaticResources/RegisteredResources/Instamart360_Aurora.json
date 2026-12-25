@@ -1,0 +1,241 @@
+{
+  "name": "Instamart 360 Midnight Aurora",
+  "dataColors": [
+    "#FF7816",
+    "#479BFF",
+    "#2DD4A2",
+    "#22D3EE",
+    "#9B87F5",
+    "#F5C518",
+    "#FB7185",
+    "#FF9A4D",
+    "#7FB5FF",
+    "#6FE0B8"
+  ],
+  "good": "#2DD4A2",
+  "neutral": "#F5C518",
+  "bad": "#FB7185",
+  "maximum": "#2DD4A2",
+  "center": "#F5C518",
+  "minimum": "#FB7185",
+  "null": "#6B7C94",
+  "foreground": "#F8FAFC",
+  "foregroundNeutralSecondary": "#A7B5CC",
+  "foregroundNeutralTertiary": "#6B7C94",
+  "background": "#142238",
+  "backgroundLight": "#182943",
+  "backgroundNeutral": "#263953",
+  "tableAccent": "#FF7816",
+  "hyperlink": "#22D3EE",
+  "visitedHyperlink": "#9B87F5",
+  "textClasses": {
+    "callout": {
+      "fontSize": 24,
+      "fontFace": "Segoe UI Semibold",
+      "color": "#F8FAFC"
+    },
+    "title": {
+      "fontSize": 11,
+      "fontFace": "Segoe UI Semibold",
+      "color": "#F8FAFC"
+    },
+    "header": {
+      "fontSize": 10,
+      "fontFace": "Segoe UI Semibold",
+      "color": "#F8FAFC"
+    },
+    "label": {
+      "fontSize": 9,
+      "fontFace": "Segoe UI",
+      "color": "#A7B5CC"
+    }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [
+          {
+            "show": false,
+            "transparency": 100
+          }
+        ],
+        "border": [
+          {
+            "show": false
+          }
+        ],
+        "dropShadow": [
+          {
+            "show": false
+          }
+        ],
+        "title": [
+          {
+            "fontColor": {
+              "solid": {
+                "color": "#F8FAFC"
+              }
+            },
+            "fontFamily": "Segoe UI Semibold",
+            "fontSize": 10.5
+          }
+        ],
+        "subTitle": [
+          {
+            "fontColor": {
+              "solid": {
+                "color": "#A7B5CC"
+              }
+            },
+            "fontFamily": "Segoe UI",
+            "fontSize": 9
+          }
+        ],
+        "visualHeader": [
+          {
+            "background": {
+              "solid": {
+                "color": "#142238"
+              }
+            },
+            "border": {
+              "solid": {
+                "color": "#263953"
+              }
+            },
+            "foreground": {
+              "solid": {
+                "color": "#A7B5CC"
+              }
+            },
+            "transparency": 10
+          }
+        ],
+        "visualTooltip": [
+          {
+            "background": {
+              "solid": {
+                "color": "#0B1220"
+              }
+            },
+            "titleFontColor": {
+              "solid": {
+                "color": "#A7B5CC"
+              }
+            },
+            "valueFontColor": {
+              "solid": {
+                "color": "#F8FAFC"
+              }
+            },
+            "actionFontColor": {
+              "solid": {
+                "color": "#FF9A4D"
+              }
+            },
+            "transparency": 0
+          }
+        ]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [
+          {
+            "color": {
+              "solid": {
+                "color": "#060B14"
+              }
+            },
+            "transparency": 0
+          }
+        ],
+        "outspace": [
+          {
+            "color": {
+              "solid": {
+                "color": "#060B14"
+              }
+            },
+            "transparency": 0
+          }
+        ],
+        "filterCard": [
+          {
+            "$id": "Applied",
+            "backgroundColor": {
+              "solid": {
+                "color": "#142238"
+              }
+            },
+            "foregroundColor": {
+              "solid": {
+                "color": "#F8FAFC"
+              }
+            },
+            "borderColor": {
+              "solid": {
+                "color": "#263953"
+              }
+            }
+          },
+          {
+            "$id": "Available",
+            "backgroundColor": {
+              "solid": {
+                "color": "#142238"
+              }
+            },
+            "foregroundColor": {
+              "solid": {
+                "color": "#F8FAFC"
+              }
+            },
+            "borderColor": {
+              "solid": {
+                "color": "#263953"
+              }
+            }
+          }
+        ],
+        "outspacePane": [
+          {
+            "backgroundColor": {
+              "solid": {
+                "color": "#0B1220"
+              }
+            },
+            "foregroundColor": {
+              "solid": {
+                "color": "#F8FAFC"
+              }
+            },
+            "borderColor": {
+              "solid": {
+                "color": "#263953"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "slicer": {
+      "*": {
+        "items": [
+          {
+            "fontColor": {
+              "solid": {
+                "color": "#F8FAFC"
+              }
+            },
+            "background": {
+              "solid": {
+                "color": "#142238"
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

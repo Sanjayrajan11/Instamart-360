@@ -1,0 +1,167 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.1.0/schema.json",
+  "name": "c8fa778510956ede4a3d",
+  "displayName": "Store Economics",
+  "displayOption": "FitToPage",
+  "height": 900,
+  "width": 1600,
+  "objects": {
+    "background": [
+      {
+        "properties": {
+          "color": {
+            "solid": {
+              "color": {
+                "expr": {
+                  "Literal": {
+                    "Value": "'#0D100F'"
+                  }
+                }
+              }
+            }
+          },
+          "transparency": {
+            "expr": {
+              "Literal": {
+                "Value": "0D"
+              }
+            }
+          },
+          "image": {
+            "image": {
+              "name": {
+                "expr": {
+                  "Literal": {
+                    "Value": "'bg_economics.jpg'"
+                  }
+                }
+              },
+              "url": {
+                "expr": {
+                  "ResourcePackageItem": {
+                    "PackageName": "RegisteredResources",
+                    "PackageType": 1,
+                    "ItemName": "bg_economics.jpg"
+                  }
+                }
+              },
+              "scaling": {
+                "expr": {
+                  "Literal": {
+                    "Value": "'Fit'"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    ],
+    "outspace": [
+      {
+        "properties": {
+          "color": {
+            "solid": {
+              "color": {
+                "expr": {
+                  "Literal": {
+                    "Value": "'#0D100F'"
+                  }
+                }
+              }
+            }
+          },
+          "transparency": {
+            "expr": {
+              "Literal": {
+                "Value": "0D"
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  "visualInteractions": [
+    {
+      "source": "a2c766d3ffc2b0304016",
+      "target": "b197bec6c807aa8248d3",
+      "type": "NoFilter"
+    },
+    {
+      "source": "a2c766d3ffc2b0304016",
+      "target": "952a53a240fd96b48208",
+      "type": "NoFilter"
+    },
+    {
+      "source": "a2c766d3ffc2b0304016",
+      "target": "de097d953c34b4db7949",
+      "type": "NoFilter"
+    },
+    {
+      "source": "a2c766d3ffc2b0304016",
+      "target": "3da11b95907bc060d944",
+      "type": "NoFilter"
+    },
+    {
+      "source": "a2c766d3ffc2b0304016",
+      "target": "059a9466a0ed91917c10",
+      "type": "NoFilter"
+    },
+    {
+      "source": "a2c766d3ffc2b0304016",
+      "target": "f58ea106932f781e1c64",
+      "type": "NoFilter"
+    },
+    {
+      "source": "a2c766d3ffc2b0304016",
+      "target": "7fef90f1da8ab5fdc1b2",
+      "type": "NoFilter"
+    },
+    {
+      "source": "a2c766d3ffc2b0304016",
+      "target": "4051c9f112a3074e2ed5",
+      "type": "NoFilter"
+    },
+    {
+      "source": "b197bec6c807aa8248d3",
+      "target": "a2c766d3ffc2b0304016",
+      "type": "NoFilter"
+    },
+    {
+      "source": "b197bec6c807aa8248d3",
+      "target": "952a53a240fd96b48208",
+      "type": "NoFilter"
+    },
+    {
+      "source": "b197bec6c807aa8248d3",
+      "target": "de097d953c34b4db7949",
+      "type": "NoFilter"
+    },
+    {
+      "source": "b197bec6c807aa8248d3",
+      "target": "3da11b95907bc060d944",
+      "type": "NoFilter"
+    },
+    {
+      "source": "b197bec6c807aa8248d3",
+      "target": "059a9466a0ed91917c10",
+      "type": "NoFilter"
+    },
+    {
+      "source": "b197bec6c807aa8248d3",
+      "target": "f58ea106932f781e1c64",
+      "type": "NoFilter"
+    },
+    {
+      "source": "b197bec6c807aa8248d3",
+      "target": "7fef90f1da8ab5fdc1b2",
+      "type": "NoFilter"
+    },
+    {
+      "source": "b197bec6c807aa8248d3",
+      "target": "4051c9f112a3074e2ed5",
+      "type": "NoFilter"
+    }
+  ]
+}
