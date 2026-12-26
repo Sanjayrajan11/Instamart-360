@@ -1,6 +1,6 @@
 # DAX measure dictionary
 
-300 measures, grouped by display folder. Generated from the semantic model.
+306 measures, grouped by display folder. Generated from the semantic model.
 
 
 ## 1 Selection
@@ -1469,17 +1469,48 @@ AVERAGE(DimCity[Internet Households %])
 MAX(LiveCurrent[Fetched At])
 ```
 
+**Model Time**: Time of the newest weather model value, IST.
+
+```dax
+MAXX(ALL(LiveCurrent), LiveCurrent[Observed At])
+```
+
+**Database Updated**: Not used in this edition, because it has no database connection.
+
+```dax
+BLANK()
+```
+
+**Queried At**: Not used in this edition, because no visual sends a query to a database.
+
+```dax
+BLANK()
+```
+
+**Freshness**: Snapshot when the last import received weather.
+
+```dax
+IF(ISBLANK(CALCULATE(COUNTROWS(LiveCurrent), REMOVEFILTERS(DimCity))), "No data", "Snapshot")
+```
+
 **Weather Status**: Based on whether the last refresh received data. Never assumed.
 
 ```dax
 VAR n = CALCULATE(COUNTROWS(LiveCurrent), REMOVEFILTERS(DimCity))
-RETURN IF(ISBLANK(n), "Not connected at last refresh", "Connected. " & n & " cities received " & FORMAT([Weather Fetched], "d MMM, HH:mm") & " IST")
+RETURN IF(ISBLANK(n), "Not connected at last refresh", "Snapshot. " & n & " cities received " & FORMAT([Weather Fetched], "d MMM yyyy, HH:mm") & " IST")
 ```
 
-**Weather Status Colour**: Green only when the last refresh received data.
+**Weather Status Colour**: Red when the last import received no weather.
 
 ```dax
-IF(ISBLANK(CALCULATE(COUNTROWS(LiveCurrent), REMOVEFILTERS(DimCity))), "#FF726F", "#38D996")
+IF([Freshness] = "Snapshot", "#55D6A5", "#FF726F")
+```
+
+**Update Times**: Keeps weather model time, API reply, database update, visual query and financial period apart.
+
+```dax
+VAR e = CALCULATE(MAX(DimQuarter[Quarter End]), ALL(DimQuarter))
+RETURN "Weather model time " & FORMAT([Model Time], "HH:mm") & " IST. It does not update by itself. Company figures run to " & FORMAT(e, "d MMM yyyy")
 ```
 
 **Temperature**: Current temperature from the weather model.
@@ -1563,13 +1594,13 @@ RETURN IF(INT(d) >= INT(t), INT(d) - INT(t))
 
 ```dax
 VAR w = 189
-VAR cards = CONCATENATEX(FILTER(ADDCOLUMNS(SUMMARIZE(LiveCurrent, DimCity[City], DimCity[Longitude]), "@t", [Temperature], "@f", [Feels Like], "@r", [Rain Now], "@h", [Humidity], "@k", CALCULATE(MAX(LiveCurrent[Weather Code])), "@o", CALCULATE(MAX(LiveCurrent[Observed At])), "@risk", [Risk Level], "@col", [Risk Colour], "@i", VAR thisCity = DimCity[City] RETURN COUNTROWS(FILTER(ALL(DimCity), DimCity[Weather City] = 1 && DimCity[City] < thisCity)) + 0), NOT ISBLANK([@t])),
+VAR cards = CONCATENATEX(FILTER(ADDCOLUMNS(CALCULATETABLE(SUMMARIZE(DimCity, DimCity[City], DimCity[Longitude]), DimCity[Weather City] = 1), "@t", [Temperature], "@f", [Feels Like], "@r", [Rain Now], "@h", [Humidity], "@k", CALCULATE(MAX(LiveCurrent[Weather Code])), "@o", CALCULATE(MAX(LiveCurrent[Observed At])), "@risk", [Risk Level], "@col", [Risk Colour], "@i", VAR thisCity = DimCity[City] RETURN COUNTROWS(FILTER(ALL(DimCity), DimCity[Weather City] = 1 && DimCity[City] < thisCity)) + 0), NOT ISBLANK([@t])),
     VAR x = [@i] * (w + 8.16)
     VAR night = HOUR([@o]) < 6 || HOUR([@o]) >= 18
     VAR k = "icon|" & SWITCH(TRUE(), [@k] <= 1, IF(night, "moon", "sun"), [@k] = 2, IF(night, "partlynight", "partly"), [@k] = 3, "cloud", [@k] <= 48, "fog", [@k] >= 95, "storm", "rain")
     VAR pic = CONCATENATEX(FILTER(ALL('Scene Image'), 'Scene Image'[Scene] = k), 'Scene Image'[Chunk], "", 'Scene Image'[Part], ASC)
     VAR isOn = DimCity[City] = [WX City]
-    RETURN "<rect x='" & x + 1 & "' y='1' width='" & w - 2 & "' height='112' rx='12' fill='#1A211F' stroke='" & IF(isOn, "#FF7816", "#33433D") & "' stroke-width='" & IF(isOn, "2", "1.3") & "'/><text x='" & x + 14 & "' y='25' font-size='14' font-weight='600' fill='#F7F8F5'>" & DimCity[City] & "</text><text x='" & x + 14 & "' y='61' font-size='31' font-weight='700' fill='#F7F8F5'>" & FORMAT([@t], "0") & "°C</text><image x='" & x + 122 & "' y='8' width='60' height='60
+    RETURN "<rect x='" & x + 1 & "' y='1' width='" & w - 2 & "' height='112' rx='12' fill='#1A211F' stroke='" & IF(isOn, "#FF7816", "#33433D") & "' stroke-width='" & IF(isOn, "2", "1.3") & "'/><text x='" & x + 14 & "' y='25' font-size='14' font-weight='600' fill='#F7F8F5'>" & DimCity[City] & "</text><text x='" & x + 14 & "' y='61' font-size='31' font-weight='700' fill='#F7F8F5'>" & FORMAT([@t], "0") & "°C</text><image x='" & x
 -- shortened here, full text in measures.py
 ```
 
@@ -1754,6 +1785,14 @@ RETURN SWITCH(SELECTEDVALUE(Insight[Key]),
 SWITCH(SELECTEDVALUE(Insight[Kind]), "FACT", "#5FB4D8", "DRIVER", "#FF7816", "LEVER", "#FF7816", "CAUTION", "#F2C14E", "RULE", "#55D6A5", "#38D996")
 ```
 
+**Weather Reading**: Readings of the weather pages. Kept apart from Insight Text, so the other pages never wait for the weather database.
+
+```dax
+SWITCH(SELECTEDVALUE(Insight[Key]),
+"LV1", [Weather Status] & ". " & [Update Times] & ". Source: Open-Meteo.",
+"LV2", "Past hours are weather model values, not station readings. The risk level describes weather only, not Instamart delays or orders.")
+```
+
 
 ## 11 3D scenes
 
@@ -1889,15 +1928,14 @@ VAR t = SWITCH(k,
     5, "Refreshed " & refreshed,
     11, IF(NOT ISBLANK([Read Rows]), IF(NOT ISBLANK([Read Rows]), FORMAT([Read Rows], "#,0")) & " rows in the newest full run"),
     12, IF(NOT ISBLANK([Source Count]), FORMAT([Source Count], "#,0")),
-    13, "Open-Meteo forecast API",
+    13, "Open-Meteo, model time " & FORMAT([Model Time], "HH:mm") & " IST",
     14, IF(NOT ISBLANK([Weather Fetched]), FORMAT([Weather Fetched], "d MMM yyyy, HH:mm") & " IST"),
     15, IF(NOT ISBLANK(apiRows), FORMAT(apiRows, "#,0") & " hourly rows"),
     21, runTime,
     22, [Last Run Status],
     23, VAR r = [Latest Run] VAR n = CALCULATE(SUM(PipelineRun[Rows Written]), PipelineRun[Run ID] = r) RETURN IF(NOT ISBLANK(n), FORMAT(n, "#,0")),
     24, [Checks Text],
-    25, [Weather Step State],
-    31, VAR r = 
+    2
 -- shortened here, full text in measures.py
 ```
 
@@ -1905,7 +1943,7 @@ VAR t = SWITCH(k,
 
 ```dax
 VAR d = [Stage Detail]
-RETURN SWITCH(TRUE(), d = "Status unavailable", "#B9C8C1", CONTAINSSTRINGEXACT(d, "FAIL") || CONTAINSSTRING(d, "Not connected"), "#FF726F", CONTAINSSTRING(d, "SUCCESS") || d = "Connected at last refresh", "#38D996", d = "SKIPPED" || d = "None collected yet", "#F2C14E", "#F7F8F5")
+RETURN SWITCH(TRUE(), d = "Status unavailable", "#B9C8C1", CONTAINSSTRINGEXACT(d, "FAIL") || CONTAINSSTRING(d, "Not connected") || d IN {"Stale", "No data"}, "#FF726F", CONTAINSSTRING(d, "SUCCESS") || d IN {"Connected at last refresh", "Fresh"}, "#38D996", d IN {"SKIPPED", "None collected yet", "Last attempt failed"}, "#F2C14E", "#F7F8F5")
 ```
 
 **Stage Title**: Chosen pipeline stage.

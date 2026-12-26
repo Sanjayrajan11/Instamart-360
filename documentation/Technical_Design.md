@@ -6,27 +6,35 @@ How the report is built, for the person who has to change it. Field lists are in
 
 | Item | Value |
 |---|---|
-| Report file | `powerbi\Instamart_360_Final.pbix`, 4.3 MB |
-| Editable source | `powerbi` (PBIP) |
+| Report files | `11_Final_Release\v1.1.0\PowerBI`: Portfolio edition and Live edition, 4 MB each |
+| Editable source | `powerbi` and `powerbi` (PBIP) |
 | Pages | 15: 10 main, 2 support (Help, All cities weather), 3 tooltip |
 | Visuals | 407 |
-| Model | 64 tables, 300 measures, 13 one-way relationships, no calculated columns |
-| Storage mode | Import |
+| Model | 64 tables in the Portfolio edition, 65 in the Live edition. 306 measures, 13 one-way relationships, no calculated columns |
+| Storage mode | Portfolio: Import. Live: Import, and DirectQuery for three weather tables |
 | Page canvas | 1600 × 900 |
 
 ## Data flow
 
 1. Python reads the raw files, writes them to SQLite by primary key, audits them and exports CSV files to `data\processed`.
 2. Power Query reads those CSV files. The folder comes from one parameter, `ProjectRoot`.
-3. Power Query also calls Open-Meteo at each refresh for seven cities: seven past days and two forecast days by hour.
-4. A Windows task runs step 1 for weather only, once an hour. It writes to the database and the CSV files, not to an open report.
-5. The weather queries read every cell inside a `try`, because Power Query reads cells late. If the weather call fails, the weather tables stay empty and the page says "Not connected". No value is filled in.
+3. Portfolio edition: Power Query also calls Open-Meteo at each refresh for seven cities: seven past days and two forecast days by hour.
+4. Live edition: a Windows task fills PostgreSQL every 15 minutes, and Power BI reads three views with DirectQuery. See the [live weather guide](Live_Weather_Guide.md).
+5. The imported weather queries read every cell inside a `try`, because Power Query reads cells late. If the weather call fails, the weather tables stay empty and the page says "Not connected". No value is filled in.
 
 ## Model
 
 The main fact table has one row per company, quarter and metric. Each row keeps its source and evidence class. Facts link to `DimCompany`, `DimQuarter`, `DimMetric`, `DimCity` and `DimDate`, and filters run from dimension to fact only.
 
 Slicers that drive a picture or a scenario use small tables with no relationship, such as `Cost Choice`, `Store View`, `City Focus`, `Weather Pick` and `ScenarioPreset`. A measure reads the choice with `SELECTEDVALUE` and a default. This keeps a picture choice from filtering the numbers.
+
+## One model, two editions
+
+Both editions come from the same scripts. `I360_EDITION=live` switches the three weather tables to DirectQuery, adds `PipelineStatus`, changes the texts about freshness and turns on page refresh for Weather, All cities weather and Data Health.
+
+- Weather tables join `DimCity` and `DimDate` across two sources, which Power BI calls a limited relationship. Measures start from the imported city table, never from a column that must be fetched through that link.
+- Only pages with weather use DirectQuery. The sentences of the weather pages have their own measure, so Overview still works when PostgreSQL is stopped.
+- The live tables have no calculated columns. The SQL views do that work.
 
 ## Adding up over several quarters
 
@@ -75,6 +83,8 @@ python3 build_model.py ../Instamart_360.SemanticModel
 python3 build_report.py .. ../../assets
 ```
 
+For the Live edition, set `I360_EDITION=live` first and use the `Instamart_360_Live_Project` folder with the model name `Instamart_360_Live`.
+
 `build_report.py` replaces the `definition\pages` folder. Edits made by hand in Power BI Desktop are lost unless they are also made in the script. Then open the PBIP, refresh, and save a copy as PBIX.
 
 ## Test
@@ -84,6 +94,6 @@ python3 build_report.py .. ../../assets
 ## Known behaviour
 
 - **Reset** clears a slicer. The quarter box then reads "All", which means "Latest", and no camera tile is lit. The default view is shown.
-- Tables load one at a time (`maxParallelismPerRefresh` is 1, shown in Power BI as **Parallel loading of tables: One**). With side by side loading, a refresh now and then stopped with a false "cyclic reference" error. Do not set it back to Default.
+- Tables load one at a time (`maxParallelismPerRefresh` is 1, shown in Power BI as **Parallel loading of tables: One**). With side by side loading, a refresh now and then stopped with a false "cyclic reference" error. Do not set it back to Default. The live tables also avoid shared parameters for the same reason.
 - On Store Economics, a clear button lies over the cost bars. The bars drive nothing, and a clicked bar would stay highlighted after **Reset**. Because of it, the bars show no hover tooltip. Their values are printed beside them.
 - In Power BI Desktop, buttons need Ctrl + click. In a published report a normal click works.

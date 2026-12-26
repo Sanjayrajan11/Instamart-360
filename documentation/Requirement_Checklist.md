@@ -1,8 +1,8 @@
 # Requirement checklist: final release
 
-Reviewed again on 25 December 2026, evening. PASS means built and tested, or written and read through. BLOCKED means something outside this project is missing.
+Reviewed for version 1.1.0 on 26 December 2026. PASS means built and tested, or written and read through. BLOCKED means something outside this project is missing.
 
-**46 requirements: 44 PASS, 2 BLOCKED, 0 FAIL, 0 NOT TESTED.** Single test cases that failed or were not run are in the [QA report](QA_Report.md).
+**52 requirements: 51 PASS, 1 BLOCKED, 0 FAIL, 0 NOT TESTED.** Single test cases that failed or were not run are in the [QA report](QA_Report.md).
 
 ## Premium visuals
 
@@ -40,7 +40,7 @@ Reviewed again on 25 December 2026, evening. PASS means built and tested, or wri
 
 | # | Requirement | Status | Note |
 |---|---|---|---|
-| 23 | Every measure checked for errors | PASS | 300 of 300 |
+| 23 | Every measure checked for errors | PASS | 306 of 306, in both editions |
 | 24 | Results compared with a separate calculation | PASS | 28 of 28 checks |
 | 25 | Relationships, repeated keys and blanks checked | PASS | 0 problems |
 | 26 | Company figures checked against filings | PASS | 316 verified, 158 recalculated, 0 open. It was 41 open before |
@@ -72,22 +72,31 @@ Reviewed again on 25 December 2026, evening. PASS means built and tested, or wri
 | 42 | Python weather and letter check on Windows | PASS | 19:13 IST. 1,316 hourly rows, 30 letter values |
 | 43 | Scheduled weather collection | PASS | Hourly task created. It started by itself at 20:07 IST |
 | 44 | Scheduled refresh in Power BI Service | BLOCKED | Needs a work or school account, a gateway and permission to publish |
-| 45 | Direct PostgreSQL connection | BLOCKED | PostgreSQL 17 runs on the laptop, but its password is needed. The loader works on a test server. SQLite does the job meanwhile |
+| 45 | Direct PostgreSQL connection | PASS | DirectQuery to PostgreSQL 17, with a read-only login |
 | 46 | CPU, GPU, RAM and temperature readings | PASS | Recorded. Windows gives no processor core temperature to normal programs |
+
+## Automatic weather, version 1.1.0
+
+| # | Requirement | Status | Note |
+|---|---|---|---|
+| 47 | Weather updates in Power BI Desktop with no click on Refresh | PASS | Three cycles seen. Works on the open page |
+| 48 | Ingestion about every 15 minutes with checks, retries and a log | PASS | One Windows task, no visible window |
+| 49 | Last good weather stays after a failure, and the page says so | PASS | Failure tests, and one real internet outage |
+| 50 | Five times shown apart, and no LIVE sign | PASS | Weather and Data Health |
+| 51 | A portable edition without a login, marked as a snapshot | PASS | Portfolio edition |
+| 52 | No password in any file | PASS | Windows Credential Manager and Power BI's own store |
 
 ## What is left, by kind
 
-**A. Local requirements finished.** All 44 items marked PASS.
+**A. Local requirements finished.** All 51 items marked PASS.
 
 **B. Needs an outside account or a password**
 
 - Power BI Service: work or school account, data gateway, permission to publish.
-- PostgreSQL on the laptop: the password of the local server. Optional.
-- GitHub: the upload itself.
 
 **C. Unresolved defects**
 
-None known. The "cyclic reference" refresh error was reproduced and removed. A low remaining risk is described in the QA report.
+None known. The "cyclic reference" refresh error came back once in the first Live build. It did not appear in 21 refreshes after the fix. The remaining risk is described in the QA report.
 
 **D. Not tested**
 

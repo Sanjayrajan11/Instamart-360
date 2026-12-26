@@ -1,4 +1,6 @@
-# User acceptance test report
+# User acceptance test report, version 1.0.1
+
+Version 1.1.0 changed only the weather. Its tests are in the [QA report](QA_Report.md). The two reference cases, Base and Combined, were run again there.
 
 Release tested: `Instamart_360_Final.pbix`, 25 December 2026. The cases come from section 10 of the business requirements document.
 

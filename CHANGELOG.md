@@ -1,5 +1,26 @@
 # Changelog
 
+## 1.1.0, 26 December 2026
+
+Weather now updates by itself in a new Live edition. The design and the company figures did not change.
+
+**Live edition**
+- A Windows task stores weather for seven cities in PostgreSQL every 15 minutes.
+- Power BI reads it with DirectQuery, and the weather pages ask again every 15 minutes while they are open.
+- The page keeps five times apart: weather model, API reply, database update, visual query and financial period.
+- Freshness comes from the ingestion log. The report never says "up to date" after a failed or missing run.
+- One setup window creates the database, the read-only login, the history copy and the task. No password is stored in a file.
+
+**Portfolio edition**
+- Opens without a login or a refresh. Its weather is marked as a snapshot, with the time it was received.
+
+**Tests**
+- 23 new tests for failures such as a lost connection, a wrong answer or a stopped database. 46 in total.
+
+**Fixed**
+- The "cyclic reference" error came back once in the Live edition. Its three live tables no longer share a parameter query.
+- Overview and other pages do not depend on the weather database.
+
 ## 1.0.1, 25 December 2026
 
 Technical fixes only. The design and the figures did not change.

@@ -5,7 +5,7 @@ For a Windows computer with Power BI Desktop. Python 3.10 or newer is needed onl
 ## 1. Open the report
 
 1. Run `automation\scheduler\8_connect_report.bat` with Power BI closed. It writes your folder into `ProjectRoot`. You can also choose **Transform data > Edit parameters** and type it. It is the only path in the model.
-2. Open the project file `powerbi\Instamart_360.pbip`, or the single file `Instamart_360_Final.pbix`.
+2. Open the project file `powerbi\Instamart_360.pbip`, or the single file `Instamart_360_Portfolio_v1.1.0.pbix`.
 3. Select **Refresh**. For `api.open-meteo.com` choose **Anonymous**, then **Connect**. The service is public and needs no key.
 4. If a privacy question appears, choose **Public** for the weather service and **Organizational** for the project files.
 
@@ -21,15 +21,19 @@ Run `automation\scheduler\1_setup_environment.bat` once. It creates an environme
 | `1_setup_environment.bat` | Creates the Python environment |
 | `2_run_pipeline.bat` | Runs the full pipeline once |
 | `3_schedule_weather.bat` | Creates the hourly weather task |
-| `4_run_tests.bat` | Runs the 23 automated tests |
+| `4_run_tests.bat` | Runs the automated tests. Ten database tests are skipped here, because file 9 runs them |
 | `5_system_check.bat` | Records processor, memory, graphics and disk load |
 | `6_remove_schedule.bat` | Removes the hourly task |
 | `7_load_postgresql_optional.bat` | Copies the data into your own PostgreSQL server |
 | `8_connect_report.bat` | Points `powerbi\Instamart_360.pbip` at this folder |
+| `9_setup_postgresql.bat` | Sets up live weather once: database, logins, history, tests and the 15-minute task |
+| `10_start_live_task.bat` | Starts the 15-minute task again, without a password |
 
 ## 3. PostgreSQL (optional)
 
-The project works with SQLite, so this step is a choice.
+**Live weather:** follow the [live weather guide](Live_Weather_Guide.md). It uses its own database, `instamart_360`.
+
+**Company data:** the project works with SQLite, so the steps below are a choice.
 
 1. Create an empty database, for example `instamart360`.
 2. Run `7_load_postgresql_optional.bat` and type the server details. The password is not shown and not saved.
