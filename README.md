@@ -276,7 +276,7 @@ The [QA report](documentation/QA_Report.md) also lists the open items and what w
 - Nothing here was published to Power BI Service.
 - The 3D store, pipeline and city are pre-rendered pictures. The city is fictional.
 
-**Use of this material:** no licence is granted. Company names, filings and third-party data belong to their owners. Weather and map data are used under CC BY 4.0.
+**Licence:** the code, report design and documents written for this project are under the [MIT licence](LICENSE). It does not cover company names, filings, broker estimates or other third-party material, which belong to their owners. Weather (Open-Meteo) and map data (DataMeet) are used under CC BY 4.0.
 
 ## 23. Author
 
