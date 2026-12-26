@@ -1881,20 +1881,61 @@
             "formatString": "dd MMM yyyy, HH:mm"
           },
           {
+            "name": "Model Time",
+            "description": "Time of the newest weather model value, IST.",
+            "expression": "MAXX(ALL(LiveCurrent), LiveCurrent[Observed At])",
+            "lineageTag": "3edfe52c-a00d-5356-90b6-c72f926e0558",
+            "displayFolder": "8 Live market",
+            "formatString": "dd MMM yyyy, HH:mm"
+          },
+          {
+            "name": "Database Updated",
+            "description": "Not used in this edition, because it has no database connection.",
+            "expression": "BLANK()",
+            "lineageTag": "3148aa99-044c-57fa-9f20-97ccceaf0ec0",
+            "displayFolder": "8 Live market",
+            "formatString": "dd MMM yyyy, HH:mm:ss"
+          },
+          {
+            "name": "Queried At",
+            "description": "Not used in this edition, because no visual sends a query to a database.",
+            "expression": "BLANK()",
+            "lineageTag": "3e579c8d-b7fa-5faf-b6df-68d8a8b7f6f9",
+            "displayFolder": "8 Live market",
+            "formatString": "dd MMM yyyy, HH:mm:ss"
+          },
+          {
+            "name": "Freshness",
+            "description": "Snapshot when the last import received weather.",
+            "expression": "IF(ISBLANK(CALCULATE(COUNTROWS(LiveCurrent), REMOVEFILTERS(DimCity))), \"No data\", \"Snapshot\")",
+            "lineageTag": "d7164237-f8b6-5bcf-b10b-3d01b081ee7a",
+            "displayFolder": "8 Live market"
+          },
+          {
             "name": "Weather Status",
             "description": "Based on whether the last refresh received data. Never assumed.",
             "expression": [
               "VAR n = CALCULATE(COUNTROWS(LiveCurrent), REMOVEFILTERS(DimCity))",
-              "RETURN IF(ISBLANK(n), \"Not connected at last refresh\", \"Connected. \" & n & \" cities received \" & FORMAT([Weather Fetched], \"d MMM, HH:mm\") & \" IST\")"
+              "RETURN IF(ISBLANK(n), \"Not connected at last refresh\", \"Snapshot. \" & n & \" cities received \" & FORMAT([Weather Fetched], \"d MMM yyyy, HH:mm\") & \" IST\")"
             ],
             "lineageTag": "8966d001-00c7-5e7d-b24c-6ce63cf9917c",
             "displayFolder": "8 Live market"
           },
           {
             "name": "Weather Status Colour",
-            "description": "Green only when the last refresh received data.",
-            "expression": "IF(ISBLANK(CALCULATE(COUNTROWS(LiveCurrent), REMOVEFILTERS(DimCity))), \"#FF726F\", \"#38D996\")",
+            "description": "Red when the last import received no weather.",
+            "expression": "IF([Freshness] = \"Snapshot\", \"#55D6A5\", \"#FF726F\")",
             "lineageTag": "e6215565-487f-535f-be4a-51c0d9851f23",
+            "displayFolder": "8 Live market"
+          },
+          {
+            "name": "Update Times",
+            "description": "Keeps weather model time, API reply, database update, visual query and financial period apart.",
+            "expression": [
+              "VAR e = CALCULATE(MAX(DimQuarter[Quarter End]), ALL(DimQuarter))",
+              "RETURN \"Weather model time \" & FORMAT([Model Time], \"HH:mm\") & \" IST. It does not update by itself. Company figures run to \" & FORMAT(e, \"d MMM yyyy\")"
+            ],
+            "lineageTag": "2b4db0c3-66a0-52ef-9527-8063a637f33e",
             "displayFolder": "8 Live market"
           },
           {
@@ -2009,7 +2050,7 @@
             "description": "City weather cards drawn from the last API reply.",
             "expression": [
               "VAR w = 189",
-              "VAR cards = CONCATENATEX(FILTER(ADDCOLUMNS(SUMMARIZE(LiveCurrent, DimCity[City], DimCity[Longitude]), \"@t\", [Temperature], \"@f\", [Feels Like], \"@r\", [Rain Now], \"@h\", [Humidity], \"@k\", CALCULATE(MAX(LiveCurrent[Weather Code])), \"@o\", CALCULATE(MAX(LiveCurrent[Observed At])), \"@risk\", [Risk Level], \"@col\", [Risk Colour], \"@i\", VAR thisCity = DimCity[City] RETURN COUNTROWS(FILTER(ALL(DimCity), DimCity[Weather City] = 1 && DimCity[City] < thisCity)) + 0), NOT ISBLANK([@t])),",
+              "VAR cards = CONCATENATEX(FILTER(ADDCOLUMNS(CALCULATETABLE(SUMMARIZE(DimCity, DimCity[City], DimCity[Longitude]), DimCity[Weather City] = 1), \"@t\", [Temperature], \"@f\", [Feels Like], \"@r\", [Rain Now], \"@h\", [Humidity], \"@k\", CALCULATE(MAX(LiveCurrent[Weather Code])), \"@o\", CALCULATE(MAX(LiveCurrent[Observed At])), \"@risk\", [Risk Level], \"@col\", [Risk Colour], \"@i\", VAR thisCity = DimCity[City] RETURN COUNTROWS(FILTER(ALL(DimCity), DimCity[Weather City] = 1 && DimCity[City] < thisCity)) + 0), NOT ISBLANK([@t])),",
               "    VAR x = [@i] * (w + 8.16)",
               "    VAR night = HOUR([@o]) < 6 || HOUR([@o]) >= 18",
               "    VAR k = \"icon|\" & SWITCH(TRUE(), [@k] <= 1, IF(night, \"moon\", \"sun\"), [@k] = 2, IF(night, \"partlynight\", \"partly\"), [@k] = 3, \"cloud\", [@k] <= 48, \"fog\", [@k] >= 95, \"storm\", \"rain\")",
@@ -2268,8 +2309,6 @@
               "\"EX1\", \"With the current weights, \" & CONCATENATEX(TOPN(3, ALL(DimCity), [Market Score], DESC), DimCity[City], \", \", [Market Score], DESC) & \" score highest among 30 large cities.\",",
               "\"EX2\", \"Open a store only where local demand can pass \" & FORMAT(be, \"#,0\") & \" orders a day at the expected basket. The score picks where to test, not where to sign.\",",
               "\"EX3\", \"Population, density and internet data come from Census 2011, the last completed census. Swiggy does not publish sales or store counts by city.\",",
-              "\"LV1\", [Weather Status] & \". Source: Open-Meteo weather models.\",",
-              "\"LV2\", \"Past hours are weather model values, not station readings. The risk level describes weather only, not Instamart delays or orders.\",",
               "\"MX1\", COUNTROWS(FILTER(ALL(DimCity), DimCity[State Income per Person] > [Median Income] && DimCity[Density per sq km] > [Median Density])) & \" of 30 cities sit above both medians: \" & CONCATENATEX(FILTER(ALL(DimCity), DimCity[State Income per Person] > [Median Income] && DimCity[Density per sq km] > [Median Density]), DimCity[City], \", \", DimCity[Density per sq km], DESC) & \".\",",
               "\"MX2\", \"Colour shows the market score class. The score also uses city size, growth and internet homes, so a city can be Test first outside the top right.\",",
               "\"MX3\", \"Income is a state average and density is from Census 2011. Neither proves demand, basket value or profit.\",",
@@ -2284,6 +2323,17 @@
             "description": "Colour of the insight type.",
             "expression": "SWITCH(SELECTEDVALUE(Insight[Kind]), \"FACT\", \"#5FB4D8\", \"DRIVER\", \"#FF7816\", \"LEVER\", \"#FF7816\", \"CAUTION\", \"#F2C14E\", \"RULE\", \"#55D6A5\", \"#38D996\")",
             "lineageTag": "247fc4fe-b1ea-5891-a71a-940651d3dd10",
+            "displayFolder": "10 Narrative"
+          },
+          {
+            "name": "Weather Reading",
+            "description": "Readings of the weather pages. Kept apart from Insight Text, so the other pages never wait for the weather database.",
+            "expression": [
+              "SWITCH(SELECTEDVALUE(Insight[Key]),",
+              "\"LV1\", [Weather Status] & \". \" & [Update Times] & \". Source: Open-Meteo.\",",
+              "\"LV2\", \"Past hours are weather model values, not station readings. The risk level describes weather only, not Instamart delays or orders.\")"
+            ],
+            "lineageTag": "96ada738-21e9-546e-b376-0929d1898f26",
             "displayFolder": "10 Narrative"
           },
           {
@@ -2457,7 +2507,7 @@
               "    5, \"Refreshed \" & refreshed,",
               "    11, IF(NOT ISBLANK([Read Rows]), IF(NOT ISBLANK([Read Rows]), FORMAT([Read Rows], \"#,0\")) & \" rows in the newest full run\"),",
               "    12, IF(NOT ISBLANK([Source Count]), FORMAT([Source Count], \"#,0\")),",
-              "    13, \"Open-Meteo forecast API\",",
+              "    13, \"Open-Meteo, model time \" & FORMAT([Model Time], \"HH:mm\") & \" IST\",",
               "    14, IF(NOT ISBLANK([Weather Fetched]), FORMAT([Weather Fetched], \"d MMM yyyy, HH:mm\") & \" IST\"),",
               "    15, IF(NOT ISBLANK(apiRows), FORMAT(apiRows, \"#,0\") & \" hourly rows\"),",
               "    21, runTime,",
@@ -2488,7 +2538,7 @@
             "description": "Colour of a stage detail.",
             "expression": [
               "VAR d = [Stage Detail]",
-              "RETURN SWITCH(TRUE(), d = \"Status unavailable\", \"#B9C8C1\", CONTAINSSTRINGEXACT(d, \"FAIL\") || CONTAINSSTRING(d, \"Not connected\"), \"#FF726F\", CONTAINSSTRING(d, \"SUCCESS\") || d = \"Connected at last refresh\", \"#38D996\", d = \"SKIPPED\" || d = \"None collected yet\", \"#F2C14E\", \"#F7F8F5\")"
+              "RETURN SWITCH(TRUE(), d = \"Status unavailable\", \"#B9C8C1\", CONTAINSSTRINGEXACT(d, \"FAIL\") || CONTAINSSTRING(d, \"Not connected\") || d IN {\"Stale\", \"No data\"}, \"#FF726F\", CONTAINSSTRING(d, \"SUCCESS\") || d IN {\"Connected at last refresh\", \"Fresh\"}, \"#38D996\", d IN {\"SKIPPED\", \"None collected yet\", \"Last attempt failed\"}, \"#F2C14E\", \"#F7F8F5\")"
             ],
             "lineageTag": "9b1d4303-5b69-5f4d-88b2-6382cd73648b",
             "displayFolder": "12 Pipeline stages"
@@ -5720,7 +5770,7 @@
                 "    {\"Matrix\", 3, \"3  CAUTION\", \"CAUTION\", \"MX3\"},",
                 "    {\"City\", 1, \"1  SCORE\", \"SCORE\", \"CT1\"},",
                 "    {\"City\", 2, \"2  CAUTION\", \"CAUTION\", \"CT2\"},",
-                "    {\"Live\", 1, \"1  LIVE\", \"LIVE\", \"LV1\"},",
+                "    {\"Live\", 1, \"1  STATUS\", \"LIVE\", \"LV1\"},",
                 "    {\"Live\", 2, \"2  CAUTION\", \"CAUTION\", \"LV2\"}",
                 "})"
               ]

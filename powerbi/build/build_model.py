@@ -1,6 +1,8 @@
 """Generates the semantic model (model.bim) for Instamart 360 from one readable definition."""
-import json, uuid, sys
+import json, os, uuid, sys
 from pathlib import Path
+EDITION = os.environ.get("I360_EDITION", "portfolio")  # "live" reads weather from PostgreSQL with DirectQuery
+LIVE = EDITION == "live"
 NS = uuid.UUID("7c1f7a52-6f0e-4d4e-9d0a-360360360360")
 tag = lambda *a: str(uuid.uuid5(NS, "|".join(a)))
 TYPES = {"text": "string", "int": "int64", "num": "double", "date": "dateTime", "dt": "dateTime", "bool": "boolean"}
@@ -86,9 +88,9 @@ L = {  # small lookup tables without a source file
    [0,1,"Data sources",1],[0,2,"Python",2],[0,3,"SQL database",3],[0,4,"Power Query",4],[0,5,"Power BI",5],
    [1,1,"Files read",11],[1,2,"Registered sources",12],[1,3,"API source",13],[1,4,"Latest API response",14],[1,5,"API rows received",15],
    [2,1,"Latest run",21],[2,2,"Run status",22],[2,3,"Records written",23],[2,4,"Validation checks",24],[2,5,"Weather API step",25],
-   [3,1,"Database",31],[3,2,"Company facts",32],[3,3,"Audited values",33],[3,4,"Latest update",34],[3,5,"Weather history rows",35],
-   [4,1,"Latest refresh",41],[4,2,"Company rows loaded",42],[4,3,"Hourly weather rows",43],[4,4,"API connection",44],[4,5,"Tables transformed",45],
-   [5,1,"Latest model refresh",51],[5,2,"Newest quarter",52],[5,3,"Refresh type",53],[5,4,"Cloud schedule",54],[5,5,"Cloud gateway",55]]),
+   [3,1,"Database",31],[3,2,"Company facts",32],[3,3,"Audited values",33],[3,4,"Weather last stored" if LIVE else "Latest update",34],[3,5,"Weather history rows",35],
+   [4,1,"Latest refresh",41],[4,2,"Company rows loaded",42],[4,3,"Hourly weather rows",43],[4,4,"Weather freshness" if LIVE else "API connection",44],[4,5,"Tables transformed",45],
+   [5,1,"Imported data refreshed" if LIVE else "Latest model refresh",51],[5,2,"Newest quarter",52],[5,3,"Refresh type",53],[5,4,"Weather last queried" if LIVE else "Cloud schedule",54],[5,5,"Company figures to" if LIVE else "Cloud gateway",55]]),
  "Insight": ([("Page","text","h"),("Slot","int","h"),("Type","text","sort:Slot"),("Kind","text","h"),("Key","text","h")], [
    ["Overview",1,"1  FACT","FACT","OV1"],["Overview",2,"2  DRIVER","DRIVER","OV2"],["Overview",3,"3  STORES","STORES","OV3"],["Overview",4,"4  MODEL","MODEL","OV4"],
    ["Finance",1,"1  FACT","FACT","FN1"],["Finance",2,"2  DRIVER","DRIVER","FN2"],["Finance",3,"3  FACT","FACT","FN3"],
@@ -98,7 +100,7 @@ L = {  # small lookup tables without a source file
    ["Expansion",1,"1  SCORE","SCORE","EX1"],["Expansion",2,"2  RULE","RULE","EX2"],["Expansion",3,"3  CAUTION","CAUTION","EX3"],
    ["Matrix",1,"1  FACT","FACT","MX1"],["Matrix",2,"2  RULE","RULE","MX2"],["Matrix",3,"3  CAUTION","CAUTION","MX3"],
    ["City",1,"1  SCORE","SCORE","CT1"],["City",2,"2  CAUTION","CAUTION","CT2"],
-   ["Live",1,"1  LIVE","LIVE","LV1"],["Live",2,"2  CAUTION","CAUTION","LV2"]]),
+   ["Live",1,"1  STATUS","LIVE","LV1"],["Live",2,"2  CAUTION","CAUTION","LV2"]]),
 }
 P = {  # What-if parameters: table -> (column, start, end, step, format)
  "Set Basket": ("Basket value (₹)",300,1200,1,"#,0"),"Set Orders": ("Daily orders",200,4000,1,"#,0"),"Set Delivery": ("Delivery cost (₹)",15,90,0.1,"0.0"),"Set Area": ("Store area (sq ft)",1500,8000,1,"#,0"),
@@ -107,7 +109,7 @@ P = {  # What-if parameters: table -> (column, start, end, step, format)
  "Weight Size": ("Market size",0,100,5,"0"),"Weight Growth": ("Population growth",0,100,5,"0"),"Weight Density": ("Density",0,100,5,"0"),"Weight Digital": ("Internet homes",0,100,5,"0"),"Weight Income": ("State income",0,100,5,"0"),
  "Axis Orders": ("Orders a day",0,3000,50,"#,0"),"Grid Basket": ("Basket",550,900,50,"\"₹\"0"),"Grid Delivery": ("Delivery",32,56,4,"\"₹\"0"),
 }
-exec(Path(__file__).with_name("measures.py").read_text(encoding="utf-8").replace("%%TABLES%%", f"{len(T) + 3} from files, 2 from the API"))
+exec(Path(__file__).with_name("measures.py").read_text(encoding="utf-8").replace("%%TABLES%%", f"{len(T) + 3} from files, 2 from the API" if not LIVE else f"{len(T) + 3} imported, 3 by DirectQuery"))
 
 def col(table, name, typ, opt="", source=None, calc=False):
     c = {"name": name, "dataType": TYPES["dt" if typ == "ist" else typ], "lineageTag": tag(table, name), "summarizeBy": "none", "sourceColumn": source or name}
@@ -133,8 +135,13 @@ for n, (cols, rows) in L.items():
     tables.append({"name": n, "lineageTag": tag(n), "columns": [col(n, c[0], c[1], c[2], f"[{c[0]}]", True) for c in cols], "partitions": [{"name": n, "mode": "import", "source": {"type": "calculated", "expression": "\n".join(lit(cols, rows)).split("\n")}}]})
 live = {"LiveCurrent": ([("City","text",""),("Observed At","dt",""),("Temperature C","num","h"),("Feels Like C","num","h"),("Humidity Pct","num","h"),("Rain Now mm","num","h"),("Weather Code","int","h"),("Wind kmh","num","h"),("Fetched At","dt","h")], CUR),
         "LiveHourly": ([("City","text","h"),("Hour","dt",""),("Date","date","h"),("Temperature C","num","h"),("Rain mm","num","h"),("Humidity Pct","num","h"),("Wind kmh","num","h"),("Period","text","")], HR)}
+if LIVE:
+    live["PipelineStatus"] = ([("Status Key","int","h"),("Observed At","dt","h"),("Ingested At","dt","h"),("Database Updated At","dt","h"),("Queried At","dt","h"),("Last Attempt At","dt","h"),("Last Attempt Status","text","h"),("Failures Since Success","int","h"),("Failures 24h","int","h"),("Successes 24h","int","h"),("Cities","int","h"),("History Rows","int","h"),("Age Minutes","num","h"),("Freshness","text","h")], None)
+VIEW = {"LiveCurrent": "vw_live_current", "LiveHourly": "vw_live_hourly", "PipelineStatus": "vw_pipeline_status"}
 for n, (cols, m) in live.items():
+    if LIVE: m = ["let", "    // The address is written here and not in a parameter. A shared parameter once stopped a refresh with a false cyclic reference", '    Source = PostgreSQL.Database("127.0.0.1", "instamart_360"),', f'    View = Source{{[Schema = "instamart", Item = "{VIEW[n]}"]}}[Data]', "in", "    View"]
     tables.append({"name": n, "lineageTag": tag(n), "columns": [col(n, c[0], c[1], c[2]) for c in cols], "partitions": part(n, m), "annotations": note})
+    if LIVE: tables[-1]["partitions"][0]["mode"] = "directQuery"
 tables.append({"name": "QuarterPick", "lineageTag": tag("QuarterPick"), "columns": [col("QuarterPick","Reporting quarter","text","sort:Pick Order"), col("QuarterPick","Pick Index","int","h"), col("QuarterPick","Pick Order","int","h")],
   "partitions": part("QuarterPick", ["let", '    Source = Csv.Document(File.Contents(ProjectRoot & "\\data\\processed\\dim_quarter.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),', "    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),",
     '    Facts = Table.PromoteHeaders(Csv.Document(File.Contents(ProjectRoot & "\\data\\processed\\fact_company_quarterly.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]), [PromoteAllScalars = true]),',
@@ -180,7 +187,7 @@ order = [t["name"] for t in tables if t["partitions"][0]["source"]["type"] == "m
 # One table at a time. Loading tables side by side now and then stopped a refresh with a false "cyclic reference" error
 bim = {"compatibilityLevel": 1606, "model": {"culture": "en-US", "sourceQueryCulture": "en-IN", "defaultPowerBIDataSourceVersion": "powerBI_V3", "discourageImplicitMeasures": True, "maxParallelismPerRefresh": 1,
   "dataAccessOptions": {"legacyRedirects": True, "returnErrorValuesAsNull": True}, "tables": tables, "relationships": relationships, "expressions": exprs,
-  "annotations": [{"name": "PBI_QueryOrder", "value": json.dumps(["ProjectRoot"] + order)}, {"name": "__PBI_TimeIntelligenceEnabled", "value": "0"}, {"name": "PBI_ProTooling", "value": '["DevMode"]'}]}}
+  "annotations": [{"name": "PBI_QueryOrder", "value": json.dumps([e["name"] for e in exprs] + order)}, {"name": "__PBI_TimeIntelligenceEnabled", "value": "0"}, {"name": "PBI_ProTooling", "value": '["DevMode"]'}]}}
 if __name__ == "__main__":
     out = Path(sys.argv[1]); out.mkdir(parents=True, exist_ok=True)
     q = Path(__file__).resolve().parents[2] / "tests/dax/Validate_All_Measures.dax"

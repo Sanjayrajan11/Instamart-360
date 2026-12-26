@@ -78,6 +78,7 @@ class Page:
         d = {"$schema": PG, "name": s.key, "displayName": s.name, "displayOption": "FitToPage", "height": s.size[1], "width": s.size[0]}
         o = {"background": [ob({"color": BG, "transparency": 0.0})], "outspace": [ob({"color": BG, "transparency": 0.0})]}
         if bg: o["background"][0]["properties"]["image"] = {"image": {"name": lit(bg), "url": {"expr": {"ResourcePackageItem": {"PackageName": "RegisteredResources", "PackageType": 1, "ItemName": bg}}}, "scaling": lit("Fit")}}
+        if getattr(s, "refresh", None): o["pageRefresh"] = [ob(show=True, duration=s.refresh)]
         d["objects"] = o
         if s.hidden: d["visibility"] = "HiddenInViewMode"
         if s.kind: d["type"] = s.kind

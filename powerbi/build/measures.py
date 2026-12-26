@@ -1,5 +1,6 @@
 # Measure definitions. Each entry: name, DAX, format string, display folder, description, extra properties.
 MEASURES = []
+LIVE = globals().get("EDITION", "portfolio") == "live"  # live: weather through DirectQuery. portfolio: everything imported, weather is a snapshot
 def M(name, expr, fmt=None, folder="", desc="", **extra): MEASURES.append((name, expr, fmt, folder, desc, extra))
 CR, RS, RS1, PCT1, N0, N1, LK, LK2 = '"₹"#,0" Cr";"-₹"#,0" Cr";"₹0 Cr"', '"₹"#,0;"-₹"#,0;"₹"0', '"₹"#,0.0;"-₹"#,0.0;"₹"0.0', '0.0"%";-0.0"%";0.0"%"', "#,0", "#,0.0", "#,0.0;-#,0.0;0", "#,0.00;-#,0.00;0.00"
 # Obsidian Emerald palette. The report builder and the theme file use the same values
@@ -14,7 +15,7 @@ M("Latest Index", "MAXX(ALL(DimQuarter), DimQuarter[Quarter Index])", "0", F, "I
 M("Selected Index", "VAR Pick = SELECTEDVALUE(QuarterPick[Pick Index], 9999)\nRETURN IF(Pick = 9999, [Latest Index], Pick)", "0", F, "Quarter chosen in the header. 'Latest' follows new data automatically.")
 M("Selected Quarter", "VAR i = [Selected Index]\nRETURN CALCULATE(SELECTEDVALUE(DimQuarter[Quarter]), ALL(DimQuarter), DimQuarter[Quarter Index] = i)", None, F, "Label of the selected quarter.")
 M("Previous Quarter", "VAR i = [Selected Index] - 1\nRETURN CALCULATE(SELECTEDVALUE(DimQuarter[Quarter]), ALL(DimQuarter), DimQuarter[Quarter Index] = i)", None, F, "Label of the quarter before the selected one.")
-M("Header Status", 'VAR r = MAX(RefreshInfo[Refreshed At])\nVAR e = CALCULATE(MAX(DimQuarter[Quarter End]), ALL(DimQuarter))\nRETURN IF(COUNTROWS(ALLSELECTED(QuarterPick)) > 1 && ISFILTERED(QuarterPick[Reporting quarter]), "Choose one quarter. ", "") & "Showing " & [Selected Quarter] & "  |  Newest filing period ends " & FORMAT(e, "d MMM yyyy") & "  |  Refreshed " & FORMAT(r, "d MMM yyyy, HH:mm") & " IST"', None, F, "Header line. The timestamp is taken by Power Query during the refresh.")
+M("Header Status", 'VAR r = MAX(RefreshInfo[Refreshed At])\nVAR e = CALCULATE(MAX(DimQuarter[Quarter End]), ALL(DimQuarter))\nRETURN IF(COUNTROWS(ALLSELECTED(QuarterPick)) > 1 && ISFILTERED(QuarterPick[Reporting quarter]), "Choose one quarter. ", "") & "Showing " & [Selected Quarter] & "  |  Newest filing period ends " & FORMAT(e, "d MMM yyyy") & "  |  %%IMPORTED%% " & FORMAT(r, "d MMM yyyy, HH:mm") & " IST"', None, F, "Header line. The timestamp is taken by Power Query during the refresh.")
 
 # ---------- 2 Company KPIs (Instamart) ----------
 F = "2 Instamart KPIs"
@@ -219,8 +220,25 @@ M("City Internet", "AVERAGE(DimCity[Internet Households %])", PCT1, F, "Househol
 # ---------- 8 Live market ----------
 F = "8 Live market"
 M("Weather Fetched", "MAX(LiveCurrent[Fetched At])", "dd MMM yyyy, HH:mm", F, "Time of the last real API reply.")
-M("Weather Status", 'VAR n = CALCULATE(COUNTROWS(LiveCurrent), REMOVEFILTERS(DimCity))\nRETURN IF(ISBLANK(n), "Not connected at last refresh", "Connected. " & n & " cities received " & FORMAT([Weather Fetched], "d MMM, HH:mm") & " IST")', None, F, "Based on whether the last refresh received data. Never assumed.")
-M("Weather Status Colour", f'IF(ISBLANK(CALCULATE(COUNTROWS(LiveCurrent), REMOVEFILTERS(DimCity))), "{RED}", "{GREEN}")', None, F, "Green only when the last refresh received data.")
+M("Model Time", "MAXX(ALL(LiveCurrent), LiveCurrent[Observed At])", "dd MMM yyyy, HH:mm", F, "Time of the newest weather model value, IST.")
+if LIVE:
+    M("Database Updated", "MAXX(ALL(PipelineStatus), PipelineStatus[Database Updated At])", "dd MMM yyyy, HH:mm:ss", F, "Time PostgreSQL last stored current weather, IST.")
+    M("Queried At", "MAXX(ALL(PipelineStatus), PipelineStatus[Queried At])", "dd MMM yyyy, HH:mm:ss", F, "Database clock when Power BI last asked for the weather status, IST. It moves with each page refresh.")
+    M("Freshness", "MAXX(ALL(PipelineStatus), PipelineStatus[Freshness])", None, F, "Worked out by PostgreSQL at query time: Fresh, Last attempt failed, Stale after 40 minutes, or No data.")
+    M("Weather Status", """VAR s = [Freshness]
+VAR n = MAXX(ALL(PipelineStatus), PipelineStatus[Cities])
+VAR stored = FORMAT([Database Updated], "d MMM, HH:mm") & " IST"
+RETURN SWITCH(s, "Fresh", "Up to date. " & n & " cities stored " & stored, "Last attempt failed", "Last update failed. Showing values stored " & stored, "Stale", "Old data. Last stored " & stored, "No weather in the database")""", None, F, "Read from the ingestion log in PostgreSQL. Never assumed.")
+    M("Weather Status Colour", f'SWITCH([Freshness], "Fresh", "{GREEN}", "Last attempt failed", "{AMBER}", "{RED}")', None, F, "Green only when the newest ingestion succeeded and is under 40 minutes old.")
+else:
+    M("Database Updated", "BLANK()", "dd MMM yyyy, HH:mm:ss", F, "Not used in this edition, because it has no database connection.")
+    M("Queried At", "BLANK()", "dd MMM yyyy, HH:mm:ss", F, "Not used in this edition, because no visual sends a query to a database.")
+    M("Freshness", 'IF(ISBLANK(CALCULATE(COUNTROWS(LiveCurrent), REMOVEFILTERS(DimCity))), "No data", "Snapshot")', None, F, "Snapshot when the last import received weather.")
+    M("Weather Status", 'VAR n = CALCULATE(COUNTROWS(LiveCurrent), REMOVEFILTERS(DimCity))\nRETURN IF(ISBLANK(n), "Not connected at last refresh", "Snapshot. " & n & " cities received " & FORMAT([Weather Fetched], "d MMM yyyy, HH:mm") & " IST")', None, F, "Based on whether the last refresh received data. Never assumed.")
+    M("Weather Status Colour", f'IF([Freshness] = "Snapshot", "{CYAN}", "{RED}")', None, F, "Red when the last import received no weather.")
+M("Update Times", ("""VAR e = CALCULATE(MAX(DimQuarter[Quarter End]), ALL(DimQuarter))
+RETURN "Weather model " & FORMAT([Model Time], "HH:mm") & " | API reply " & FORMAT([Weather Fetched], "HH:mm:ss") & " | Database " & FORMAT([Database Updated], "HH:mm:ss") & " | This view queried " & FORMAT([Queried At], "HH:mm:ss") & " IST | Company figures to " & FORMAT(e, "d MMM yyyy")""" if LIVE else """VAR e = CALCULATE(MAX(DimQuarter[Quarter End]), ALL(DimQuarter))
+RETURN "Weather model time " & FORMAT([Model Time], "HH:mm") & " IST. It does not update by itself. Company figures run to " & FORMAT(e, "d MMM yyyy")"""), None, F, "Keeps weather model time, API reply, database update, visual query and financial period apart.")
 M("Temperature", "AVERAGE(LiveCurrent[Temperature C])", '0.0"°C"', F, "Current temperature from the weather model."); M("Feels Like", "AVERAGE(LiveCurrent[Feels Like C])", '0.0"°C"', F, "Apparent temperature.")
 M("Rain Now", "SUM(LiveCurrent[Rain Now mm])", '0.0" mm"', F, "Precipitation in the latest interval."); M("Wind", "AVERAGE(LiveCurrent[Wind kmh])", '0" km/h"', F, "Wind speed at 10 m."); M("Humidity", "AVERAGE(LiveCurrent[Humidity Pct])", '0"%"', F, "Relative humidity.")
 M("Hourly Temperature", "AVERAGE(LiveHourly[Temperature C])", "0.0", F, "Hourly model temperature."); M("Rain Total", "SUM(LiveHourly[Rain mm])", "0.0", F, "Rain total for the hours in view.")
@@ -231,7 +249,7 @@ M("Risk Level", 'VAR r = [Delivery Risk]\nRETURN IF(NOT ISBLANK(r), SWITCH(TRUE(
 M("Risk Colour", f'SWITCH([Risk Level], "High", "{RED}", "Moderate", "{AMBER}", "{GREEN}")', None, F, "Colour of the risk level.")
 M("Days to Holiday", "VAR t = MAX(RefreshInfo[Refreshed At])\nVAR d = MIN(FactHoliday[Date])\nRETURN IF(INT(d) >= INT(t), INT(d) - INT(t))", "0", F, "Days from the last refresh to the holiday.")
 M("Weather Cards", '''VAR w = 189
-VAR cards = CONCATENATEX(FILTER(ADDCOLUMNS(SUMMARIZE(LiveCurrent, DimCity[City], DimCity[Longitude]), "@t", [Temperature], "@f", [Feels Like], "@r", [Rain Now], "@h", [Humidity], "@k", CALCULATE(MAX(LiveCurrent[Weather Code])), "@o", CALCULATE(MAX(LiveCurrent[Observed At])), "@risk", [Risk Level], "@col", [Risk Colour], "@i", VAR thisCity = DimCity[City] RETURN COUNTROWS(FILTER(ALL(DimCity), DimCity[Weather City] = 1 && DimCity[City] < thisCity)) + 0), NOT ISBLANK([@t])),
+VAR cards = CONCATENATEX(FILTER(ADDCOLUMNS(CALCULATETABLE(SUMMARIZE(DimCity, DimCity[City], DimCity[Longitude]), DimCity[Weather City] = 1), "@t", [Temperature], "@f", [Feels Like], "@r", [Rain Now], "@h", [Humidity], "@k", CALCULATE(MAX(LiveCurrent[Weather Code])), "@o", CALCULATE(MAX(LiveCurrent[Observed At])), "@risk", [Risk Level], "@col", [Risk Colour], "@i", VAR thisCity = DimCity[City] RETURN COUNTROWS(FILTER(ALL(DimCity), DimCity[Weather City] = 1 && DimCity[City] < thisCity)) + 0), NOT ISBLANK([@t])),
     VAR x = [@i] * (w + 8.16)
     VAR night = HOUR([@o]) < 6 || HOUR([@o]) >= 18
     VAR k = "icon|" & SWITCH(TRUE(), [@k] <= 1, IF(night, "moon", "sun"), [@k] = 2, IF(night, "partlynight", "partly"), [@k] = 3, "cloud", [@k] <= 48, "fog", [@k] >= 95, "storm", "rain")
@@ -239,7 +257,7 @@ VAR cards = CONCATENATEX(FILTER(ADDCOLUMNS(SUMMARIZE(LiveCurrent, DimCity[City],
     VAR isOn = DimCity[City] = [WX City]
     RETURN "<rect x='" & x + 1 & "' y='1' width='" & w - 2 & "' height='112' rx='12' fill='#1A211F' stroke='" & IF(isOn, "#FF7816", "#33433D") & "' stroke-width='" & IF(isOn, "2", "1.3") & "'/><text x='" & x + 14 & "' y='25' font-size='14' font-weight='600' fill='#F7F8F5'>" & DimCity[City] & "</text><text x='" & x + 14 & "' y='61' font-size='31' font-weight='700' fill='#F7F8F5'>" & FORMAT([@t], "0") & "°C</text><image x='" & x + 122 & "' y='8' width='60' height='60' href='data:image/png;base64," & pic & "'/>"
         & "<text x='" & x + 14 & "' y='82' font-size='12' fill='#B9C8C1'>Feels " & FORMAT([@f], "0") & "°C, humidity " & FORMAT([@h], "0") & "%</text><circle cx='" & x + 19 & "' cy='98' r='4.5' fill='" & [@col] & "'/><text x='" & x + 30 & "' y='102' font-size='12' font-weight='600' fill='" & [@col] & "'>" & [@risk] & " risk</text><text x='" & x + 175 & "' y='102' font-size='12' text-anchor='end' fill='#B9C8C1'>Rain " & FORMAT([@r], "0.0") & " mm</text>", "")
-RETURN "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1372 114' font-family='Segoe UI, sans-serif'>" & IF(ISBLANK(COUNTROWS(LiveCurrent)), "<rect x='1' y='1' width='1370' height='112' rx='12' fill='#1A211F' stroke='#FF726F'/><text x='686' y='62' font-size='18' fill='#F7F8F5' text-anchor='middle'>Weather API did not answer at the last refresh. Select Refresh to try again.</text>", cards) & "</svg>"''', None, F, "City weather cards drawn from the last API reply.", dataCategory="ImageUrl")
+RETURN "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1372 114' font-family='Segoe UI, sans-serif'>" & IF(ISBLANK(COUNTROWS(LiveCurrent)), "<rect x='1' y='1' width='1370' height='112' rx='12' fill='#1A211F' stroke='#FF726F'/><text x='686' y='62' font-size='18' fill='#F7F8F5' text-anchor='middle'>%%NOWEATHER%%</text>", cards) & "</svg>"''', None, F, "City weather cards drawn from the last API reply.", dataCategory="ImageUrl")
 
 # ---------- 9 Data health ----------
 F = "9 Data health"
@@ -292,8 +310,6 @@ RETURN SWITCH(SELECTEDVALUE(Insight[Key]),
 "EX1", "With the current weights, " & CONCATENATEX(TOPN(3, ALL(DimCity), [Market Score], DESC), DimCity[City], ", ", [Market Score], DESC) & " score highest among 30 large cities.",
 "EX2", "Open a store only where local demand can pass " & FORMAT(be, "#,0") & " orders a day at the expected basket. The score picks where to test, not where to sign.",
 "EX3", "Population, density and internet data come from Census 2011, the last completed census. Swiggy does not publish sales or store counts by city.",
-"LV1", [Weather Status] & ". Source: Open-Meteo weather models.",
-"LV2", "Past hours are weather model values, not station readings. The risk level describes weather only, not Instamart delays or orders.",
 "MX1", COUNTROWS(FILTER(ALL(DimCity), DimCity[State Income per Person] > [Median Income] && DimCity[Density per sq km] > [Median Density])) & " of 30 cities sit above both medians: " & CONCATENATEX(FILTER(ALL(DimCity), DimCity[State Income per Person] > [Median Income] && DimCity[Density per sq km] > [Median Density]), DimCity[City], ", ", DimCity[Density per sq km], DESC) & ".",
 "MX2", "Colour shows the market score class. The score also uses city size, growth and internet homes, so a city can be Test first outside the top right.",
 "MX3", "Income is a state average and density is from Census 2011. Neither proves demand, basket value or profit.",
@@ -301,6 +317,9 @@ RETURN SWITCH(SELECTEDVALUE(Insight[Key]),
 "CT2", "This is an illustrative city model. Its buildings, roads and routes are fictional. They are not Swiggy locations, routes or customer data.")''', None, F, "One generated sentence per insight slot.")
 M("Insight Colour", f'SWITCH(SELECTEDVALUE(Insight[Kind]), "FACT", "{BLUE}", "DRIVER", "{ORANGE}", "LEVER", "{ORANGE}", "CAUTION", "{AMBER}", "RULE", "{CYAN}", "{GREEN}")', None, F, "Colour of the insight type.")
 
+M("Weather Reading", '''SWITCH(SELECTEDVALUE(Insight[Key]),
+"LV1", [Weather Status] & ". " & [Update Times] & ". Source: Open-Meteo.",
+"LV2", "Past hours are weather model values, not station readings. The risk level describes weather only, not Instamart delays or orders.")''', None, F, "Readings of the weather pages. Kept apart from Insight Text, so the other pages never wait for the weather database.")
 # ---------- 11 3D scenes ----------
 F = "11 3D scenes"
 def scene(keyexpr, w, h, base):
@@ -344,7 +363,7 @@ VAR t = SWITCH(k,
     5, "Refreshed " & refreshed,
     11, IF(NOT ISBLANK([Read Rows]), {num("[Read Rows]")} & " rows in the newest full run"),
     12, {num("[Source Count]")},
-    13, "Open-Meteo forecast API",
+    13, "Open-Meteo, model time " & FORMAT([Model Time], "HH:mm") & " IST",
     14, {stamp("[Weather Fetched]")},
     15, IF(NOT ISBLANK(apiRows), FORMAT(apiRows, "#,0") & " hourly rows"),
     21, runTime,
@@ -352,21 +371,21 @@ VAR t = SWITCH(k,
     23, VAR r = [Latest Run] VAR n = CALCULATE(SUM(PipelineRun[Rows Written]), PipelineRun[Run ID] = r) RETURN {num("n")},
     24, [Checks Text],
     25, [Weather Step State],
-    31, VAR r = [Latest Run] VAR d = CALCULATE(MAX(PipelineRun[Database]), PipelineRun[Run ID] = r) RETURN IF(d = "sqlite", "SQLite file", d),
+    31, VAR r = [Latest Run] VAR d = CALCULATE(MAX(PipelineRun[Database]), PipelineRun[Run ID] = r) RETURN IF(d = "sqlite", "%%SQLITE%%", d),
     32, {num("[Fact Rows]")},
     33, {num("[Audited Values]")},
-    34, runTime,
+    34, %%DBTIME%%,
     35, IF([History Hours] = 0, "None collected yet", {num("[History Hours]")}),
     41, refreshed,
     42, {num("[Fact Rows]")},
     43, IF(NOT ISBLANK(apiRows), FORMAT(apiRows, "#,0")),
-    44, IF(ISBLANK(apiRows), "Not connected at last refresh", "Connected at last refresh"),
+    44, %%APISTATE%%,
     45, "%%TABLES%%",
     51, refreshed,
     52, [Selected Quarter],
-    53, "Manual, in Power BI Desktop")
+    53, %%REFRESHTYPE%%)
 RETURN IF(shown, COALESCE(t, {NA}))''', None, F, "Facts about the chosen pipeline stage, read from logs and loaded rows. Shows Status unavailable when nothing was recorded.")
-M("Stage Colour", f'VAR d = [Stage Detail]\nRETURN SWITCH(TRUE(), d = {NA}, "{GREY}", CONTAINSSTRINGEXACT(d, "FAIL") || CONTAINSSTRING(d, "Not connected"), "{RED}", CONTAINSSTRING(d, "SUCCESS") || d = "Connected at last refresh", "{GREEN}", d = "SKIPPED" || d = "None collected yet", "{AMBER}", "{WHITE}")', None, F, "Colour of a stage detail.")
+M("Stage Colour", f'VAR d = [Stage Detail]\nRETURN SWITCH(TRUE(), d = {NA}, "{GREY}", CONTAINSSTRINGEXACT(d, "FAIL") || CONTAINSSTRING(d, "Not connected") || d IN {{"Stale", "No data"}}, "{RED}", CONTAINSSTRING(d, "SUCCESS") || d IN {{"Connected at last refresh", "Fresh"}}, "{GREEN}", d IN {{"SKIPPED", "None collected yet", "Last attempt failed"}}, "{AMBER}", "{WHITE}")', None, F, "Colour of a stage detail.")
 M("Stage Title", "SELECTEDVALUE('Pipeline Stage'[Stage], \"All stages\")", None, F, "Chosen pipeline stage.")
 
 # ---------- 13 City matrix ----------
@@ -524,3 +543,13 @@ VAR td = {at("AVERAGE", "Temperature C", "d")}
 VAR others = IF(NOT ISBLANK(b), b & " " & FORMAT(tb, "0.0") & "°C", "") & IF(NOT ISBLANK(b) && NOT ISBLANK(d), "   |   ", "") & IF(NOT ISBLANK(d), d & " " & FORMAT(td, "0.0") & "°C", "")
 RETURN {tip_svg("IF(ISBLANK(te), " + '"<text x=\'180\' y=\'124\' text-anchor=\'middle\'>No weather value for this hour</text>"' + ", " + tip_head("c", 'FORMAT(h, "ddd, d MMM yyyy, h:mm AM/PM") & " IST" & IF(hovered, "", ". Preview")', tip_pill('IF(fc, "Forecast", "Past, modelled")', f'IF(fc, "{PURPLE}", "{CYAN}")')) + f""" & "<text x='16' y='85' font-size='31' font-weight='700' fill='{ORANGE}'>" & FORMAT(te, "0.0") & "°C</text><text x='344' y='82' text-anchor='end' font-size='12' font-weight='600' fill='{GOLD}'>" & others & "</text>" & """ + tip_rows(rows, 118, 26) + f""" & "<g font-size='11' fill='{MUTE}'><line x1='16' x2='344' y1='186' y2='186' stroke='#33433D'/><text x='16' y='204'>Source: Open-Meteo weather models, not station readings</text><text x='16' y='220'>Latest API update: " & FORMAT([Weather Fetched], "d MMM yyyy, HH:mm") & " IST</text></g>")""")}'''
 M("WX Tooltip", wx_tip(), None, F, "Tooltip for one hour of the weather model. Without an hour it shows a labelled preview of the newest past hour.", dataCategory="ImageUrl")
+
+TEXTS = {"%%SQLITE%%": "SQLite and PostgreSQL" if LIVE else "SQLite file", "%%IMPORTED%%": "Imported data refreshed" if LIVE else "Refreshed",
+ "%%NOWEATHER%%": "The database holds no weather yet. Start the ingestion task once." if LIVE else "Weather API did not answer at the last refresh. Select Refresh to try again.",
+ "%%DBTIME%%": 'IF(NOT ISBLANK([Database Updated]), FORMAT([Database Updated], "d MMM yyyy, HH:mm:ss") & " IST")' if LIVE else "runTime",
+ "%%APISTATE%%": "[Freshness]" if LIVE else 'IF(ISBLANK(apiRows), "Not connected at last refresh", "Connected at last refresh")',
+ "%%REFRESHTYPE%%": '"Weather 15 min, rest manual",\n    54, IF(NOT ISBLANK([Queried At]), FORMAT([Queried At], "d MMM yyyy, HH:mm:ss") & " IST"),\n    55, FORMAT(CALCULATE(MAX(DimQuarter[Quarter End]), ALL(DimQuarter)), "d MMM yyyy")' if LIVE else '"Manual, in Power BI Desktop"'}
+def fill(x):
+    for k, v in TEXTS.items(): x = x.replace(k, v)
+    return x
+MEASURES[:] = [(n, fill(e), *rest) for n, e, *rest in MEASURES]

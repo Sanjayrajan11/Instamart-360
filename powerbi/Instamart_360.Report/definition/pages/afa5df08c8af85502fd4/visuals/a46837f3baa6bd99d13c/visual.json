@@ -55,7 +55,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "Weather is model output from Open-Meteo, for past hours and for the forecast. 'Now' means the last refresh.",
+                    "value": "Weather is model output from Open-Meteo, for past hours and for the forecast. 'Now' means the time of the snapshot.",
                     "textStyle": {
                       "fontFamily": "Segoe UI",
                       "fontSize": "12pt",

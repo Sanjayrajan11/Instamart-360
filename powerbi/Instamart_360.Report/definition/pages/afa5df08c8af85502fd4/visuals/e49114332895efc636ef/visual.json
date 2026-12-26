@@ -31,7 +31,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "LIVE AT REFRESH: weather only, fetched from Open-Meteo each time you press Refresh. HISTORICAL: company figures as filed each quarter.",
+                    "value": "WEATHER SNAPSHOT: Open-Meteo values at the time shown. They do not update by themselves. HISTORICAL: company figures as filed each quarter.",
                     "textStyle": {
                       "fontFamily": "Segoe UI",
                       "fontSize": "12pt",

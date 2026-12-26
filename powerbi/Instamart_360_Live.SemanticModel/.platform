@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "Instamart_360_Live"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "09ba57d6-1080-527f-b9b8-67b26adad4d9"
+  }
+}

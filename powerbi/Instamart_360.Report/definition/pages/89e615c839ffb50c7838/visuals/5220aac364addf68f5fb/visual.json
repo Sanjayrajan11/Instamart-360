@@ -38,11 +38,11 @@
                       "Entity": "Metrics"
                     }
                   },
-                  "Property": "Insight Text"
+                  "Property": "Weather Reading"
                 }
               },
-              "queryRef": "Metrics.Insight Text",
-              "nativeQueryRef": "Insight Text",
+              "queryRef": "Metrics.Weather Reading",
+              "nativeQueryRef": "Weather Reading",
               "displayName": "Reading"
             }
           ]
@@ -288,7 +288,7 @@
             }
           },
           "selector": {
-            "metadata": "Metrics.Insight Text"
+            "metadata": "Metrics.Weather Reading"
           }
         }
       ],
