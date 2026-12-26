@@ -6,8 +6,8 @@ How the report is built, for the person who has to change it. Field lists are in
 
 | Item | Value |
 |---|---|
-| Report files | `11_Final_Release\v1.1.0\PowerBI`: Portfolio edition and Live edition, 4 MB each |
-| Editable source | `powerbi` and `powerbi` (PBIP) |
+| Report files | `powerbi\Instamart_360_Portfolio_v1.1.0.pbix`, 4 MB. The Live edition is built from its project files |
+| Editable source | `powerbi\Instamart_360.pbip` and `powerbi\Instamart_360_Live.pbip` |
 | Pages | 15: 10 main, 2 support (Help, All cities weather), 3 tooltip |
 | Visuals | 407 |
 | Model | 64 tables in the Portfolio edition, 65 in the Live edition. 306 measures, 13 one-way relationships, no calculated columns |
@@ -83,7 +83,7 @@ python3 build_model.py ../Instamart_360.SemanticModel
 python3 build_report.py .. ../../assets
 ```
 
-For the Live edition, set `I360_EDITION=live` first and use the `Instamart_360_Live_Project` folder with the model name `Instamart_360_Live`.
+For the Live edition, set `I360_EDITION=live` first and use `../Instamart_360_Live.SemanticModel` as the model folder.
 
 `build_report.py` replaces the `definition\pages` folder. Edits made by hand in Power BI Desktop are lost unless they are also made in the script. Then open the PBIP, refresh, and save a copy as PBIX.
 
